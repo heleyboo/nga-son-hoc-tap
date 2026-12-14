@@ -16,7 +16,8 @@
     "docker:down": "docker compose down",
     "docker:logs": "docker compose logs -f web",
     "docker:dev": "docker compose -f compose.dev.yaml up --build",
-    "bank:check": "node scripts/validate-bank.mjs"
+    "bank:check": "node scripts/validate-bank.mjs",
+    "favicon": "node scripts/make-favicon.mjs"
   },
   "dependencies": {
     "better-auth": "^1.7.27",

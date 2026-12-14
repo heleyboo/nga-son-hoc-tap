@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- hai dãy lớp học hai bên -->
+  <path d="M8 31.5 18 26v26H11a3 3 0 0 1-3-3zM56 31.5 46 26v26h7a3 3 0 0 0 3-3z" fill="#fff"/>
+  <!-- toà chính: mái nhọn -->
+  <path d="M32 9 48 20.5V52H16V20.5z" fill="#fff" stroke="#0369a1" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+  <!-- đồng hồ / ô cửa tròn và cửa vòm -->
+  <circle cx="32" cy="28" r="4.5" fill="#0284c7"/>
+  <path d="M26.5 52V43a5.5 5.5 0 0 1 11 0v9z" fill="#0284c7"/>
+</svg>

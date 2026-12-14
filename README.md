@@ -249,6 +249,7 @@ Giới thiệu cho học sinh THCS 4 công nghệ làm nên app: HTML, CSS, Java
 ## Ứng dụng cài được (PWA) & chơi offline
 
 - `src/app/manifest.ts`: tên, màu, biểu tượng (`public/icons/*`, vẽ lại bằng hình trường học), lối tắt (Đấu Trường, Thử thách, Vào lớp, Trò chơi).
+- Favicon `src/app/favicon.ico` (16/32/48 px) cùng hình ngôi trường, vẽ lại cho rõ ở cỡ nhỏ: sửa hình gốc trong `scripts/favicon/*.svg` (bản 16px bám lưới điểm ảnh riêng) rồi chạy `npm run favicon`.
 - `/sw.js` (route `src/app/sw.js/route.ts`, mã ở `src/lib/pwa/sw-source.ts`): sinh lúc chạy, phiên bản = BUILD_ID + chữ ký file trò chơi → mỗi lần deploy trình duyệt tự cập nhật.
   - Lưu sẵn: trang `/offline`, trang chủ, 5 trang trò chơi và **toàn bộ file trò chơi** trong `public/games` (bỏ `_backup`, `_preview`) → mất mạng vẫn chơi được.
   - `/_next/static/*` lưu lâu; `/games` hỏi mạng trước (tối đa 4 giây) nên deploy game là thấy ngay; `/icons`, `/fonts` dùng bản lưu và cập nhật ngầm; trang: hỏi mạng trước, mất mạng mới dùng bản lưu, không có thì hiện `/offline`.
