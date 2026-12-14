@@ -13,6 +13,7 @@ import { account, session, user, verification } from "@/db/schema";
  *   GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET
  *   GOOGLE_ALLOWED_DOMAIN  (tùy chọn) chỉ cho phép email thuộc tên miền này, vd "ngason.edu.vn"
  *   TEACHER_EMAILS         email giáo viên, cách nhau bởi dấu phẩy (được vào trang /giao-vien)
+ *   ADMIN_EMAILS           email quản trị viên, cách nhau bởi dấu phẩy (được vào /quan-tri và /giao-vien)
  */
 export const googleEnabled = () => !!(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 const allowedDomain = () => process.env.GOOGLE_ALLOWED_DOMAIN?.trim().toLowerCase() || "";
@@ -74,14 +75,22 @@ export function getAuth(): Auth {
 
 export type SessionUser = {
   id: string; name: string; nickname: string; className: string | null; image: string | null;
-  /** giáo viên: role = "teacher" trong DB hoặc email nằm trong TEACHER_EMAILS */
+  /** giáo viên: role = "teacher" | "admin" trong DB, hoặc email nằm trong TEACHER_EMAILS / ADMIN_EMAILS */
   isTeacher: boolean;
+  /** quản trị viên: role = "admin" trong DB hoặc email nằm trong ADMIN_EMAILS */
+  isAdmin: boolean;
 };
+
+const emailList = (v: string | undefined) => (v ?? "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
 
 /** Danh sách email giáo viên (TEACHER_EMAILS, cách nhau bởi dấu phẩy) */
 export function isTeacherEmail(email: string) {
-  const list = (process.env.TEACHER_EMAILS ?? "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
-  return list.includes(email.trim().toLowerCase());
+  return emailList(process.env.TEACHER_EMAILS).includes(email.trim().toLowerCase());
+}
+
+/** Danh sách email quản trị viên (ADMIN_EMAILS, cách nhau bởi dấu phẩy) */
+export function isAdminEmail(email: string) {
+  return emailList(process.env.ADMIN_EMAILS).includes(email.trim().toLowerCase());
 }
 
 /** Đọc người dùng hiện tại từ header của request (Route Handler) */
@@ -90,12 +99,14 @@ export async function getSessionUser(headers: Headers): Promise<SessionUser | nu
   const s = await getAuth().api.getSession({ headers });
   if (!s) return null;
   const u = s.user as typeof s.user & { nickname?: string | null; className?: string | null; role?: string | null };
+  const isAdmin = u.role === "admin" || isAdminEmail(u.email);
   return {
     id: u.id,
     name: u.name,
     nickname: u.nickname || u.name.split(" ").slice(-1)[0] || "Bạn",
     className: u.className ?? null,
     image: u.image ?? null,
-    isTeacher: u.role === "teacher" || isTeacherEmail(u.email),
+    isTeacher: isAdmin || u.role === "teacher" || isTeacherEmail(u.email),
+    isAdmin,
   };
 }

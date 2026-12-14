@@ -19,7 +19,7 @@ export const user = sqliteTable("user", {
   updatedAt: integer("updated_at", { mode: "timestamp_ms" }).default(nowMs).$onUpdate(() => new Date()).notNull(),
   nickname: text("nickname"),
   className: text("class_name"),
-  /** "student" | "teacher" — giáo viên còn được xác định qua TEACHER_EMAILS */
+  /** "student" | "teacher" | "admin" — còn được xác định qua TEACHER_EMAILS / ADMIN_EMAILS */
   role: text("role").notNull().default("student"),
 });
 

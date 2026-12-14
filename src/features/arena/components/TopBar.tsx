@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from "motion/react";
-import { GraduationCap, House, LogIn, LogOut, Medal, MessageSquareHeart, School, Star, Trophy as TrophyIcon, UserRound } from "lucide-react";
+import { GraduationCap, House, LogIn, LogOut, Medal, MessageSquareHeart, School, ShieldCheck, Star, Trophy as TrophyIcon, UserRound } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useSession } from "../lib/session";
@@ -61,7 +61,7 @@ export function TopBar({ player, onHome, onAchievements, onFeedback, active, bra
             <LevelChip signedIn={!!me} ready={ready} />
             {onFeedback && <IconButton icon={MessageSquareHeart} label="Góp ý" onClick={onFeedback} className="max-md:hidden" />}
             {ready && (me
-              ? <AccountMenu name={me.nickname} image={me.image} isTeacher={!!me.isTeacher} onSignOut={() => void signOut()} />
+              ? <AccountMenu name={me.nickname} image={me.image} isTeacher={!!me.isTeacher} isAdmin={!!me.isAdmin} onSignOut={() => void signOut()} />
               : googleEnabled
                 ? <button onClick={() => void signIn()} className="inline-flex items-center gap-2 min-h-11 sm:min-h-12 shrink-0 px-3 sm:px-4 rounded-2xl btn-primary font-extrabold text-[var(--fs-small)] cursor-pointer">
                     <LogIn className="size-4.5" aria-hidden /> <span className="max-sm:sr-only">Đăng nhập</span>
@@ -76,7 +76,7 @@ export function TopBar({ player, onHome, onAchievements, onFeedback, active, bra
   );
 }
 
-function AccountMenu({ name, image, isTeacher, onSignOut }: { name: string; image: string | null; isTeacher: boolean; onSignOut: () => void }) {
+function AccountMenu({ name, image, isTeacher, isAdmin, onSignOut }: { name: string; image: string | null; isTeacher: boolean; isAdmin: boolean; onSignOut: () => void }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -112,6 +112,11 @@ function AccountMenu({ name, image, isTeacher, onSignOut }: { name: string; imag
             {isTeacher && (
               <Link role="menuitem" href="/giao-vien" onClick={() => setOpen(false)} className="flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-ink hover:bg-sky-50">
                 <GraduationCap className="size-4.5 text-deep" aria-hidden /> Quản lý giáo viên
+              </Link>
+            )}
+            {isAdmin && (
+              <Link role="menuitem" href="/quan-tri" onClick={() => setOpen(false)} className="flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-ink hover:bg-sky-50">
+                <ShieldCheck className="size-4.5 text-deep" aria-hidden /> Quản trị & thống kê
               </Link>
             )}
             <button role="menuitem" onClick={() => { setOpen(false); onSignOut(); }} className="w-full flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-red-700 hover:bg-red-50 cursor-pointer">

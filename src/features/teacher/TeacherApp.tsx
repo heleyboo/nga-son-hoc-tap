@@ -45,7 +45,7 @@ export function TeacherApp() {
                 : <p className="mt-4 text-sm text-ink-3">Máy chủ chưa cấu hình đăng nhập Google.</p>}
             </>) : (
               <p className="mt-2 text-ink-2">
-                Tài khoản <b>{me.name}</b> chưa có quyền giáo viên. Nhờ quản trị viên thêm email của bạn vào <code className="text-sm">TEACHER_EMAILS</code> trong cấu hình máy chủ.
+                Tài khoản <b>{me.name}</b> chưa có quyền giáo viên. Nhờ quản trị viên cấp quyền ở trang Quản trị, hoặc thêm email của bạn vào <code className="text-sm">TEACHER_EMAILS</code> trong cấu hình máy chủ.
               </p>
             )}
             <Link href="/" className="mt-5 inline-block text-sm font-semibold text-ink-3 hover:text-deep">Về trang chủ</Link>

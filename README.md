@@ -14,6 +14,7 @@ Next.js 16 (App Router, Cache Components) · SQLite (better-sqlite3 + Drizzle OR
    GOOGLE_CLIENT_ID=...apps.googleusercontent.com
    GOOGLE_CLIENT_SECRET=...
    GOOGLE_ALLOWED_DOMAIN=            # tùy chọn: chỉ nhận email @tên-miền-trường
+   ADMIN_EMAILS=                     # email quản trị viên, cách nhau bởi dấu phẩy (vào được /quan-tri)
    ```
 3. Khởi động lại server. Nếu chưa có `GOOGLE_CLIENT_ID`/`SECRET`, nút đăng nhập sẽ bị ẩn và mọi người chơi ở chế độ khách.
 
@@ -162,6 +163,22 @@ Ai được vào: tài khoản Google có email nằm trong `TEACHER_EMAILS` (`.
 - **Bài giao**: chọn khối/cấp độ/môn/số câu → hệ thống lấy ngẫu nhiên một đề **cố định**, gửi mã 6 ký tự hoặc QR cho học sinh làm tại `/bai-tap?ma=…` (không cần đăng nhập). Hai hình thức: *Kiểm tra* (xem đáp án khi nộp) và *Luyện tập* (đáp án + giải thích sau mỗi câu). Tuỳ chọn giới hạn thời gian (hết giờ tự nộp) và hạn nộp. Chấm thang 10 ở server; giáo viên xem bảng điểm, tỉ lệ đúng từng câu, tải CSV, đóng/mở, xoá. Bài nộp lưu riêng (`assignment_submissions`), không ảnh hưởng bảng xếp hạng Đấu Trường.
 - **Lớp trực tiếp**: kết quả mỗi buổi được lưu khi kết thúc (`live_sessions`) — bảng điểm, tỉ lệ đúng từng câu, tải CSV.
 
+## Trang quản trị (`/quan-tri`)
+
+Ai được vào: tài khoản Google có email trong `ADMIN_EMAILS` (`.env`, cách nhau bởi dấu phẩy) hoặc có `role = 'admin'` trong bảng `user`. Quản trị viên cũng có mọi quyền giáo viên. Mọi API `/api/admin/*` đều kiểm tra lại quyền (401 chưa đăng nhập, 403 không phải quản trị). Trong menu tài khoản có mục "Quản trị & thống kê".
+
+- **Thống kê** (kỳ 7/30/90 ngày, 1 năm; ngày giờ theo giờ Việt Nam): tổng tài khoản, tài khoản mới, số tài khoản tham gia, số lượt tham gia (kèm số lượt của khách); biểu đồ theo ngày (1 năm thì gộp theo tuần) cho lượt tham gia / tài khoản hoạt động / tài khoản mới, có bảng số liệu; chia theo hoạt động, theo khối, theo giờ trong ngày; lớp tham gia nhiều nhất; 10 tài khoản tích cực nhất.
+- **Lịch sử tham gia**: gộp mọi hoạt động trong một danh sách: Đấu Trường (thi đấu, luyện tập), thử thách ngày, bài giao, từng học sinh của lớp trực tiếp, trò chơi STEM. Lọc theo hoạt động, khối, tài khoản/khách, khoảng ngày, tên/lớp/email. Tải CSV được tối đa 10 000 dòng mới nhất. Bấm vào email để xem riêng một tài khoản (tóm tắt: ngày tạo, số lượt, số ngày hoạt động, lần đăng nhập gần nhất).
+- **Tài khoản**: tìm, lọc theo quyền, sắp xếp (hoạt động gần nhất, tham gia nhiều nhất, mới tạo, tên). Đổi quyền Học sinh / Giáo viên / Quản trị (cấp quyền quản trị phải xác nhận; không tự đổi quyền của mình). Quyền mới có hiệu lực trong vòng 5 phút vì phiên đăng nhập được cache trong cookie. Email trong `ADMIN_EMAILS` / `TEACHER_EMAILS` luôn giữ quyền tương ứng, giao diện ghi "theo cấu hình".
+- Giới hạn của số liệu: khách không có tài khoản nên không đếm được số *người* khách, chỉ đếm được số *lượt*. Lượt trò chơi STEM của khách lưu trên máy nên không có trên server. Học sinh lớp trực tiếp vào phòng không cần đăng nhập nên luôn tính là khách.
+
+| Method | Path | Mô tả |
+|---|---|---|
+| GET | `/api/admin/stats?days=7\|14\|30\|90\|365` | Số liệu thống kê |
+| GET | `/api/admin/history?kind=&grade=&who=account\|guest&userId=&q=&from=YYYY-MM-DD&to=&page=&pageSize=` | Lịch sử tham gia; có `userId` thì kèm tóm tắt tài khoản |
+| GET | `/api/admin/users?q=&role=&sort=recent\|plays\|created\|name&page=` | Danh sách tài khoản |
+| PATCH | `/api/admin/users/:id` `{role}` | Đổi quyền `student` \| `teacher` \| `admin` |
+
 ## Thử thách mỗi ngày (`/thu-thach`)
 
 - Mỗi khối 5 câu/ngày (3 Cơ bản + 2 Nâng cao, ưu tiên khác môn), cả trường cùng một đề và cùng thứ tự đáp án. Ngày tính theo giờ Việt Nam; đề được chốt vào bảng `daily_sets` khi có người mở lần đầu trong ngày (sửa kho câu hỏi giữa ngày không làm đổi đề).
@@ -196,7 +213,7 @@ Người dùng ─HTTPS─▶ Cloudflare (proxy, Full strict, Always Use HTTPS)
 ```
 
 - **Cập nhật code:** `deploy/deploy.sh` (địa chỉ VPS lấy từ tham số, biến `DEPLOY_HOST` hoặc file `deploy/.host` — file này không đưa lên git) — rsync mã lên `/opt/nga-son-hoc-tap` (không đụng `.env` và dữ liệu trên VPS), build lại container, kiểm tra `/api/health`.
-- **Cấu hình production:** `/opt/nga-son-hoc-tap/.env` trên VPS (quyền 600): `PORT=127.0.0.1:3210`, `BETTER_AUTH_URL`/`LIVE_PUBLIC_URL=https://thcsngason.online`, secret riêng của production, Google OAuth, `TEACHER_EMAILS`.
+- **Cấu hình production:** `/opt/nga-son-hoc-tap/.env` trên VPS (quyền 600): `PORT=127.0.0.1:3210`, `BETTER_AUTH_URL`/`LIVE_PUBLIC_URL=https://thcsngason.online`, secret riêng của production, Google OAuth, `TEACHER_EMAILS`, `ADMIN_EMAILS`.
 - **Dữ liệu:** SQLite trong docker volume `nga-son-hoc-tap_sqlite-data`. Sao lưu: `docker exec nga-son-hoc-tap node -e "require('better-sqlite3')('/app/data/app.db').backup('/app/data/backup.db')"` rồi `docker cp nga-son-hoc-tap:/app/data/backup.db .`
 - **nginx:** `deploy/nginx-thcsngason.online.conf` (SSE của lớp học trực tiếp không đệm, IP thật qua `CF-Connecting-IP`). Chứng chỉ do certbot cấp (`deploy/wait-cert.sh`), tự gia hạn bằng `certbot.timer`.
 - **DNS:** quản lý trên Cloudflare bằng lệnh `cfdns` (`~/.local/bin/cfdns`, token chỉ có quyền DNS của thcsngason.online). Google OAuth client đã có redirect `https://thcsngason.online/api/auth/callback/google`.

@@ -19,6 +19,7 @@ services:
       GOOGLE_ALLOWED_DOMAIN: "${GOOGLE_ALLOWED_DOMAIN:-}"
       LIVE_PUBLIC_URL: "${LIVE_PUBLIC_URL:-}"
       TEACHER_EMAILS: "${TEACHER_EMAILS:-}"
+      ADMIN_EMAILS: "${ADMIN_EMAILS:-}"
       PRIVACY_CONTACT_EMAIL: "${PRIVACY_CONTACT_EMAIL:-}"
     volumes:
       - sqlite-data:/app/data

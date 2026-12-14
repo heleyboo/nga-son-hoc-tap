@@ -61,7 +61,7 @@ export interface RoundResult {
 /** Thống kê số câu trong kho: catalog[grade][level][subject] = số câu */
 export type Catalog = Partial<Record<Grade, Partial<Record<Level, Partial<Record<Subject, number>>>>>>;
 
-export interface Me { id: string; name: string; nickname: string; className: string | null; image: string | null; isTeacher?: boolean }
+export interface Me { id: string; name: string; nickname: string; className: string | null; image: string | null; isTeacher?: boolean; isAdmin?: boolean }
 
 export interface HistoryEntry {
   id: string;
