@@ -9,7 +9,7 @@
  * Không sửa file câu hỏi gốc: bảng chuyển đổi được áp vào DB lúc khởi động (src/db/migrate.ts),
  * và chỉ áp khi nội dung trong DB vẫn đúng y như bản gốc (giáo viên đã sửa tay thì giữ nguyên).
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -19,7 +19,7 @@ const SUBJECTS = new Set(["Toán", "KHTN"]);
 /* ------------------------------------------------------------------ */
 /* 1. Đơn vị đo: viết thẳng, mũ dùng ký tự ² ³ (không đưa vào công thức) */
 const SUP = { 2: "²", 3: "³" };
-const UNIT = /^(?:cm|dm|mm|km|m|kg|g|N|Pa|J|W|kJ|kWh|L|mL|mol|amu|Ω|V|A|h|s|ha)(?:\^([23]))?(?:\/(?:m|cm|dm|h|s|mol|L)(?:\^([23]))?)?$/;
+const UNIT = /^(?:cm|dm|mm|km|m|kg|g|N|Pa|J|W|kJ|kWh|L|mL|mol|amu|Ω|V|A|h|s|ha)(?:\^([23])|[²³])?(?:\/(?:m|cm|dm|h|s|mol|L)(?:\^([23])|[²³])?)?$/;
 const unitText = (tok) => tok.replace(/\^([23])/g, (_, d) => SUP[d]);
 
 /* 2. Phân loại token (tách theo khoảng trắng) */
@@ -244,8 +244,25 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     }
   }
   console.log(`Toán + KHTN: ${qs.length} câu · ${entries.length} trường được chuyển`);
+
+  // Bộ chuyển đổi được sửa → bản LaTeX của một trường có thể khác bản cũ đã nạp vào DB.
+  // Thêm mục "upgrade" (from = bản cũ, to = bản mới) để DB đang chạy cũng được cập nhật;
+  // mục upgrade của lần trước được giữ lại và trỏ tới bản mới nhất.
+  const outFile = join(ROOT, "src/db/seed/math-format.json");
+  const prev = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : [];
+  const latest = new Map(entries.map((e) => [`${e.code}|${e.field}`, e]));
+  const upgrades = new Map();
+  for (const p of prev) {
+    const n = latest.get(`${p.code}|${p.field}`);
+    if (!n) continue;
+    const from = p.upgrade ? p.from : n.from === p.from ? p.to : null;
+    if (from && from !== n.to) upgrades.set(`${p.code}|${p.field}|${from}`, { code: p.code, field: p.field, from, to: n.to, upgrade: true });
+  }
+  entries.push(...upgrades.values());
+  if (upgrades.size) console.log(`${upgrades.size} mục nâng cấp cho bản LaTeX cũ đã nạp vào DB`);
+
   if (!process.argv.includes("--check")) {
-    writeFileSync(join(ROOT, "src/db/seed/math-format.json"), JSON.stringify(entries, null, 1) + "\n");
+    writeFileSync(outFile, JSON.stringify(entries, null, 1) + "\n");
     writeFileSync(join(ROOT, "docs/math-format-review.md"),
       `# Chuyển công thức sang LaTeX — danh sách để thầy cô rà soát\n\nSinh bởi \`node scripts/math-format.mjs\`. ${entries.length} trường (Toán, KHTN). Cột phải là nội dung mới, công thức nằm trong \\\\( … \\\\).\n\n| Mã | Trường | Trước | Sau |\n|---|---|---|---|\n${report.join("\n")}\n`);
     console.log("Đã ghi src/db/seed/math-format.json và docs/math-format-review.md");

@@ -37,7 +37,7 @@ npm install
 npm run dev
 ```
 
-Khi server khởi động, `src/instrumentation.ts` tự chạy migration. Nếu bảng `questions` còn trống, nó seed 160 câu cũ từ `src/db/seed/questions.json`. Sau đó nó nạp thêm kho mở rộng `src/db/seed/bank/grade-*.json` (1 440 câu, tổng **1 600 câu**). Bước này chạy cả trên DB đã có dữ liệu nhưng chỉ **thêm** câu có mã chưa tồn tại, không ghi đè câu giáo viên đã sửa hoặc đã ẩn. Muốn tắt seed thì đặt `SEED_ON_START=false`.
+Khi server khởi động, `src/instrumentation.ts` tự chạy migration. Nếu bảng `questions` còn trống, nó seed 160 câu cũ từ `src/db/seed/questions.json`. Sau đó nó nạp thêm kho mở rộng `src/db/seed/bank/grade-*.json` (2 080 câu, tổng **2 240 câu**). Bước này chạy cả trên DB đã có dữ liệu nhưng chỉ **thêm** câu có mã chưa tồn tại, không ghi đè câu giáo viên đã sửa hoặc đã ẩn. Muốn tắt seed thì đặt `SEED_ON_START=false`.
 
 ## Cấu trúc
 
@@ -54,7 +54,7 @@ src/
     index.ts               Kết nối SQLite (WAL, foreign keys), singleton
     migrate.ts             migrate + seed lúc khởi động
     seed/questions.json    Kho câu hỏi trích từ web4.html cũ (mã G-CB-0xx / G-NC-0xx)
-    seed/bank/             Kho mở rộng GDPT 2018, mỗi khối 1 file (mã 1xx: soạn mới; 2xx–4xx: soạn lại từ nguồn tham khảo, có `source`)
+    seed/bank/             Kho mở rộng GDPT 2018, mỗi khối 1 file (mã 1xx: soạn mới; 2xx–5xx: soạn lại từ nguồn tham khảo, có `source`)
   features/arena/          Giao diện Đấu Trường (chuyển từ ../dau-truong-prototype)
     ArenaApp.tsx           Ứng dụng chơi: chào → chọn khối → thiết lập → làm bài → kết quả → xem lại / góp ý / thành tích
     LeaderboardView.tsx    Bảng xếp hạng
@@ -119,8 +119,8 @@ npm run db:studio        # xem/sửa dữ liệu qua giao diện web
 - **Bảng xếp hạng:** chỉ tính tài khoản Google. Mỗi người lấy 1 lượt tốt nhất trong kỳ, xếp theo điểm, rồi số câu đúng, rồi thời gian. Không tính lượt khách và lượt "làm lại câu sai". Tuần bắt đầu từ 0 giờ thứ Hai, tháng từ ngày 1, theo giờ Việt Nam. Server chỉ nhận câu hỏi đúng khối và cấp độ đã khai báo.
 - **Quyền riêng tư:** bảng xếp hạng chỉ hiện *tên hiển thị* (mặc định là tên gọi Google, đổi được ở màn chào) và lớp. Không hiện email hay ảnh đại diện của người khác.
 - **Khách** vẫn chơi được: kết quả lưu trên server (không gắn tài khoản) và lịch sử, thành tích lưu ở trình duyệt.
-- **Kho câu hỏi:** 1 600 câu, mỗi khối 400 câu (240 cơ bản, 160 nâng cao), chia theo 8 môn: Toán, Ngữ văn, Tiếng Anh, KHTN, Lịch sử và Địa lý, GDCD, Tin học, Công nghệ. Muốn thêm câu thì thêm vào `src/db/seed/bank/grade-N.json` với mã mới chưa dùng, rồi chạy `npm run bank:check` (kiểm tra định dạng, mã, trùng nội dung, phân bố đáp án và in bảng thống kê). Giáo viên cũng thêm được câu ở trang giáo viên.
-- **Giải thích** của 1 440 câu mới là bản nháp do AI soạn và đã được soát lại một lượt. 1 200 câu mã 2xx–4xx được viết lại (không chép nguyên văn) dựa trên đề và bài trắc nghiệm công khai trên mạng; URL tham khảo nằm ở trường `source` trong JSON, không nạp vào DB. Giải thích của 160 câu cũ là bản nháp soạn tự động (`src/db/seed/explanations.draft.json`), được nạp vào các ô còn trống khi khởi động. Giao diện gắn nhãn "chờ GV duyệt" cho đến khi `explanation_reviewed = 1`.
+- **Kho câu hỏi:** 2 240 câu, mỗi khối 560 câu (336 cơ bản, 224 nâng cao), chia theo 8 môn: Toán, Ngữ văn, Tiếng Anh, KHTN, Lịch sử và Địa lý, GDCD, Tin học, Công nghệ. Muốn thêm câu thì thêm vào `src/db/seed/bank/grade-N.json` với mã mới chưa dùng, rồi chạy `npm run bank:check` (kiểm tra định dạng, mã, trùng nội dung, phân bố đáp án và in bảng thống kê). Giáo viên cũng thêm được câu ở trang giáo viên.
+- **Giải thích** của 2 080 câu mới là bản nháp do AI soạn và đã được soát lại một lượt. 1 840 câu mã 2xx–5xx được viết lại (không chép nguyên văn) dựa trên đề và bài trắc nghiệm công khai trên mạng; URL tham khảo nằm ở trường `source` trong JSON, không nạp vào DB. Đợt 5xx (640 câu, mỗi môn mỗi khối 12 câu cơ bản + 8 câu nâng cao, mã CB 501–596 và NC 501–564 chia khối theo môn) còn được một lượt khác làm lại không xem đáp án để đối chiếu; nhãn chủ đề (`topic`) hiện cho học sinh nên không được để lộ đáp án. Giải thích của 160 câu cũ là bản nháp soạn tự động (`src/db/seed/explanations.draft.json`), được nạp vào các ô còn trống khi khởi động. Giao diện gắn nhãn "chờ GV duyệt" cho đến khi `explanation_reviewed = 1`.
 - Migration `0001` sửa đáp án câu `7-NC-002`: 3^2024 chia 7 dư **2**. Danh sách các câu mơ hồ hoặc sai chính tả khác xem ở `../dau-truong-prototype/README.md`.
 
 ## Trò chơi STEM
@@ -240,7 +240,7 @@ Người dùng ─HTTPS─▶ Cloudflare (proxy, Full strict, Always Use HTTPS)
 
 - Câu hỏi, đáp án, giải thích hiển thị công thức chuẩn sách giáo khoa bằng **KaTeX** (đóng gói trong app, không cần mạng ngoài). Viết LaTeX trong `\( … \)` (trong dòng) hoặc `\[ … \]` (dòng riêng, vd hệ phương trình). **Không dùng `$…$`** vì câu Tin học có địa chỉ ô Excel như `$B$1`. Câu không có `\( \)` vẫn hiển thị như cũ (`x^2` → x²).
 - Trang giáo viên có hàng nút chèn công thức (phân số, căn, mũ, chỉ số, hệ phương trình, ≤ ≥ ≠ ± × ÷ π °) và xem trước ngay khi gõ.
-- Kho câu hỏi cũ viết công thức dạng chữ (`2/3`, `√(x-1)`, `x^2 − 5x + 6 = 0`) được chuyển tự động bởi `node scripts/math-format.mjs` (Toán + KHTN): sinh `src/db/seed/math-format.json` và danh sách rà soát `docs/math-format-review.md`. Khi khởi động, `src/db/migrate.ts` áp bảng này **chỉ khi nội dung trong DB còn đúng bản gốc** — câu giáo viên đã sửa giữ nguyên. Đơn vị đo viết thẳng (cm², kg/m³), công thức hoá học (H₂O, CaCO₃) để nguyên. Sau khi thêm câu hỏi mới vào kho, chạy lại script để cập nhật bảng.
+- Kho câu hỏi cũ viết công thức dạng chữ (`2/3`, `√(x-1)`, `x^2 − 5x + 6 = 0`) được chuyển tự động bởi `node scripts/math-format.mjs` (Toán + KHTN): sinh `src/db/seed/math-format.json` và danh sách rà soát `docs/math-format-review.md`. Khi khởi động, `src/db/migrate.ts` áp bảng này **chỉ khi nội dung trong DB còn đúng bản gốc** — câu giáo viên đã sửa giữ nguyên. Đơn vị đo viết thẳng (cm², kg/m³), công thức hoá học (H₂O, CaCO₃) để nguyên. Sau khi thêm câu hỏi mới vào kho, chạy lại script để cập nhật bảng. Khi bộ chuyển đổi được sửa làm thay đổi bản LaTeX của câu cũ, script tự thêm mục `upgrade` (từ bản cũ sang bản mới) để DB đang chạy cũng được cập nhật.
 
 ## Trang “Bên trong ứng dụng” (`/cong-nghe`)
 

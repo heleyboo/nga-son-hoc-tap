@@ -60,7 +60,7 @@ function seedBank() {
     .where(inArray(questions.code, [...bankContent.keys()]))
     .all()
     // nội dung đã được đổi công thức sang LaTeX (math-format.json) vẫn tính là cùng một câu
-    .filter((r) => r.content !== bankContent.get(r.code) && r.content !== formattedContent.get(r.code))
+    .filter((r) => r.content !== bankContent.get(r.code) && !formattedContent.get(r.code)?.has(r.content))
     .map((r) => r.code);
   if (clashes.length) {
     console.warn(`[db] ${clashes.length} mã trong kho mở rộng đã bị câu khác dùng, không nạp: ${clashes.join(", ")}`);
@@ -91,8 +91,17 @@ function backfillDraftExplanations() {
   if (n) console.log(`[db] Bổ sung ${n} giải thích bản nháp`);
 }
 
-type MathEntry = { code: string; field: string; from: string; to: string };
-const formattedContent = new Map((mathFormat as MathEntry[]).filter((e) => e.field === "content").map((e) => [e.code, e.to]));
+/** upgrade = true: from là bản LaTeX cũ đã nạp vào DB, to là bản do bộ chuyển đổi mới sinh ra. */
+type MathEntry = { code: string; field: string; from: string; to: string; upgrade?: boolean };
+/** Mọi bản LaTeX (cũ và mới) của nội dung câu hỏi theo mã. */
+const formattedContent = new Map<string, Set<string>>();
+for (const e of mathFormat as MathEntry[]) {
+  if (e.field !== "content") continue;
+  const s = formattedContent.get(e.code) ?? new Set<string>();
+  s.add(e.to);
+  if (e.upgrade) s.add(e.from);
+  formattedContent.set(e.code, s);
+}
 
 /**
  * Đổi công thức viết dạng chữ (2^3, 2/3, √x) sang LaTeX \( … \) để hiển thị như sách (KaTeX).

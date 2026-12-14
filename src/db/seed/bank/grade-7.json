@@ -6699,5 +6699,3071 @@
     "source": [
       "https://vndoc.com/de-thi-hoc-ki-2-gdcd-7-chan-troi-sang-tao-de-3-377833"
     ]
+  },
+  {
+    "code": "7-CB-501",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Số hữu tỉ – Phép chia",
+    "content": "Kết quả của phép tính (−3/4) : (9/8) là",
+    "options": [
+      "−2/3",
+      "−27/32",
+      "2/3",
+      "−3/2"
+    ],
+    "answerIndex": 0,
+    "explanation": "(−3/4) : (9/8) = (−3/4) · (8/9) = −24/36 = −2/3. Đáp án −27/32 là nhân thẳng hai phân số thay vì nhân với nghịch đảo; −3/2 là nghịch đảo của kết quả đúng.",
+    "source": [
+      "https://loigiaihay.com/de-kiem-tra-hoc-ki-1-toan-7-de-so-12-ket-noi-tri-thuc-a152946.html"
+    ]
+  },
+  {
+    "code": "7-CB-502",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Số thực – So sánh",
+    "content": "Số lớn nhất trong các số 7; √50; 7,1; √48 là",
+    "options": [
+      "√50",
+      "7,1",
+      "7",
+      "√48"
+    ],
+    "answerIndex": 1,
+    "explanation": "So sánh bình phương các số dương: 7^2 = 49; (√50)^2 = 50; 7,1^2 = 50,41; (√48)^2 = 48. Vì 50,41 lớn nhất nên 7,1 lớn nhất. Nhiều bạn chọn √50 vì nghĩ số có căn luôn lớn hơn.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-toan-7-ket-noi-tri-thuc-de-so-16-a179404.html",
+      "https://loigiaihay.com/de-kiem-tra-hoc-ki-1-toan-7-de-so-12-ket-noi-tri-thuc-a152946.html"
+    ]
+  },
+  {
+    "code": "7-CB-503",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Hai đường thẳng song song – Tiên đề Euclid",
+    "content": "Qua điểm A nằm ngoài đường thẳng d, có bao nhiêu đường thẳng đi qua A và song song với d?",
+    "options": [
+      "Không có",
+      "Hai",
+      "Đúng một",
+      "Vô số"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo tiên đề Euclid, qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó. 'Vô số' là số đường thẳng đi qua A nói chung, không phải số đường song song với d.",
+    "source": [
+      "https://loigiaihay.com/de-kiem-tra-hoc-ki-1-toan-7-de-so-12-ket-noi-tri-thuc-a152946.html"
+    ]
+  },
+  {
+    "code": "7-CB-504",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Hai tam giác bằng nhau",
+    "content": "Cho ΔMNP = ΔDEF. Khẳng định nào sau đây đúng?",
+    "options": [
+      "NP = DE",
+      "MP = EF",
+      "∠MPN = ∠EDF",
+      "∠MNP = ∠DEF"
+    ],
+    "answerIndex": 3,
+    "explanation": "Thứ tự đỉnh tương ứng: M ↔ D, N ↔ E, P ↔ F nên ∠MNP = ∠DEF. Các phương án khác ghép sai đỉnh: NP phải bằng EF, MP phải bằng DF, ∠MPN phải bằng ∠DFE.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-toan-7-ket-noi-tri-thuc-de-so-16-a179404.html"
+    ]
+  },
+  {
+    "code": "7-CB-505",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Tam giác cân",
+    "content": "Cho tam giác ABC cân tại A. Khẳng định nào sau đây SAI?",
+    "options": [
+      "AB = AC",
+      "AB = BC",
+      "∠B = ∠C",
+      "∠B = (180° − ∠A) : 2"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tam giác cân tại A có hai cạnh bên AB = AC và hai góc ở đáy ∠B = ∠C = (180° − ∠A) : 2. Đẳng thức AB = BC chỉ đúng khi tam giác đều, nên không luôn đúng.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-toan-7-ket-noi-tri-thuc-de-so-16-a179404.html"
+    ]
+  },
+  {
+    "code": "7-CB-506",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Biểu đồ hình quạt tròn",
+    "content": "Trong biểu đồ hình quạt tròn, hình quạt biểu diễn 25% của toàn thể có góc ở tâm bằng",
+    "options": [
+      "25°",
+      "45°",
+      "90°",
+      "100°"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cả hình tròn (360°) ứng với 100%, nên 25% ứng với 360° · 25% = 90°. Đáp án 25° do đồng nhất số phần trăm với số đo góc.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-toan-7-ket-noi-tri-thuc-de-so-16-a179404.html"
+    ]
+  },
+  {
+    "code": "7-CB-507",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Dãy tỉ số bằng nhau",
+    "content": "Ba số x, y, z tỉ lệ với 6; 4; 3. Cách viết nào sau đây đúng?",
+    "options": [
+      "6x = 4y = 3z",
+      "x/3 = y/4 = z/6",
+      "x/4 = y/3 = z/6",
+      "x/6 = y/4 = z/3"
+    ],
+    "answerIndex": 3,
+    "explanation": "x, y, z tỉ lệ với 6; 4; 3 nghĩa là x/6 = y/4 = z/3. Cách viết 6x = 4y = 3z lại thể hiện x, y, z tỉ lệ nghịch với 6; 4; 3. Hai phương án còn lại đảo thứ tự các mẫu.",
+    "source": [
+      "https://loigiaihay.com/de-thi-giua-ki-2-toan-7-ket-noi-tri-thuc-de-so-7-a155575.html"
+    ]
+  },
+  {
+    "code": "7-CB-508",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Đại lượng tỉ lệ thuận",
+    "content": "Nếu x tỉ lệ thuận với y theo hệ số tỉ lệ 8 thì y tỉ lệ thuận với x theo hệ số tỉ lệ",
+    "options": [
+      "1/8",
+      "8",
+      "−8",
+      "64"
+    ],
+    "answerIndex": 0,
+    "explanation": "x = 8y suy ra y = (1/8)x, nên y tỉ lệ thuận với x theo hệ số 1/8. Chọn 8 là nhầm giữ nguyên hệ số khi đổi vai trò hai đại lượng.",
+    "source": [
+      "https://loigiaihay.com/de-thi-giua-ki-2-toan-7-ket-noi-tri-thuc-de-so-7-a155575.html"
+    ]
+  },
+  {
+    "code": "7-CB-509",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Biểu thức đại số",
+    "content": "Mỗi quyển vở giá 8 000 đồng, mỗi chiếc bút giá 5 000 đồng. Biểu thức biểu thị số tiền mua x quyển vở và 2 chiếc bút là",
+    "options": [
+      "8 000x + 5 000",
+      "13 000x",
+      "8 000x + 10 000",
+      "8 000 + 10 000x"
+    ],
+    "answerIndex": 2,
+    "explanation": "x quyển vở giá 8 000x đồng, 2 chiếc bút giá 2 · 5 000 = 10 000 đồng. Tổng: 8 000x + 10 000. Đáp án 8 000x + 5 000 do quên nhân 2 với giá bút.",
+    "source": [
+      "https://loigiaihay.com/de-thi-giua-ki-2-toan-7-ket-noi-tri-thuc-de-so-7-a155575.html"
+    ]
+  },
+  {
+    "code": "7-CB-510",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Đơn thức – Phép nhân",
+    "content": "Tích của hai đơn thức 7x^2 và −3x là",
+    "options": [
+      "4x^3",
+      "−21x^2",
+      "21x^3",
+      "−21x^3"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nhân hệ số với hệ số, phần biến với phần biến: 7 · (−3) = −21; x^2 · x = x^3. Kết quả −21x^3. Đáp án −21x^2 do quên cộng số mũ; 21x^3 sai dấu.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-toan-7-de-so-13-ket-noi-tri-thuc-a160055.html"
+    ]
+  },
+  {
+    "code": "7-CB-511",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Biến cố",
+    "content": "Biến cố nào sau đây là biến cố ngẫu nhiên?",
+    "options": [
+      "Gieo hai con xúc xắc, tổng số chấm bằng 7",
+      "Tháng Tư dương lịch có 30 ngày",
+      "Gieo một con xúc xắc, được mặt 7 chấm",
+      "Rút một thẻ từ hộp toàn thẻ số chẵn, được số chẵn"
+    ],
+    "answerIndex": 0,
+    "explanation": "Tổng số chấm của hai xúc xắc có thể bằng 7 hoặc không nên đó là biến cố ngẫu nhiên. 'Tháng Tư có 30 ngày' và 'rút được số chẵn' là biến cố chắc chắn; 'mặt 7 chấm' là biến cố không thể.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-toan-7-de-so-12-ket-noi-tri-thuc-a160054.html"
+    ]
+  },
+  {
+    "code": "7-CB-512",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Toán",
+    "topic": "Quan hệ giữa ba cạnh của tam giác",
+    "content": "Bộ ba độ dài nào sau đây là độ dài ba cạnh của một tam giác?",
+    "options": [
+      "4 cm, 5 cm, 10 cm",
+      "11 cm, 11 cm, 20 cm",
+      "5 cm, 5 cm, 12 cm",
+      "9 cm, 11 cm, 20 cm"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ba đoạn là ba cạnh tam giác khi cạnh lớn nhất nhỏ hơn tổng hai cạnh kia: 20 < 11 + 11. Các bộ khác không thỏa: 10 > 4 + 5; 12 > 5 + 5; 20 = 9 + 11 (phải nhỏ hơn hẳn).",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-toan-7-de-so-12-ket-noi-tri-thuc-a160054.html"
+    ]
+  },
+  {
+    "code": "7-CB-513",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Mở rộng trạng ngữ bằng cụm từ",
+    "content": "Việc mở rộng trạng ngữ bằng cụm từ (ví dụ: \"Sáng\" thành \"Một sáng mùa thu ấy\") có tác dụng gì?",
+    "options": [
+      "Cung cấp thông tin cụ thể, chi tiết hơn",
+      "Biến câu đơn thành câu ghép",
+      "Làm câu không còn chủ ngữ",
+      "Biến trạng ngữ thành vị ngữ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trạng ngữ là cụm từ chứa nhiều thông tin hơn một từ đơn lẻ (thời điểm, mùa, sự xác định). Việc mở rộng không đổi cấu trúc chủ ngữ – vị ngữ nên câu vẫn là câu đơn.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-17.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-514",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Từ láy",
+    "content": "Từ nào sau đây là từ láy toàn bộ?",
+    "options": [
+      "lấp lánh",
+      "xanh xanh",
+      "mênh mông",
+      "chênh vênh"
+    ],
+    "answerIndex": 1,
+    "explanation": "\"Xanh xanh\" lặp lại nguyên tiếng gốc nên là láy toàn bộ. Lấp lánh, mênh mông chỉ giống phụ âm đầu; chênh vênh chỉ giống vần, nên đều là láy bộ phận.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-17.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-515",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Nghĩa của từ",
+    "content": "Từ \"chứng giám\" có nghĩa là gì?",
+    "options": [
+      "Theo dõi và trừng phạt",
+      "Chứng minh bằng giấy tờ",
+      "Xem xét và làm chứng",
+      "Giám sát việc thi cử"
+    ],
+    "answerIndex": 2,
+    "explanation": "\"Chứng giám\" là xem xét và làm chứng, thường dùng khi cầu xin thần linh, tổ tiên chứng giám lòng thành. Các nghĩa khác chỉ đoán từ một yếu tố \"chứng\" hoặc \"giám\".",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-42.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-516",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Biện pháp tu từ – Ẩn dụ",
+    "content": "Câu thơ \"Một tiếng chim kêu sáng cả rừng\". Từ \"sáng\" thể hiện kiểu ẩn dụ nào?",
+    "options": [
+      "Ẩn dụ hình thức",
+      "Ẩn dụ cách thức",
+      "Ẩn dụ phẩm chất",
+      "Ẩn dụ chuyển đổi cảm giác"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tiếng chim cảm nhận bằng thính giác nhưng được tả bằng từ \"sáng\" của thị giác, đó là ẩn dụ chuyển đổi cảm giác. Không có sự giống nhau về hình dáng hay phẩm chất.",
+    "source": [
+      "https://vietjack.com/ngu-van-6/trac-nghiem-an-du.jsp",
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-92.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-517",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Nghĩa của từ",
+    "content": "Để hiểu đúng nghĩa của một từ nhiều nghĩa trong câu, người đọc cần dựa chủ yếu vào đâu?",
+    "options": [
+      "Số tiếng của từ",
+      "Ngữ cảnh chứa từ đó",
+      "Cách viết hoa của từ",
+      "Độ dài của câu văn"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cùng một từ có thể mang nghĩa khác nhau tùy câu văn và hoàn cảnh giao tiếp, nên phải dựa vào ngữ cảnh. Số tiếng hay độ dài câu không quyết định nghĩa của từ.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-92.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-518",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Cước chú",
+    "content": "Cước chú trong văn bản thường được đặt ở đâu?",
+    "options": [
+      "Ở đầu nhan đề",
+      "Ngay giữa câu văn",
+      "Ở trang bìa sách",
+      "Ở chân trang"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cước chú là lời chú thích đặt ở chân trang, giải thích những chi tiết mà nếu đưa vào bài sẽ làm người đọc phân tán. Danh mục tài liệu tham khảo mới là phần đặt cuối văn bản.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-83.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-519",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Tài liệu tham khảo",
+    "content": "Việc ghi danh mục tài liệu tham khảo ở cuối văn bản có tác dụng chính là gì?",
+    "options": [
+      "Tăng độ tin cậy cho thông tin",
+      "Làm văn bản dài hơn",
+      "Thay thế phần kết luận",
+      "Giải thích nghĩa các từ khó"
+    ],
+    "answerIndex": 0,
+    "explanation": "Ghi rõ tài liệu đã dùng giúp người đọc kiểm chứng nên thông tin đáng tin cậy hơn. Giải thích từ khó là việc của cước chú, không phải của tài liệu tham khảo.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-83.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-520",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Thành ngữ – Đặc điểm",
+    "content": "Nhận định nào đúng về nghĩa của thành ngữ?",
+    "options": [
+      "Bằng tổng nghĩa đen của từng tiếng",
+      "Luôn đúc kết kinh nghiệm về thời tiết",
+      "Là nghĩa của cả cụm, khó suy ra từ từng tiếng",
+      "Luôn là một câu hoàn chỉnh có vần"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thành ngữ là cụm từ cố định, nghĩa của nó là nghĩa chung của cả cụm, thường là nghĩa bóng. Đúc kết kinh nghiệm thành câu hoàn chỉnh là đặc điểm của tục ngữ.",
+    "source": [
+      "https://www.vietjack.com/soan-van-7-kn/tri-thuc-ngu-van-trang-5.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-521",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Tác giả, tác phẩm – Đi lấy mật",
+    "content": "Đoạn trích \"Đi lấy mật\" (Đoàn Giỏi) được trích từ tiểu thuyết nào?",
+    "options": [
+      "Dế Mèn phiêu lưu kí",
+      "Tuổi thơ dữ dội",
+      "Những ngày thơ ấu",
+      "Đất rừng phương Nam"
+    ],
+    "answerIndex": 3,
+    "explanation": "\"Đi lấy mật\" là chương 9 của tiểu thuyết \"Đất rừng phương Nam\" (1957) của Đoàn Giỏi. \"Dế Mèn phiêu lưu kí\" của Tô Hoài, \"Những ngày thơ ấu\" là hồi kí của Nguyên Hồng.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/tac-gia-tac-pham-di-lay-mat.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-522",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Tác giả, tác phẩm – Trong lòng mẹ",
+    "content": "Văn bản \"Trong lòng mẹ\" của Nguyên Hồng được trích từ tác phẩm nào, thuộc thể loại gì?",
+    "options": [
+      "Những ngày thơ ấu – hồi kí",
+      "Đất rừng phương Nam – tiểu thuyết",
+      "Những ngày thơ ấu – truyện cổ tích",
+      "Dế Mèn phiêu lưu kí – truyện đồng thoại"
+    ],
+    "answerIndex": 0,
+    "explanation": "\"Trong lòng mẹ\" là chương IV của tập hồi kí \"Những ngày thơ ấu\", Nguyên Hồng kể lại tuổi thơ của chính mình. Đây là chuyện có thật nên không thể là truyện cổ tích.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/tac-gia-tac-pham-trong-long-me.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-523",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Liên kết trong văn bản",
+    "content": "\"Tre giữ làng, giữ nước, giữ mái nhà tranh. Tre là người bạn thân của nông dân.\" Hai câu liên kết với nhau chủ yếu bằng phép nào?",
+    "options": [
+      "Phép thế",
+      "Phép nối",
+      "Phép lặp từ ngữ",
+      "Phép đối"
+    ],
+    "answerIndex": 2,
+    "explanation": "Từ \"tre\" ở câu đầu được lặp lại ở câu sau nên đây là phép lặp. Phép thế cần từ thay thế như \"nó\", \"cây ấy\"; phép nối cần từ nối như \"nhưng\", \"vì vậy\".",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-59.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-524",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Ngữ văn",
+    "topic": "Dấu gạch nối",
+    "content": "Trong tên phiên âm \"Mát-xcơ-va\", dấu \"-\" là dấu gì và dùng để làm gì?",
+    "options": [
+      "Dấu gạch ngang, đánh dấu lời nói trực tiếp",
+      "Dấu gạch nối, nối các tiếng trong từ phiên âm",
+      "Dấu gạch ngang, nối hai địa danh",
+      "Dấu gạch nối, đánh dấu phần chú thích"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dấu gạch nối ngắn hơn dấu gạch ngang, dùng nối các tiếng trong tên phiên âm nước ngoài. Nối hai địa danh (Hà Nội – Vinh) hay đánh dấu chú thích là việc của dấu gạch ngang.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-110.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-525",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "My brother doesn't like ______ up early at weekends.",
+    "options": [
+      "got",
+      "getting",
+      "gets",
+      "gotten"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sau động từ chỉ sở thích \"like\" dùng V-ing (hoặc to V) → getting. got/gotten là dạng quá khứ, gets chia ngôi — đều không đứng sau like.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-1-vocabulary-and-grammar.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-526",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Pronunciation – /ɜː/ and /ə/",
+    "content": "Choose the word whose capitalized part is pronounced differently: nURse, tURn, lEARn, teachER.",
+    "options": [
+      "nURse",
+      "tURn",
+      "lEARn",
+      "teachER"
+    ],
+    "answerIndex": 3,
+    "explanation": "Trong \"teacher\" /ˈtiːtʃə/, -er ở âm tiết không nhấn đọc là /ə/; nurse, turn, learn đều có âm dài /ɜː/ ở âm tiết được nhấn.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-527",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – Healthy living",
+    "content": "______ is a skin problem with red spots on the face. It is common among teenagers.",
+    "options": [
+      "Acne",
+      "Flu",
+      "Cough",
+      "Toothache"
+    ],
+    "answerIndex": 0,
+    "explanation": "Acne là mụn trứng cá, thường gặp ở tuổi dậy thì. flu (cúm), cough (ho), toothache (đau răng) không phải bệnh về da.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-528",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "Last summer, we ______ trees and ______ rubbish in our neighbourhood.",
+    "options": [
+      "plant – pick up",
+      "planting – picking up",
+      "planted – picked up",
+      "planted – pick up"
+    ],
+    "answerIndex": 2,
+    "explanation": "\"Last summer\" là mốc quá khứ nên cả hai động từ đều chia quá khứ đơn: planted, picked up. Phương án \"planted – pick up\" chỉ chia một động từ nên sai.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-529",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – Music and arts",
+    "content": "A ______ is a person who writes music.",
+    "options": [
+      "composer",
+      "painter",
+      "actor",
+      "singer"
+    ],
+    "answerIndex": 0,
+    "explanation": "Composer là nhạc sĩ sáng tác. painter (họa sĩ) vẽ tranh, actor (diễn viên) đóng phim, singer (ca sĩ) hát chứ không nhất thiết sáng tác.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-4-phonetics-and-speaking.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-530",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – Food and drink",
+    "content": "To make an omelette, first ______ the onion into small pieces.",
+    "options": [
+      "pour",
+      "boil",
+      "cut",
+      "drink"
+    ],
+    "answerIndex": 2,
+    "explanation": "\"cut … into small pieces\" là cắt thành miếng nhỏ. pour (rót) dùng cho chất lỏng, boil (luộc) không đi với \"into small pieces\", drink (uống) sai nghĩa.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-531",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – A visit to a school",
+    "content": "Students can borrow books from the school ______.",
+    "options": [
+      "canteen",
+      "gym",
+      "playground",
+      "library"
+    ],
+    "answerIndex": 3,
+    "explanation": "Library (thư viện) là nơi mượn sách. canteen (căng tin) để ăn uống, gym (phòng thể chất) để tập thể thao, playground (sân chơi).",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-532",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Pronunciation – /aɪ/ and /ɪ/",
+    "content": "Choose the word whose capitalized part is pronounced differently: rIde, bIke, sIgn, rIver.",
+    "options": [
+      "rIde",
+      "rIver",
+      "bIke",
+      "sIgn"
+    ],
+    "answerIndex": 1,
+    "explanation": "\"river\" /ˈrɪvə/ có i đọc là /ɪ/; ride, bike, sign đều đọc là /aɪ/. Chú ý \"sign\" /saɪn/ có g câm nhưng i vẫn đọc /aɪ/.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-7-vocabulary-and-grammar.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-533",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – Films",
+    "content": "A film that uses drawings or computer images instead of real actors is called ______.",
+    "options": [
+      "a documentary",
+      "a thriller",
+      "an animated film",
+      "a horror film"
+    ],
+    "answerIndex": 2,
+    "explanation": "Animated film là phim hoạt hình. documentary là phim tài liệu, thriller là phim giật gân, horror film là phim kinh dị — đều thường dùng diễn viên thật.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-534",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "\"______ you go to the Hoi An Lantern Festival last year?\" – \"Yes, I did.\"",
+    "options": [
+      "Did",
+      "Do",
+      "Were",
+      "Have"
+    ],
+    "answerIndex": 0,
+    "explanation": "Có \"last year\" và câu trả lời \"Yes, I did\" → câu hỏi quá khứ đơn với trợ động từ Did. \"Were you go\" sai vì sau were không dùng động từ nguyên mẫu.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-535",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "At the moment, many countries ______ more solar and wind energy.",
+    "options": [
+      "use",
+      "are using",
+      "used",
+      "will using"
+    ],
+    "answerIndex": 1,
+    "explanation": "\"At the moment\" là dấu hiệu thì hiện tại tiếp diễn: are + V-ing → are using. \"used\" là quá khứ; \"will using\" sai cấu trúc.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-CB-536",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – Travelling in the future",
+    "content": "A car that can drive itself without a human driver is called a ______ car.",
+    "options": [
+      "electric",
+      "solar",
+      "flying",
+      "driverless"
+    ],
+    "answerIndex": 3,
+    "explanation": "Driverless car là xe tự lái, không cần tài xế. electric car (xe điện), solar car (xe năng lượng mặt trời), flying car (xe bay) vẫn có thể cần người lái.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-7-vocabulary-and-grammar.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-537",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Hóa học – Nguyên tố hóa học",
+    "content": "Nguyên tố hóa học là tập hợp những nguyên tử cùng loại, có cùng số hạt nào trong hạt nhân?",
+    "options": [
+      "Neutron",
+      "Electron",
+      "Proton",
+      "Proton và neutron"
+    ],
+    "answerIndex": 2,
+    "explanation": "Các nguyên tử cùng nguyên tố có cùng số proton trong hạt nhân. Số neutron có thể khác nhau (đồng vị); electron không nằm trong hạt nhân.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-CB-538",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Hóa học – Bảng tuần hoàn",
+    "content": "Các nguyên tố trong bảng tuần hoàn được sắp xếp theo nguyên tắc nào?",
+    "options": [
+      "Chiều tăng dần điện tích hạt nhân nguyên tử",
+      "Chiều tăng dần số neutron",
+      "Chiều tăng dần số electron lớp ngoài cùng",
+      "Thứ tự chữ cái của kí hiệu hóa học"
+    ],
+    "answerIndex": 0,
+    "explanation": "Bảng tuần hoàn xếp các nguyên tố theo chiều tăng dần điện tích hạt nhân (số hiệu nguyên tử Z). Số electron lớp ngoài cùng chỉ lặp lại theo chu kì, không tăng dần suốt bảng.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-CB-539",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Hóa học – Kim loại, phi kim",
+    "content": "Dãy nào sau đây gồm toàn các nguyên tố phi kim?",
+    "options": [
+      "Zinc, carbon, sulfur, oxygen",
+      "Iron, copper, nitrogen, oxygen",
+      "Sodium, chlorine, carbon, sulfur",
+      "Nitrogen, oxygen, carbon, sulfur"
+    ],
+    "answerIndex": 3,
+    "explanation": "N, O, C, S đều là phi kim. Các dãy còn lại lẫn kim loại: zinc (Zn), iron (Fe), copper (Cu), sodium (Na).",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html",
+      "https://loigiaihay.com/de-thi-giua-ki-2-khtn-7-ket-noi-tri-thuc-de-so-3-a133508.html"
+    ]
+  },
+  {
+    "code": "7-CB-540",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Hóa học – Mô hình nguyên tử",
+    "content": "Nguyên tử nitrogen có 7 electron. Số electron trên các lớp, tính từ trong ra ngoài, là",
+    "options": [
+      "2, 3, 2",
+      "2, 5",
+      "1, 6",
+      "2, 8, 7"
+    ],
+    "answerIndex": 1,
+    "explanation": "Lớp thứ nhất chứa tối đa 2 electron, 5 electron còn lại ở lớp thứ hai: 2, 5. Cách 2, 3, 2 sai vì lớp thứ hai chưa đủ 8 electron thì chưa sang lớp thứ ba.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-CB-541",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Vật lý – Nguồn âm",
+    "content": "Khi loa đang phát nhạc, bộ phận nào của loa là nguồn âm?",
+    "options": [
+      "Màng loa đang dao động",
+      "Thùng loa",
+      "Dây điện nối vào loa",
+      "Nút chỉnh âm lượng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Nguồn âm là vật đang dao động phát ra âm; ở loa, màng loa dao động làm lớp không khí xung quanh dao động theo. Thùng loa chỉ có tác dụng cộng hưởng, định hướng âm.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-CB-542",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Vật lý – Từ phổ",
+    "content": "Từ phổ của một nam châm là",
+    "options": [
+      "Hình dạng bên ngoài của thanh nam châm",
+      "Hình ảnh các cực Bắc, Nam được sơn màu",
+      "Hình ảnh các đường mạt sắt sắp xếp xung quanh nam châm",
+      "Hình ảnh các dòng điện chạy quanh nam châm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rắc mạt sắt quanh nam châm, mạt sắt sắp xếp thành những đường cong gọi là từ phổ, cho hình ảnh trực quan về từ trường. Màu sơn hai cực chỉ để đánh dấu, không phải từ phổ.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html",
+      "https://loigiaihay.com/de-thi-giua-ki-2-khtn-7-ket-noi-tri-thuc-de-so-3-a133508.html"
+    ]
+  },
+  {
+    "code": "7-CB-543",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Vật lý – Ánh sáng, tia sáng",
+    "content": "Vùng tối phía sau vật cản sáng là vùng",
+    "options": [
+      "Chỉ nhận được một phần ánh sáng từ nguồn",
+      "Không nhận được ánh sáng từ nguồn sáng truyền tới",
+      "Nhận được ánh sáng phản xạ từ vật cản",
+      "Có ánh sáng màu đen truyền tới"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vùng tối là vùng không gian phía sau vật cản không nhận được ánh sáng từ nguồn sáng. Vùng chỉ nhận một phần ánh sáng là vùng nửa tối. Không có 'ánh sáng màu đen'.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html"
+    ]
+  },
+  {
+    "code": "7-CB-544",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Vật lý – Tốc độ",
+    "content": "Một xe máy chuyển động với tốc độ 40 km/h. Điều đó có nghĩa là",
+    "options": [
+      "Trong 1 giây, xe đi được 40 km",
+      "Trong 40 giờ, xe đi được 1 km",
+      "Xe đi hết 40 km mất 40 giờ",
+      "Trong 1 giờ, xe đi được quãng đường 40 km"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tốc độ cho biết quãng đường vật đi được trong một đơn vị thời gian; 40 km/h nghĩa là mỗi giờ xe đi được 40 km. Nhầm đơn vị giờ thành giây dẫn tới phương án sai.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html"
+    ]
+  },
+  {
+    "code": "7-CB-545",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Sinh học – Hô hấp tế bào",
+    "content": "Sản phẩm của quá trình hô hấp tế bào là",
+    "options": [
+      "Glucose và oxygen",
+      "Carbon dioxide, nước và năng lượng (ATP)",
+      "Tinh bột và nước",
+      "Oxygen, nước và năng lượng ánh sáng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hô hấp tế bào phân giải glucose nhờ oxygen tạo ra carbon dioxide, nước và giải phóng năng lượng (ATP). Glucose và oxygen là nguyên liệu của hô hấp, cũng là sản phẩm của quang hợp.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-CB-546",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Sinh học – Sinh sản vô tính ở thực vật",
+    "content": "Người ta thường nhân giống khoai tây bằng bộ phận nào?",
+    "options": [
+      "Rễ",
+      "Lá",
+      "Hoa",
+      "Thân củ"
+    ],
+    "answerIndex": 3,
+    "explanation": "Củ khoai tây là thân củ, trên đó có các mắt (chồi) mọc thành cây mới, đây là sinh sản sinh dưỡng. Nhiều bạn nhầm củ khoai tây là rễ củ như củ khoai lang.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-khtn-7-ket-noi-tri-thuc-de-so-1-a134954.html"
+    ]
+  },
+  {
+    "code": "7-CB-547",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Sinh học – Trao đổi nước ở thực vật",
+    "content": "Đa số thực vật trên cạn hấp thụ nước và muối khoáng từ đất chủ yếu nhờ",
+    "options": [
+      "Tế bào lông hút ở rễ",
+      "Tế bào biểu bì lá",
+      "Khí khổng trên lá",
+      "Mạch rây ở thân"
+    ],
+    "answerIndex": 0,
+    "explanation": "Lông hút ở rễ có số lượng lớn, làm tăng diện tích tiếp xúc với đất để hút nước và muối khoáng. Khí khổng là nơi thoát hơi nước; mạch rây vận chuyển chất hữu cơ.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-khtn-7-ket-noi-tri-thuc-de-so-1-a134954.html",
+      "https://loigiaihay.com/de-thi-hoc-ki-2-khtn-7-canh-dieu-de-1-a135291.html"
+    ]
+  },
+  {
+    "code": "7-CB-548",
+    "grade": 7,
+    "level": "basic",
+    "subject": "KHTN",
+    "topic": "Sinh học – Cảm ứng ở thực vật",
+    "content": "Rễ cây mọc dài về phía nguồn nước là biểu hiện của hiện tượng nào?",
+    "options": [
+      "Tính hướng sáng",
+      "Tính hướng tiếp xúc",
+      "Tính hướng nước",
+      "Tính hướng hóa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Rễ sinh trưởng hướng về phía có nước là tính hướng nước, giúp cây lấy được nước. Hướng sáng là phản ứng với ánh sáng, thường thấy ở ngọn và lá.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-khtn-7-ket-noi-tri-thuc-de-so-1-a134954.html"
+    ]
+  },
+  {
+    "code": "7-CB-549",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Các cuộc phát kiến địa lí",
+    "content": "Năm 1492, nhà hàng hải nào được triều đình Tây Ban Nha tài trợ đã đặt chân tới châu Mỹ?",
+    "options": [
+      "Cô-lôm-bô",
+      "Va-xcô đơ Ga-ma",
+      "Đi-a-xơ",
+      "Ma-gien-lăng"
+    ],
+    "answerIndex": 0,
+    "explanation": "Năm 1492, Cô-lôm-bô đến được châu Mỹ. Đi-a-xơ vòng qua mũi cực nam châu Phi (1487), Va-xcô đơ Ga-ma tìm ra đường biển tới Ấn Độ (1497–1498), Ma-gien-lăng đi vòng quanh thế giới (1519–1522).",
+    "source": [
+      "https://vietjack.com/lich-su-7-ct/trac-nghiem-bai-2-cac-cuoc-phat-kien-dia-li.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-550",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Cải cách tôn giáo",
+    "content": "Năm 1517, ai đã khởi xướng phong trào Cải cách tôn giáo ở Đức?",
+    "options": [
+      "Can-vanh",
+      "Mác-tin Lu-thơ",
+      "Lê-ô-na-đô đa Vin-xi",
+      "Cô-péc-ních"
+    ],
+    "answerIndex": 1,
+    "explanation": "Năm 1517, Mác-tin Lu-thơ công bố Luận cương 95 điều ở Đức, mở đầu Cải cách tôn giáo. Can-vanh là nhà cải cách ở Thụy Sĩ sau đó; Lê-ô-na-đô đa Vin-xi và Cô-péc-ních là nhân vật Phục hưng.",
+    "source": [
+      "https://vndoc.com/ly-thuyet-lich-su-7-chan-troi-sang-tao-bai-5-317734",
+      "https://www.vietjack.com/lich-su-7-ct/trac-nghiem-bai-5-phong-trao-cai-cach-ton-giao.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-551",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Ấn Độ thời phong kiến",
+    "content": "Lăng Ta-giơ Ma-han, kiệt tác kiến trúc ở A-gra (Ấn Độ), được xây dựng dưới vương triều nào?",
+    "options": [
+      "Vương triều Gúp-ta",
+      "Vương triều Hồi giáo Đê-li",
+      "Vương triều Mô-gôn",
+      "Vương triều Hác-sa"
+    ],
+    "answerIndex": 2,
+    "explanation": "Lăng Ta-giơ Ma-han là công trình tiêu biểu thời vương triều Mô-gôn (thế kỉ XVI – XIX). Vương triều Gúp-ta và Hác-sa có trước đó nhiều thế kỉ, không thể là đáp án.",
+    "source": [
+      "https://vietjack.com/lich-su-7-ct/trac-nghiem-bai-10-de-quoc-mo-gon.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-552",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Đại Việt thế kỉ X",
+    "content": "Năm 981, ai là người lãnh đạo quân dân Đại Cồ Việt đánh tan quân Tống xâm lược?",
+    "options": [
+      "Đinh Bộ Lĩnh",
+      "Lý Thường Kiệt",
+      "Ngô Quyền",
+      "Lê Hoàn"
+    ],
+    "answerIndex": 3,
+    "explanation": "Năm 981, Lê Hoàn lãnh đạo kháng chiến chống Tống thắng lợi. Lý Thường Kiệt chống Tống lần sau (1075–1077) thời Lý; Ngô Quyền đánh quân Nam Hán năm 938.",
+    "source": [
+      "https://vndoc.com/nguoi-lanh-dao-cuoc-khang-chien-chong-tong-nam-981-la-ai-261223"
+    ]
+  },
+  {
+    "code": "7-CB-553",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Đại Việt thời Lý",
+    "content": "Năm 1070, vua Lý Thánh Tông cho xây dựng công trình nào ở Thăng Long để thờ Khổng Tử?",
+    "options": [
+      "Chùa Một Cột",
+      "Văn Miếu",
+      "Quốc Tử Giám",
+      "Tháp Báo Thiên"
+    ],
+    "answerIndex": 1,
+    "explanation": "Năm 1070, Lý Thánh Tông cho lập Văn Miếu thờ Khổng Tử. Quốc Tử Giám được lập sau đó (1076) làm nơi học tập, dễ nhầm với Văn Miếu; chùa Một Cột xây năm 1049.",
+    "source": [
+      "https://khoahoc.vietjack.com/question/911321/nam-1070-vua-ly-thanh-tong-cho-lap-a-do-sat-vien-b-van-mieu-c-quoc-tu",
+      "https://vndoc.com/van-mieu-duoc-xay-dung-duoi-trieu-vua-nao-261531"
+    ]
+  },
+  {
+    "code": "7-CB-554",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Nhà Hồ",
+    "content": "Thành Tây Đô (thành nhà Hồ), xây dựng năm 1397 và được UNESCO ghi danh là Di sản văn hóa thế giới, nằm ở tỉnh nào?",
+    "options": [
+      "Ninh Bình",
+      "Nghệ An",
+      "Thanh Hóa",
+      "Hà Nội"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thành nhà Hồ ở Thanh Hóa, xây năm 1397, được ghi danh Di sản văn hóa thế giới năm 2011. Ninh Bình có cố đô Hoa Lư thời Đinh – Tiền Lê, dễ nhầm.",
+    "source": [
+      "https://vietjack.com/lich-su-7-cd/cau-hoi-mo-dau-trang-69-bai-18-lich-su-lop-7-ket-noi.jsp",
+      "https://www.sggp.org.vn/thanh-nha-ho-di-san-van-hoa-the-gioi-giua-long-xu-thanh-post714067.html"
+    ]
+  },
+  {
+    "code": "7-CB-555",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Âu",
+    "content": "Phần lớn lãnh thổ châu Âu nằm trong đới thiên nhiên nào?",
+    "options": [
+      "Đới nóng",
+      "Đới lạnh",
+      "Vùng nội chí tuyến",
+      "Đới ôn hòa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Phần lớn lãnh thổ châu Âu nằm trong đới ôn hòa, khí hậu ôn đới. Chỉ một phần nhỏ phía bắc thuộc đới lạnh; châu Âu hoàn toàn nằm ngoài vùng nội chí tuyến.",
+    "source": [
+      "https://vietjack.com/dia-li-7-kn/trac-nghiem-bai-1-vi-tri-dia-li-dac-diem-tu-nhien-chau-au.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-556",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Liên minh châu Âu",
+    "content": "Trụ sở chính của Liên minh châu Âu (EU) được đặt tại thành phố nào?",
+    "options": [
+      "Brúc-xen (Bỉ)",
+      "Pa-ri (Pháp)",
+      "Béc-lin (Đức)",
+      "Luân Đôn (Anh)"
+    ],
+    "answerIndex": 0,
+    "explanation": "Trụ sở của EU đặt tại Brúc-xen, thủ đô nước Bỉ. Pa-ri, Béc-lin là thủ đô các nước thành viên lớn; Anh đã rời EU nên Luân Đôn càng không phải trụ sở.",
+    "source": [
+      "https://vietjack.com/dia-li-7-kn/trac-nghiem-bai-4-lien-minh-chau-au.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-557",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Á",
+    "content": "Đỉnh Ê-vơ-rét, đỉnh núi cao nhất thế giới, thuộc dãy núi nào?",
+    "options": [
+      "An-pơ",
+      "Cô-ca-dơ",
+      "Hi-ma-lay-a",
+      "Thiên Sơn"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đỉnh Ê-vơ-rét (khoảng 8 848 m) thuộc dãy Hi-ma-lay-a ở châu Á. An-pơ là dãy núi ở châu Âu; Cô-ca-dơ và Thiên Sơn đều thấp hơn nhiều.",
+    "source": [
+      "https://vietjack.com/sbt-dia-li-7-ct/bai-tap-3-trang-23-sbt-dia-li-7-chan-troi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-558",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Phi",
+    "content": "Con sông dài nhất châu Phi, chảy qua Ai Cập rồi đổ ra Địa Trung Hải, là sông nào?",
+    "options": [
+      "Sông Công-gô",
+      "Sông Dăm-be-di",
+      "Sông Ni-giê",
+      "Sông Nin"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sông Nin là sông dài nhất châu Phi, đổ ra Địa Trung Hải. Sông Công-gô và Ni-giê đổ ra Đại Tây Dương, sông Dăm-be-di đổ ra Ấn Độ Dương.",
+    "source": [
+      "https://vietjack.com/dia-li-7-kn/trac-nghiem-bai-9-vi-tri-dia-li-dac-diem-tu-nhien-chau-phi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-559",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Mỹ",
+    "content": "Kênh đào Pa-na-ma ở Trung Mỹ nối liền hai đại dương nào?",
+    "options": [
+      "Thái Bình Dương và Đại Tây Dương",
+      "Đại Tây Dương và Ấn Độ Dương",
+      "Thái Bình Dương và Ấn Độ Dương",
+      "Đại Tây Dương và Bắc Băng Dương"
+    ],
+    "answerIndex": 0,
+    "explanation": "Kênh đào Pa-na-ma cắt qua eo đất Trung Mỹ, nối Thái Bình Dương với Đại Tây Dương. Đừng nhầm với kênh Xuy-ê nối Địa Trung Hải với Biển Đỏ để sang Ấn Độ Dương.",
+    "source": [
+      "https://vietjack.com/dia-li-7-cd/trac-nghiem-bai-13-vi-tri-dia-li-pham-vi-va-viec-phat-kien-ra-chau-my.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-560",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Đại Dương",
+    "content": "Loài động vật nào sau đây là loài đặc hữu, biểu tượng của Ô-xtrây-li-a?",
+    "options": [
+      "Hươu cao cổ",
+      "Căng-gu-ru",
+      "Hổ Bengal",
+      "Gấu trắng"
+    ],
+    "answerIndex": 1,
+    "explanation": "Căng-gu-ru (thú có túi) là loài đặc hữu tiêu biểu của Ô-xtrây-li-a. Hươu cao cổ sống ở châu Phi, hổ Bengal ở Nam Á, gấu trắng ở vùng Bắc Cực.",
+    "source": [
+      "https://vietjack.com/sbt-dia-li-7-kn/bai-tap-6-trang-57-sbt-dia-li-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-561",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Tự hào về truyền thống quê hương",
+    "content": "Dân ca Ví, Giặm được UNESCO ghi danh là di sản văn hóa phi vật thể gắn với vùng quê nào?",
+    "options": [
+      "Nghệ An, Hà Tĩnh",
+      "Bắc Ninh, Bắc Giang",
+      "Phú Thọ",
+      "Thừa Thiên Huế"
+    ],
+    "answerIndex": 0,
+    "explanation": "Ví, Giặm là dân ca của xứ Nghệ (Nghệ An, Hà Tĩnh). Bắc Ninh, Bắc Giang gắn với quan họ; Phú Thọ gắn với hát Xoan; Huế gắn với nhã nhạc cung đình.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-562",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Phẩm chất đạo đức",
+    "content": "“Đặt mình vào vị trí của người khác để hiểu được cảm xúc của họ” là biểu hiện của",
+    "options": [
+      "giữ chữ tín",
+      "tính tự lập",
+      "sự cảm thông",
+      "tính tiết kiệm"
+    ],
+    "answerIndex": 2,
+    "explanation": "Cảm thông là đặt mình vào hoàn cảnh người khác để thấu hiểu cảm xúc của họ. Giữ chữ tín là giữ lời hứa, không liên quan đến thấu hiểu cảm xúc.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-563",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Học tập tự giác, tích cực",
+    "content": "Câu “Học bài nào, xào bài ấy” khuyên học sinh điều gì?",
+    "options": [
+      "Mỗi ngày chỉ nên học một bài",
+      "Học thật nhiều bài cùng một lúc",
+      "Học thuộc lòng mà không cần hiểu",
+      "Học xong cần ôn luyện, vận dụng ngay"
+    ],
+    "answerIndex": 3,
+    "explanation": "“Xào bài” là ôn lại, luyện tập; câu này khuyên học đến đâu chắc đến đó, chủ động ôn luyện ngay, là biểu hiện học tập tự giác. Học thuộc lòng không hiểu là học vẹt.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-564",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Giữ chữ tín",
+    "content": "Câu tục ngữ nào sau đây đề cao việc giữ chữ tín?",
+    "options": [
+      "Thương người như thể thương thân",
+      "Một lần bất tín, vạn lần bất tin",
+      "Có chí thì nên",
+      "Uống nước nhớ nguồn"
+    ],
+    "answerIndex": 1,
+    "explanation": "Câu tục ngữ cho thấy chỉ một lần thất hứa là mất lòng tin lâu dài, nên phải giữ chữ tín. “Có chí thì nên” nói về ý chí, “Uống nước nhớ nguồn” nói về lòng biết ơn.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-565",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Bảo tồn di sản văn hóa",
+    "content": "Dân ca quan họ Bắc Ninh thuộc loại di sản văn hóa nào?",
+    "options": [
+      "Di sản văn hóa vật thể",
+      "Di sản văn hóa phi vật thể",
+      "Di sản thiên nhiên",
+      "Danh lam thắng cảnh"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dân ca là sản phẩm tinh thần, được lưu truyền qua trình diễn, nên là di sản văn hóa phi vật thể. Di sản vật thể là những thứ hữu hình như đình, chùa, cổ vật.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-566",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Ứng phó với tâm lí căng thẳng",
+    "content": "Tâm lí căng thẳng ở mức cao hoặc kéo dài có thể gây ra hậu quả gì?",
+    "options": [
+      "Giúp học tập tiến bộ vượt bậc",
+      "Làm cơ thể khỏe mạnh hơn",
+      "Không ảnh hưởng gì đến cuộc sống",
+      "Ảnh hưởng xấu đến sức khỏe thể chất và tinh thần"
+    ],
+    "answerIndex": 3,
+    "explanation": "Căng thẳng cao hoặc kéo dài gây mệt mỏi, mất ngủ, lo âu, làm giảm sút học tập và sức khỏe. Cho rằng căng thẳng không ảnh hưởng gì là chủ quan, dễ bỏ qua dấu hiệu cần hỗ trợ.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-567",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Phòng, chống bạo lực học đường",
+    "content": "Bạo lực học đường là hành vi gây tổn hại về thể chất, tinh thần của người học xảy ra ở đâu?",
+    "options": [
+      "Trong gia đình",
+      "Tại nơi làm việc của cha mẹ",
+      "Trong cơ sở giáo dục hoặc lớp độc lập",
+      "Tại khu vui chơi công cộng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Nghị định 80/2017/NĐ-CP, bạo lực học đường xảy ra trong cơ sở giáo dục hoặc lớp độc lập. Hành vi tương tự xảy ra trong gia đình là bạo lực gia đình.",
+    "source": [
+      "https://loigiaihay.com/ly-thuyet-bai-7-phong-chong-bao-luc-hoc-duong-gdcd-7-ket-noi-tri-thuc-voi-cuoc-song-a112992.html"
+    ]
+  },
+  {
+    "code": "7-CB-568",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Phòng, chống bạo lực học đường",
+    "content": "Nguyên nhân nào sau đây là nguyên nhân chủ quan dẫn đến bạo lực học đường?",
+    "options": [
+      "Học sinh thiếu kĩ năng sống, dễ nóng nảy",
+      "Ảnh hưởng của phim ảnh, trò chơi bạo lực",
+      "Gia đình thiếu quan tâm, giáo dục",
+      "Nhà trường chưa quan tâm đúng mức"
+    ],
+    "answerIndex": 0,
+    "explanation": "Nguyên nhân chủ quan xuất phát từ chính học sinh như tâm sinh lí lứa tuổi, thiếu kĩ năng sống. Phim ảnh, gia đình, nhà trường là yếu tố bên ngoài, tức nguyên nhân khách quan.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-2-giao-duc-cong-dan-lop-7-ket-noi.jsp",
+      "https://loigiaihay.com/ly-thuyet-bai-7-phong-chong-bao-luc-hoc-duong-gdcd-7-ket-noi-tri-thuc-voi-cuoc-song-a112992.html"
+    ]
+  },
+  {
+    "code": "7-CB-569",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Quản lí tiền",
+    "content": "Thành ngữ “Ném tiền qua cửa sổ” phê phán điều gì?",
+    "options": [
+      "Tiết kiệm quá mức",
+      "Cho vay nặng lãi",
+      "Làm giàu chính đáng",
+      "Tiêu xài hoang phí"
+    ],
+    "answerIndex": 3,
+    "explanation": "“Ném tiền qua cửa sổ” chỉ việc tiêu tiền vô ích, hoang phí. Nhiều bạn nhầm sang “keo kiệt”, nhưng thành ngữ này nói về lãng phí chứ không phải tiết kiệm quá mức.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-2-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-570",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Phòng, chống tệ nạn xã hội",
+    "content": "Tệ nạn xã hội gây ra hậu quả nào đối với chính người sa vào?",
+    "options": [
+      "Giúp gia đình giàu có hơn",
+      "Tổn hại sức khỏe, tinh thần, dễ vi phạm pháp luật",
+      "Giúp mở rộng các mối quan hệ lành mạnh",
+      "Giúp học tập tiến bộ hơn"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ma túy, cờ bạc… làm suy kiệt sức khỏe, tinh thần, tốn tiền của và dễ dẫn tới phạm tội. Ảo tưởng “đánh bạc để giàu” là cái bẫy khiến nhiều người sa ngã.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-cuong-on-tap-hoc-ki-2-gdcd-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-571",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Quyền và nghĩa vụ của công dân trong gia đình",
+    "content": "Hành vi nào sau đây của con cái đối với cha mẹ bị pháp luật nghiêm cấm?",
+    "options": [
+      "Ngược đãi, xúc phạm cha mẹ",
+      "Giúp cha mẹ làm việc nhà",
+      "Bày tỏ ý kiến với cha mẹ",
+      "Chăm sóc cha mẹ khi ốm đau"
+    ],
+    "answerIndex": 0,
+    "explanation": "Luật Hôn nhân và gia đình cấm ngược đãi, hành hạ, xúc phạm cha mẹ. Bày tỏ ý kiến lễ phép với cha mẹ là quyền của con, không bị cấm.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-cuong-on-tap-hoc-ki-2-gdcd-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-572",
+    "grade": 7,
+    "level": "basic",
+    "subject": "GDCD",
+    "topic": "Quyền và nghĩa vụ của công dân trong gia đình",
+    "content": "Gia đình là tập hợp những người gắn bó với nhau do",
+    "options": [
+      "cùng học một trường",
+      "cùng làm việc ở một cơ quan",
+      "hôn nhân, huyết thống hoặc quan hệ nuôi dưỡng",
+      "cùng sống trong một khu phố"
+    ],
+    "answerIndex": 2,
+    "explanation": "Theo Luật Hôn nhân và gia đình năm 2014, gia đình gắn kết bởi hôn nhân, huyết thống hoặc nuôi dưỡng. Cùng khu phố chỉ là hàng xóm, không tạo thành gia đình.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-cuong-on-tap-hoc-ki-2-gdcd-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-573",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Máy tính và cộng đồng – Thiết bị vào ra",
+    "content": "Thiết bị nào sau đây vừa là thiết bị vào vừa là thiết bị ra?",
+    "options": [
+      "Máy quét",
+      "Màn hình cảm ứng",
+      "Loa",
+      "Chuột"
+    ],
+    "answerIndex": 1,
+    "explanation": "Màn hình cảm ứng vừa nhận thao tác chạm (vào) vừa hiển thị kết quả (ra). Máy quét và chuột chỉ là thiết bị vào, loa chỉ là thiết bị ra.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-1-thiet-bi-vao-ra.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-574",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Máy tính và cộng đồng – Hệ điều hành",
+    "content": "Chức năng nào sau đây là chức năng của hệ điều hành?",
+    "options": [
+      "Soạn thảo và in một bức thư",
+      "Chỉnh sửa màu sắc cho bức ảnh",
+      "Tính điểm trung bình bằng bảng tính",
+      "Quản lí tệp, thư mục và điều khiển thiết bị"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hệ điều hành quản lí tệp, thư mục, thiết bị và tạo môi trường cho phần mềm ứng dụng chạy. Soạn thư, sửa ảnh, tính điểm là việc của phần mềm ứng dụng.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-2-phan-mem-may-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-575",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Máy tính và cộng đồng – Quản lí dữ liệu",
+    "content": "Hệ điều hành tổ chức các tệp và thư mục trên đĩa theo cấu trúc nào?",
+    "options": [
+      "Cấu trúc hình cây",
+      "Cấu trúc hình tròn",
+      "Cấu trúc hình tháp ngược",
+      "Cấu trúc dạng bảng tính"
+    ],
+    "answerIndex": 0,
+    "explanation": "Thư mục có thể chứa tệp và thư mục con, tạo thành cấu trúc hình cây với gốc là ổ đĩa. Các phương án còn lại không phải cách tổ chức của hệ điều hành.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-3-quan-li-du-lieu-trong-may-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-576",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Máy tính và cộng đồng – Bảo vệ dữ liệu",
+    "content": "Biện pháp nào giúp không bị mất dữ liệu quan trọng khi ổ cứng máy tính bị hỏng?",
+    "options": [
+      "Đặt tên tệp thật ngắn gọn",
+      "Xoá bớt các tệp ít dùng",
+      "Sao lưu dữ liệu sang thiết bị khác hoặc đám mây",
+      "Đổi hình nền máy tính thường xuyên"
+    ],
+    "answerIndex": 2,
+    "explanation": "Sao lưu là tạo bản sao dữ liệu ở nơi khác (ổ ngoài, USB, lưu trữ đám mây) để khôi phục khi máy hỏng. Đặt tên ngắn hay xoá tệp không giúp giữ lại dữ liệu.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-3-quan-li-du-lieu-trong-may-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-577",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Mạng xã hội và kênh trao đổi thông tin",
+    "content": "Theo điều khoản sử dụng của Facebook, người dùng phải đủ bao nhiêu tuổi mới được tự tạo tài khoản?",
+    "options": [
+      "10 tuổi",
+      "16 tuổi",
+      "13 tuổi",
+      "18 tuổi"
+    ],
+    "answerIndex": 2,
+    "explanation": "Facebook (cũng như Instagram, TikTok) yêu cầu người dùng từ 13 tuổi trở lên. Ở Việt Nam, trẻ dưới 16 tuổi dùng mạng xã hội cần cha mẹ hoặc người giám hộ đăng kí tài khoản và giám sát.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-4-mang-xa-hoi-va-mot-so-kenh-trao-doi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-578",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Đạo đức, văn hoá – Nghiện Internet",
+    "content": "Biểu hiện nào sau đây cho thấy một bạn có thể đang nghiện trò chơi trực tuyến?",
+    "options": [
+      "Dùng Internet để tra cứu bài học",
+      "Bỏ ăn, thức khuya, cáu gắt khi không được chơi",
+      "Thỉnh thoảng gọi video cho ông bà",
+      "Đọc báo điện tử vào buổi tối"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nghiện trò chơi trực tuyến thể hiện qua việc không kiểm soát được thời gian chơi, ảnh hưởng ăn ngủ, dễ cáu gắt. Tra cứu bài học hay gọi điện cho người thân là cách dùng Internet hợp lí.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-5-ung-xu-tren-mang.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-579",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Bảng tính – Làm quen với bảng tính",
+    "content": "Trong phần mềm bảng tính, địa chỉ của ô đang được chọn hiển thị ở đâu?",
+    "options": [
+      "Hộp tên (Name Box)",
+      "Thanh công thức",
+      "Thanh trạng thái",
+      "Thẻ Home"
+    ],
+    "answerIndex": 0,
+    "explanation": "Hộp tên ở bên trái thanh công thức cho biết địa chỉ ô hiện thời, ví dụ D9. Thanh công thức hiển thị nội dung hoặc công thức của ô chứ không phải địa chỉ.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-6-lam-quen-voi-phan-mem-bang-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-580",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Bảng tính – Nhập dữ liệu",
+    "content": "Khi nhập vào ô tính, dữ liệu kiểu số mặc định được căn lề như thế nào?",
+    "options": [
+      "Căn thẳng lề trái",
+      "Căn giữa ô",
+      "Căn đều hai bên",
+      "Căn thẳng lề phải"
+    ],
+    "answerIndex": 3,
+    "explanation": "Theo mặc định, dữ liệu số được căn thẳng lề phải, còn dữ liệu kí tự (văn bản) căn thẳng lề trái. Nhờ vậy có thể nhận ra ô số nào bị nhập nhầm thành văn bản.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-6-lam-quen-voi-phan-mem-bang-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-581",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Bảng tính – Trình bày bảng tính",
+    "content": "Muốn gộp các ô A1:E1 thành một ô và đặt tiêu đề bảng vào giữa, em dùng lệnh nào?",
+    "options": [
+      "Wrap Text",
+      "Insert",
+      "AutoSum",
+      "Merge & Center"
+    ],
+    "answerIndex": 3,
+    "explanation": "Merge & Center (nhóm Alignment, thẻ Home) gộp các ô thành một và căn giữa nội dung. Wrap Text chỉ ngắt dòng trong ô; AutoSum dùng để tính tổng.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-9-trinh-bay-bang-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-582",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Trình chiếu – Định dạng trang chiếu",
+    "content": "Khi chọn màu chữ cho trang chiếu, em nên chọn thế nào?",
+    "options": [
+      "Tương phản với màu nền",
+      "Cùng màu với màu nền",
+      "Mỗi chữ một màu cho đẹp",
+      "Màu nhạt hơn màu nền"
+    ],
+    "answerIndex": 0,
+    "explanation": "Màu chữ tương phản với màu nền (ví dụ chữ tối trên nền sáng) giúp người xem đọc rõ. Dùng nhiều màu hoặc màu gần với màu nền làm chữ khó đọc.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-12-dinh-dang-doi-tuong-tren-trang-chieu.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-583",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Trình chiếu – Chèn hình ảnh",
+    "content": "Để chèn một hình ảnh có sẵn trong máy tính vào trang chiếu, em dùng lệnh nào?",
+    "options": [
+      "Insert > Audio",
+      "Insert > Pictures",
+      "Home > New Slide",
+      "Design > Themes"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thẻ Insert chứa lệnh Pictures để chèn ảnh từ máy tính. Audio dùng chèn âm thanh, New Slide thêm trang chiếu mới, Themes thay đổi mẫu thiết kế.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-12-dinh-dang-doi-tuong-tren-trang-chieu.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-584",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Tin học",
+    "topic": "Giải quyết vấn đề – Tìm kiếm nhị phân",
+    "content": "Điều kiện để áp dụng được thuật toán tìm kiếm nhị phân trên một dãy là gì?",
+    "options": [
+      "Dãy có số phần tử chẵn",
+      "Dãy chỉ gồm các số dương",
+      "Dãy đã được sắp xếp",
+      "Dãy không có phần tử trùng nhau"
+    ],
+    "answerIndex": 2,
+    "explanation": "Tìm kiếm nhị phân so sánh với phần tử giữa rồi bỏ đi một nửa, nên dãy phải được sắp xếp. Số phần tử chẵn hay lẻ, âm hay dương đều không ảnh hưởng.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-15-thuat-toan-tim-kiem-nhi-phan.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-585",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Vai trò của trồng trọt",
+    "content": "Trồng mía để sản xuất đường, trồng cà phê để chế biến cà phê bột thể hiện vai trò nào của trồng trọt?",
+    "options": [
+      "Cung cấp thức ăn cho chăn nuôi",
+      "Bảo vệ môi trường, chống xói mòn",
+      "Cung cấp nguyên liệu cho công nghiệp chế biến",
+      "Tạo cảnh quan cho du lịch sinh thái"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mía, cà phê là nguyên liệu cho nhà máy đường, nhà máy chế biến cà phê, thể hiện vai trò cung cấp nguyên liệu cho công nghiệp. Chúng không phải thức ăn chăn nuôi.",
+    "source": [
+      "https://vietjack.com/giai-bai-tap-cong-nghe-7/trac-nghiem-vai-tro-nhiem-vu-cua-trong-trot.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-586",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Phòng trừ sâu, bệnh hại",
+    "content": "Thả ong mắt đỏ để diệt trứng sâu hại lúa thuộc biện pháp phòng trừ sâu, bệnh nào?",
+    "options": [
+      "Biện pháp sinh học",
+      "Biện pháp hóa học",
+      "Biện pháp thủ công",
+      "Biện pháp kiểm dịch thực vật"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dùng sinh vật có ích (thiên địch như ong mắt đỏ) để diệt sâu hại là biện pháp sinh học. Biện pháp hóa học dùng thuốc trừ sâu; thủ công là bắt sâu, ngắt lá bằng tay.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-3-gieo-trong-cham-soc-va-phong-tru-sau.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-587",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Chăm sóc cây trồng",
+    "content": "Sau khi gieo trồng, việc tỉa bỏ cây yếu và dặm thêm cây vào chỗ trống nhằm mục đích chính nào?",
+    "options": [
+      "Bổ sung chất dinh dưỡng cho đất",
+      "Diệt sâu, bệnh hại cây trồng",
+      "Giúp đất giữ nước tốt hơn",
+      "Bảo đảm mật độ cây hợp lí, đồng đều"
+    ],
+    "answerIndex": 3,
+    "explanation": "Tỉa, dặm giúp ruộng có đủ cây, cây khỏe, phân bố đều. Bón phân mới bổ sung dinh dưỡng; tỉa dặm không có tác dụng diệt sâu bệnh hay giữ nước.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-3-gieo-trong-cham-soc-va-phong-tru-sau.jsp",
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-2-cong-nghe-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-588",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Trồng trọt công nghệ cao",
+    "content": "Kĩ thuật trồng cây không dùng đất, rễ cây được nhúng trong dung dịch dinh dưỡng gọi là gì?",
+    "options": [
+      "Trồng cây trong nhà kính",
+      "Trồng cây thủy canh",
+      "Trồng cây theo hàng, theo luống",
+      "Trồng xen canh"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thủy canh là trồng cây trong dung dịch chứa chất dinh dưỡng, không dùng đất. Nhà kính chỉ là công trình che chắn; xen canh là trồng nhiều loại cây trên cùng diện tích.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-ct/trac-nghiem-bai-2-cac-phuong-thuc-trong-trot-o-viet-nam.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-589",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Lâm nghiệp – Các loại rừng",
+    "content": "Vườn quốc gia Cúc Phương thuộc loại rừng nào theo mục đích sử dụng?",
+    "options": [
+      "Rừng đặc dụng",
+      "Rừng phòng hộ",
+      "Rừng sản xuất",
+      "Rừng trồng lấy gỗ"
+    ],
+    "answerIndex": 0,
+    "explanation": "Vườn quốc gia, khu bảo tồn thiên nhiên là rừng đặc dụng, dùng để bảo tồn thiên nhiên, nguồn gen, nghiên cứu. Rừng sản xuất mới dùng để kinh doanh gỗ.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-7-gioi-thieu-ve-rung.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-590",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Lâm nghiệp – Trồng rừng",
+    "content": "Ở các tỉnh miền Bắc nước ta, thời vụ trồng rừng chính là khi nào?",
+    "options": [
+      "Mùa hè",
+      "Mùa đông",
+      "Mùa xuân và mùa thu",
+      "Chỉ vào mùa mưa lũ"
+    ],
+    "answerIndex": 2,
+    "explanation": "Miền Bắc trồng rừng vào mùa xuân và mùa thu khi thời tiết ấm, đủ ẩm, cây dễ sống. Mùa đông lạnh, khô; mùa mưa là thời vụ trồng rừng của miền Nam.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-ct/trac-nghiem-bai-7-trong-cham-soc-va-bao-ve-rung.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-591",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Lâm nghiệp – Trồng rừng bằng cây con có bầu",
+    "content": "Khi trồng cây rừng con có bầu, cần làm gì với vỏ bầu (túi ni lông) trước khi đặt cây xuống hố?",
+    "options": [
+      "Giữ nguyên vỏ bầu để bảo vệ rễ",
+      "Chỉ đục vài lỗ nhỏ trên vỏ bầu",
+      "Ngâm bầu vào nước cho mềm vỏ",
+      "Rạch và bỏ vỏ bầu, giữ nguyên bầu đất"
+    ],
+    "answerIndex": 3,
+    "explanation": "Phải rạch bỏ vỏ bầu để rễ phát triển ra đất, nhưng giữ bầu đất không vỡ để cây không bị tổn thương. Để nguyên vỏ ni lông làm rễ bị bó, cây chậm lớn.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-ct/trac-nghiem-bai-7-trong-cham-soc-va-bao-ve-rung.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-592",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Chăn nuôi – Ngành nghề trong chăn nuôi",
+    "content": "Người làm công việc phòng bệnh, khám và chữa bệnh cho vật nuôi là ai?",
+    "options": [
+      "Kĩ sư chăn nuôi",
+      "Bác sĩ thú y",
+      "Kĩ sư trồng trọt",
+      "Kĩ sư lâm nghiệp"
+    ],
+    "answerIndex": 1,
+    "explanation": "Bác sĩ thú y phòng bệnh, khám và chữa bệnh cho vật nuôi. Kĩ sư chăn nuôi chủ yếu chọn giống, nhân giống, chế biến thức ăn, chăm sóc vật nuôi.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-9-gioi-thieu-ve-chan-nuoi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-593",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Chăn nuôi – Phương thức chăn nuôi",
+    "content": "Phương thức chăn nuôi tập trung, số lượng vật nuôi lớn, đầu tư nhiều về chuồng trại và máy móc là phương thức nào?",
+    "options": [
+      "Chăn nuôi nông hộ",
+      "Chăn thả tự do",
+      "Chăn nuôi trang trại",
+      "Chăn nuôi nhỏ lẻ trong vườn"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chăn nuôi trang trại có quy mô lớn, đầu tư lớn, năng suất cao. Chăn nuôi nông hộ là nuôi tại hộ gia đình với số lượng ít, chi phí thấp.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-9-gioi-thieu-ve-chan-nuoi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-594",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Chăn nuôi – Phòng, trị bệnh cho vật nuôi",
+    "content": "Khi phát hiện một con lợn trong đàn có dấu hiệu mắc bệnh truyền nhiễm, người chăn nuôi cần làm gì trước tiên?",
+    "options": [
+      "Bán ngay con lợn đó ra chợ",
+      "Tiếp tục nuôi chung, theo dõi thêm",
+      "Tự mua kháng sinh tiêm cho cả đàn",
+      "Cách li con ốm và báo cán bộ thú y"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cách li con ốm ngăn bệnh lây cho cả đàn, cán bộ thú y sẽ chẩn đoán, chữa trị đúng thuốc. Bán lợn bệnh làm lây lan dịch; tự tiêm kháng sinh có thể sai thuốc, sai liều.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-2-cong-nghe-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-595",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Thủy sản – Nuôi cá ao",
+    "content": "Cách thả cá giống vào ao nào sau đây là đúng kĩ thuật?",
+    "options": [
+      "Ngâm túi cá trong nước ao 15–20 phút rồi mới thả",
+      "Trút nhanh cả túi cá xuống ao",
+      "Thả cá vào lúc trưa nắng gắt",
+      "Bắt từng con thả ra giữa ao"
+    ],
+    "answerIndex": 0,
+    "explanation": "Ngâm túi cá trong ao 15–20 phút để nhiệt độ nước trong túi và nước ao cân bằng, cá không bị sốc. Trút cả túi hay thả lúc nắng gắt dễ làm cá chết.",
+    "source": [
+      "https://vietjack.com/sbt-cong-nghe-7-kn/cau-9-trang-48-sbt-cong-nghe-7-ket-noi.jsp",
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-15-nuoi-ca-ao.jsp"
+    ]
+  },
+  {
+    "code": "7-CB-596",
+    "grade": 7,
+    "level": "basic",
+    "subject": "Công nghệ",
+    "topic": "Thủy sản – Bảo vệ nguồn lợi thủy sản",
+    "content": "Hành động nào sau đây gây hại cho nguồn lợi thủy sản?",
+    "options": [
+      "Thả cá giống để tái tạo nguồn lợi",
+      "Dùng xung điện, chất nổ để đánh bắt cá",
+      "Xử lí nước thải trước khi thải ra sông",
+      "Đánh bắt đúng mùa vụ, đúng kích cỡ"
+    ],
+    "answerIndex": 1,
+    "explanation": "Xung điện, chất nổ giết cả cá con, trứng và sinh vật khác, hủy hoại môi trường nên bị cấm. Các việc còn lại đều góp phần bảo vệ nguồn lợi thủy sản.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-ct/trac-nghiem-bai-14-bao-ve-moi-truong-va-nguon-loi-thuy-san.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-501",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Giá trị tuyệt đối – Tổng các số không âm",
+    "content": "Cho x, y thỏa mãn (x − 1)^2 + |3x − 2y + 5| = 0. Giá trị của B = 2x + y là",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "5"
+    ],
+    "answerIndex": 2,
+    "explanation": "Vì (x − 1)^2 ≥ 0 và |3x − 2y + 5| ≥ 0 nên tổng bằng 0 khi cả hai bằng 0: x = 1 và 3 − 2y + 5 = 0, suy ra y = 4. Vậy B = 2 · 1 + 4 = 6.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-lam-thao-ptho-2024-2025.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-502",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Dãy tỉ số bằng nhau",
+    "content": "Cho x/2 = y/3, y/4 = z/5 và x + y + z = 70. Giá trị của z là",
+    "options": [
+      "30",
+      "25",
+      "35",
+      "15"
+    ],
+    "answerIndex": 0,
+    "explanation": "x/2 = y/3 ⇒ x/8 = y/12; y/4 = z/5 ⇒ y/12 = z/15. Vậy x/8 = y/12 = z/15 = 70/35 = 2, nên z = 30. Sai lầm thường gặp: cộng 2 + 3 + 5 = 10 rồi tính z = 70 : 10 · 5 = 35.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-lam-thao-ptho-2024-2025.jsp",
+      "https://loigiaihay.com/de-thi-giua-ki-2-toan-7-ket-noi-tri-thuc-de-so-7-a155575.html"
+    ]
+  },
+  {
+    "code": "7-NC-503",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Dãy tỉ số bằng nhau – Bài toán thực tế",
+    "content": "Hai lớp 7A, 7B có tổng 82 học sinh. Nếu chuyển 4 học sinh từ 7A sang 7C thì số học sinh ba lớp 7A, 7B, 7C tỉ lệ với 6; 7; 8. Số học sinh lớp 7C lúc đầu là",
+    "options": [
+      "48",
+      "40",
+      "42",
+      "44"
+    ],
+    "answerIndex": 3,
+    "explanation": "Sau khi chuyển: (a − 4)/6 = b/7 = (c + 4)/8, với (a − 4) + b = 82 − 4 = 78. Mỗi phần bằng 78 : 13 = 6, nên c + 4 = 48, c = 44. Đáp án 48 là số học sinh 7C sau khi chuyển.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-gia-binh-bninh-2024-2025.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-504",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Số nguyên tố – Chia hết",
+    "content": "Với mọi số nguyên tố p > 3, khẳng định nào sau đây luôn đúng?",
+    "options": [
+      "p^2 − 1 chia hết cho 48",
+      "p^2 − 1 chia hết cho 24",
+      "p^2 + 1 chia hết cho 3",
+      "p^2 − 1 chia hết cho 9"
+    ],
+    "answerIndex": 1,
+    "explanation": "p lẻ nên p − 1, p + 1 là hai số chẵn liên tiếp, tích chia hết cho 8; p không chia hết cho 3 nên p − 1 hoặc p + 1 chia hết cho 3. Vậy p^2 − 1 chia hết cho 24. Với p = 5: 24 không chia hết cho 48, 9 và 26 không chia hết cho 3.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-gia-binh-bninh-2024-2025.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-505",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Đa thức một biến – Tổng các hệ số",
+    "content": "Khai triển (3x − 2)^2024 thành đa thức. Tổng tất cả các hệ số của đa thức đó (kể cả hệ số tự do) bằng",
+    "options": [
+      "0",
+      "1",
+      "−1",
+      "3^2024"
+    ],
+    "answerIndex": 1,
+    "explanation": "Tổng các hệ số của đa thức P(x) bằng P(1). Ở đây P(1) = (3 · 1 − 2)^2024 = 1^2024 = 1. Đáp án 3^2024 chỉ là hệ số cao nhất; đáp án 0 do nhầm với P(0) hoặc với nghiệm.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-lam-thao-ptho-2024-2025.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-506",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Tam giác cân – Góc 30°",
+    "content": "Tam giác ABC cân tại A có ∠A = 120°, BC = 9 cm. Đường thẳng vuông góc với AB tại A cắt BC tại D. Độ dài BD là",
+    "options": [
+      "3 cm",
+      "4,5 cm",
+      "4 cm",
+      "6 cm"
+    ],
+    "answerIndex": 3,
+    "explanation": "∠B = ∠C = 30°; ∠DAC = 120° − 90° = 30° = ∠C nên ΔADC cân tại D, DA = DC. ΔABD vuông tại A có ∠B = 30° nên AD = BD : 2. Suy ra BD = 2DC, BD = 9 · 2/3 = 6 cm. Đáp án 3 cm là độ dài DC.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-lam-thao-ptho-2024-2025.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-507",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Tính chất ba đường phân giác",
+    "content": "Tam giác ABC có ∠A = 70°. Các tia phân giác của góc B và góc C cắt nhau tại I. Số đo góc BIC là",
+    "options": [
+      "125°",
+      "110°",
+      "145°",
+      "135°"
+    ],
+    "answerIndex": 0,
+    "explanation": "∠B + ∠C = 180° − 70° = 110° nên ∠IBC + ∠ICB = 55°. Do đó ∠BIC = 180° − 55° = 125° (= 90° + ∠A/2). Đáp án 110° là ∠B + ∠C; 145° do tính 180° − ∠A/2.",
+    "source": [
+      "https://vietjack.com/de-thi/de-thi-hoc-sinh-gioi-toan-7-phong-gddt-lam-thao-ptho-2024-2025.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-508",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Toán",
+    "topic": "Hình hộp chữ nhật – Thể tích",
+    "content": "Một bể cá hình hộp chữ nhật dài 80 cm, rộng 50 cm, cao 45 cm. Mực nước cách miệng bể 5 cm. Thể tích nước trong bể là",
+    "options": [
+      "180 lít",
+      "20 lít",
+      "160 lít",
+      "16 lít"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chiều cao mực nước: 45 − 5 = 40 cm. Thể tích nước: 80 · 50 · 40 = 160 000 cm³ = 160 dm³ = 160 lít. Đáp án 180 lít do dùng cả chiều cao bể; 16 lít do đổi đơn vị sai.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-toan-7-de-so-13-ket-noi-tri-thuc-a160055.html"
+    ]
+  },
+  {
+    "code": "7-NC-509",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Từ láy – Láy bộ phận",
+    "content": "Nhóm nào sau đây gồm toàn từ láy bộ phận lặp lại phần vần?",
+    "options": [
+      "mênh mông, xinh xắn, ngơ ngác",
+      "chênh vênh, lao xao, liêu xiêu",
+      "xanh xanh, đo đỏ, ào ào",
+      "lao xao, mếu máo, miên man"
+    ],
+    "answerIndex": 1,
+    "explanation": "Chênh vênh, lao xao, liêu xiêu giống nhau ở vần (ênh, ao, iêu) mà khác phụ âm đầu. Mênh mông, mếu máo, miên man lặp phụ âm đầu; xanh xanh, đo đỏ là láy toàn bộ.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-17.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-510",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Nói giảm nói tránh – Vận dụng",
+    "content": "Trong trường hợp nào KHÔNG nên dùng cách nói giảm nói tránh?",
+    "options": [
+      "Báo tin buồn cho người nhà bệnh nhân",
+      "Góp ý bài làm còn yếu của bạn",
+      "Nhắc đến người đã mất một cách kính trọng",
+      "Ghi biên bản cần thông tin chính xác"
+    ],
+    "answerIndex": 3,
+    "explanation": "Biên bản, văn bản hành chính cần nói thẳng, rõ, khách quan nên không dùng nói giảm nói tránh. Ba tình huống còn lại đều cần sự tế nhị để tránh đau buồn hoặc mất lòng.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-42.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-511",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Biện pháp tu từ – Ẩn dụ",
+    "content": "Câu tục ngữ \"Ăn quả nhớ kẻ trồng cây\" sử dụng kiểu ẩn dụ nào?",
+    "options": [
+      "Ẩn dụ cách thức",
+      "Ẩn dụ hình thức",
+      "Ẩn dụ chuyển đổi cảm giác",
+      "Hoán dụ bộ phận – toàn thể"
+    ],
+    "answerIndex": 0,
+    "explanation": "\"Ăn quả\" chỉ cách hưởng thụ thành quả, \"trồng cây\" chỉ cách làm ra thành quả: ẩn dụ dựa trên sự tương đồng về cách thức. Câu không chuyển đổi cảm giác hay lấy bộ phận gọi toàn thể.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-92.jsp",
+      "https://vietjack.com/soan-van-lop-6-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-113.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-512",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Số từ",
+    "content": "Câu nào sau đây có số từ chỉ số lượng ước chừng?",
+    "options": [
+      "Lớp em có ba mươi lăm học sinh.",
+      "Lan đứng thứ hai trong cuộc thi.",
+      "Vài hôm nữa, em sẽ về quê thăm bà.",
+      "Nhà em nuôi hai con mèo."
+    ],
+    "answerIndex": 2,
+    "explanation": "\"Vài\" chỉ số lượng không xác định chính xác, đó là số từ ước chừng. \"Ba mươi lăm\", \"hai\" (con mèo) chỉ số lượng chính xác; \"thứ hai\" chỉ thứ tự.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/trac-nghiem-thuc-hanh-tieng-viet-trang-64.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-513",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Truyện ngụ ngôn – Đọc hiểu",
+    "content": "Truyện: \"Chuột khoe mình chạy nhanh nhất rừng. Mải ngoảnh lại chế giễu rùa chậm chạp, chuột vấp gốc cây, ngã sõng soài.\" Bài học phù hợp nhất là gì?",
+    "options": [
+      "Phải luyện tập để chạy thật nhanh",
+      "Nên sống một mình để tránh rắc rối",
+      "Không nên kiêu ngạo, chế giễu người khác",
+      "Cần biết tiết kiệm thời gian"
+    ],
+    "answerIndex": 2,
+    "explanation": "Chuột ngã vì mải khoe khoang và chê bai bạn, nên truyện phê phán thói kiêu ngạo. Truyện không bàn tới việc luyện chạy hay tiết kiệm thời gian.",
+    "source": [
+      "https://www.vietjack.com/soan-van-7-kn/tri-thuc-ngu-van-trang-5.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-514",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Tục ngữ – Phân loại",
+    "content": "Câu tục ngữ nào sau đây đúc kết kinh nghiệm về con người và xã hội?",
+    "options": [
+      "Uống nước nhớ nguồn",
+      "Chuồn chuồn bay thấp thì mưa",
+      "Nhất nước, nhì phân, tam cần, tứ giống",
+      "Ráng mỡ gà, có nhà thì giữ"
+    ],
+    "answerIndex": 0,
+    "explanation": "\"Uống nước nhớ nguồn\" khuyên con người biết ơn, thuộc nhóm tục ngữ về con người, xã hội. Câu về chuồn chuồn, ráng mỡ gà nói thời tiết; câu \"nhất nước...\" nói kinh nghiệm trồng trọt.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/tac-gia-tac-pham-mot-so-cau-tuc-ngu-viet-nam.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-515",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Nói quá và nói khoác",
+    "content": "Điểm khác nhau cơ bản giữa biện pháp nói quá và nói khoác là gì?",
+    "options": [
+      "Nói quá chỉ dùng trong thơ, nói khoác trong văn",
+      "Nói quá phóng đại, còn nói khoác thì không",
+      "Nói quá luôn gây cười, nói khoác luôn gây buồn",
+      "Nói quá để nhấn mạnh, biểu cảm; nói khoác để khoe khoang"
+    ],
+    "answerIndex": 3,
+    "explanation": "Cả hai đều phóng đại, nhưng nói quá nhằm nhấn mạnh, tăng sức biểu cảm; còn nói khoác nhằm khoe khoang, khiến người nghe tin điều không có thật. Nói khoác cũng phóng đại nên phương án kia sai.",
+    "source": [
+      "https://www.vietjack.com/soan-van-7-kn/tri-thuc-ngu-van-trang-5.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-516",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Ngữ văn",
+    "topic": "Ngôi kể – Đi lấy mật",
+    "content": "Đoạn trích \"Đi lấy mật\" được kể bằng lời nhân vật An xưng \"tôi\". Cách kể này có tác dụng chủ yếu gì?",
+    "options": [
+      "Người kể biết hết suy nghĩ của mọi nhân vật",
+      "Lời kể tự nhiên, chân thực, bộc lộ cảm xúc của An",
+      "Làm câu chuyện mang màu sắc kì ảo",
+      "Giúp người kể đứng ngoài, kể khách quan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Người kể ngôi thứ nhất là An trực tiếp trải nghiệm chuyến đi nên lời kể chân thực, giàu cảm xúc. Biết hết suy nghĩ mọi nhân vật là ưu thế của người kể ngôi thứ ba toàn tri.",
+    "source": [
+      "https://vietjack.com/soan-van-lop-7-kn/tac-gia-tac-pham-di-lay-mat.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-517",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Pronunciation – Word stress",
+    "content": "Choose the word that has a different stress pattern from the others: Canada, England, Scotland, Australia.",
+    "options": [
+      "Canada",
+      "England",
+      "Australia",
+      "Scotland"
+    ],
+    "answerIndex": 2,
+    "explanation": "Australia /ɒˈstreɪliə/ nhấn âm tiết thứ hai; Canada, England, Scotland đều nhấn âm tiết thứ nhất.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-4-phonetics-and-speaking.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-518",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "Find the mistake: \"My sister enjoys to go swimming in the summer.\"",
+    "options": [
+      "to go",
+      "enjoys",
+      "swimming",
+      "in the summer"
+    ],
+    "answerIndex": 0,
+    "explanation": "Sau \"enjoy\" phải dùng V-ing, không dùng to V → sửa \"to go\" thành \"going\". \"go swimming\" là cụm đúng.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-1-vocabulary-and-grammar.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-519",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "Choose the sentence closest in meaning: \"My hobby is different from yours.\"",
+    "options": [
+      "My hobby is the same as yours.",
+      "My hobby is not the same as yours.",
+      "My hobby is as same as yours.",
+      "My hobby is not the same like yours."
+    ],
+    "answerIndex": 1,
+    "explanation": "\"different from\" = \"not the same as\". \"as same as\" và \"the same like\" sai cấu trúc; \"the same as\" (khẳng định) ngược nghĩa.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-4-phonetics-and-speaking.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-520",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "Choose the sentence closest in meaning: \"My school is 3 km from my house.\"",
+    "options": [
+      "It takes 3 km from my house to my school.",
+      "It is 3 km between my house to my school.",
+      "It is far 3 km from my house to my school.",
+      "It is 3 km from my house to my school."
+    ],
+    "answerIndex": 3,
+    "explanation": "Nói khoảng cách dùng \"It is + khoảng cách + from A to B\". \"It takes\" dùng cho thời gian; \"between … to\" sai (phải là between … and); không dùng \"far\" khi đã nêu số km.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-7-vocabulary-and-grammar.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-521",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "Eat more vegetables and do exercise regularly, ______ you will be healthier.",
+    "options": [
+      "and",
+      "or",
+      "but",
+      "so"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mệnh lệnh + \"and\" + kết quả tốt: làm vậy thì sẽ… \"or\" dùng khi kết quả là hậu quả xấu (nếu không làm thì…), \"but\", \"so\" không hợp.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-NC-522",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Vocabulary – Word form (Energy sources)",
+    "content": "Solar energy is ______; we can never use it all up. (LIMIT)",
+    "options": [
+      "limited",
+      "limiting",
+      "limitation",
+      "unlimited"
+    ],
+    "answerIndex": 3,
+    "explanation": "\"never use it all up\" → vô hạn → unlimited (tiền tố un- mang nghĩa phủ định). \"limited\" là có hạn, ngược nghĩa; limitation là danh từ.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-NC-523",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Pronunciation – /ʃ/ and /ʒ/",
+    "content": "Choose the word whose capitalized part is pronounced differently: musiCIan, uSUally, pleaSUre, viSIon.",
+    "options": [
+      "uSUally",
+      "musiCIan",
+      "pleaSUre",
+      "viSIon"
+    ],
+    "answerIndex": 1,
+    "explanation": "\"musician\" /mjuˈzɪʃn/: -ci- đọc là /ʃ/; usually, pleasure, vision có s đọc là /ʒ/.",
+    "source": [
+      "https://vietjack.com/trac-nghiem-tieng-anh-7-moi/unit-4-phonetics-and-speaking.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-524",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tiếng Anh",
+    "topic": "Grammar",
+    "content": "Find the mistake: \"Last year, our class collect old clothes for poor children in the mountains.\"",
+    "options": [
+      "Last year",
+      "old clothes",
+      "collect",
+      "for"
+    ],
+    "answerIndex": 2,
+    "explanation": "\"Last year\" là dấu hiệu quá khứ đơn → \"collect\" phải sửa thành \"collected\". Các phần còn lại đúng.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-tieng-anh-7-global-success-de-so-7-a154574.html"
+    ]
+  },
+  {
+    "code": "7-NC-525",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Hóa học – Phần trăm khối lượng nguyên tố",
+    "content": "Phần trăm khối lượng của potassium trong phân kali K₂SO₄ là bao nhiêu? (K = 39, S = 32, O = 16)",
+    "options": [
+      "Khoảng 22,4%",
+      "Khoảng 44,8%",
+      "Khoảng 55,2%",
+      "Khoảng 36,8%"
+    ],
+    "answerIndex": 1,
+    "explanation": "M(K₂SO₄) = 2 . 39 + 32 + 4 . 16 = 174 amu; %K = 78 : 174 . 100% ≈ 44,8%. Đáp án 22,4% là quên nhân 2 nguyên tử K; 36,8% là phần trăm của oxygen.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-8-a124146.html"
+    ]
+  },
+  {
+    "code": "7-NC-526",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Hóa học – Lập công thức hóa học",
+    "content": "Oxide của nguyên tố R (hóa trị III) có khối lượng phân tử là 102 amu. Nguyên tố R là (O = 16)",
+    "options": [
+      "Iron (Fe = 56)",
+      "Chromium (Cr = 52)",
+      "Boron (B = 11)",
+      "Aluminium (Al = 27)"
+    ],
+    "answerIndex": 3,
+    "explanation": "R hóa trị III nên oxide là R₂O₃: 2R + 3 . 16 = 102 ⇒ R = 27, đó là aluminium. Nếu viết nhầm công thức RO thì sẽ ra R = 86, không ứng với phương án nào.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-2-khtn-7-ket-noi-tri-thuc-de-so-1-a134954.html",
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html"
+    ]
+  },
+  {
+    "code": "7-NC-527",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Hóa học – Khối lượng phân tử",
+    "content": "Phân tử X₂O nặng gấp 31 lần phân tử hydrogen H₂. Nguyên tố X là (H = 1, O = 16, Na = 23, K = 39)",
+    "options": [
+      "Sodium (Na)",
+      "Potassium (K)",
+      "Lithium (Li)",
+      "Copper (Cu)"
+    ],
+    "answerIndex": 0,
+    "explanation": "M(X₂O) = 31 . 2 = 62 amu ⇒ 2X + 16 = 62 ⇒ X = 23, là sodium. Nếu nhầm M(H₂) = 1 thì ra 2X = 15, vô lí.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html",
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-8-a124146.html"
+    ]
+  },
+  {
+    "code": "7-NC-528",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Vật lý – Tốc độ",
+    "content": "Một con chuột túi chạy với tốc độ không đổi, trong 12 phút đi được 9 km. Tốc độ của chuột túi là",
+    "options": [
+      "0,75 km/h",
+      "108 km/h",
+      "45 km/h",
+      "27 km/h"
+    ],
+    "answerIndex": 2,
+    "explanation": "Đổi 12 phút = 0,2 h; v = s : t = 9 : 0,2 = 45 km/h. Đáp án 0,75 km/h là lấy 9 : 12 mà không đổi phút ra giờ.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-NC-529",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Vật lý – Phản xạ ánh sáng",
+    "content": "Chiếu một tia sáng cố định tới gương phẳng. Nếu quay gương quanh trục vuông góc mặt phẳng tới một góc 15° thì tia phản xạ quay một góc",
+    "options": [
+      "15°",
+      "7,5°",
+      "30°",
+      "45°"
+    ],
+    "answerIndex": 2,
+    "explanation": "Quay gương 15° thì pháp tuyến quay 15°, góc tới và góc phản xạ đều thay đổi 15°, nên tia phản xạ quay 2 . 15° = 30°. Đáp án 15° là nghĩ tia phản xạ quay cùng góc với gương.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html"
+    ]
+  },
+  {
+    "code": "7-NC-530",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Vật lý – Tần số âm, hạ âm",
+    "content": "Một vật dao động 15 lần trong 3 giây. Tai người bình thường có nghe được âm do vật phát ra không?",
+    "options": [
+      "Không, vì tần số 5 Hz nhỏ hơn 20 Hz (hạ âm)",
+      "Có, vì tần số 45 Hz lớn hơn 20 Hz",
+      "Có, vì vật dao động liên tục",
+      "Không, vì tần số 5 Hz là siêu âm"
+    ],
+    "answerIndex": 0,
+    "explanation": "f = 15 : 3 = 5 Hz < 20 Hz nên là hạ âm, tai người không nghe được. Lấy 15 . 3 = 45 Hz là nhầm công thức; siêu âm là âm có tần số trên 20 000 Hz.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html",
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-18-a179187.html"
+    ]
+  },
+  {
+    "code": "7-NC-531",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Sinh học – Hô hấp tế bào",
+    "content": "Biện pháp nào sau đây KHÔNG giúp bảo quản rau quả tươi lâu hơn?",
+    "options": [
+      "Bảo quản ở nhiệt độ thấp",
+      "Tăng nồng độ khí CO₂ trong kho",
+      "Giữ ở nơi khô ráo, thoáng mát",
+      "Tăng nồng độ oxygen trong kho chứa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Bảo quản nông sản cần làm giảm cường độ hô hấp. Tăng oxygen làm hô hấp mạnh hơn, rau quả nhanh hỏng. Nhiệt độ thấp và nồng độ CO₂ cao đều ức chế hô hấp.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html",
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-8-a124146.html"
+    ]
+  },
+  {
+    "code": "7-NC-532",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "KHTN",
+    "topic": "Sinh học – Quang hợp",
+    "content": "Che kín một phần lá bằng giấy đen, để cây ngoài sáng vài giờ rồi thử lá bằng iodine. Phần bị che không có màu xanh tím. Thí nghiệm chứng tỏ",
+    "options": [
+      "Quang hợp tạo ra khí oxygen",
+      "Lá chỉ tạo được tinh bột khi có ánh sáng",
+      "Giấy đen tạo ra tinh bột",
+      "Lá cần nước để quang hợp"
+    ],
+    "answerIndex": 1,
+    "explanation": "Iodine làm tinh bột chuyển xanh tím. Phần lá bị che không có ánh sáng nên không quang hợp, không tạo tinh bột. Thí nghiệm này không kiểm tra khí oxygen hay vai trò của nước.",
+    "source": [
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-8-a124146.html",
+      "https://loigiaihay.com/de-thi-hoc-ki-1-khtn-7-ket-noi-tri-thuc-de-so-1-a123523.html"
+    ]
+  },
+  {
+    "code": "7-NC-533",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Văn hóa Phục hưng",
+    "content": "Xét về bản chất, phong trào Văn hóa Phục hưng ở châu Âu là gì?",
+    "options": [
+      "Cuộc cải cách tôn giáo do Giáo hội khởi xướng",
+      "Cuộc đấu tranh đầu tiên của tư sản trên lĩnh vực văn hóa",
+      "Phong trào khôi phục nguyên vẹn văn hóa Hy Lạp, La Mã",
+      "Cuộc cách mạng lật đổ chế độ phong kiến"
+    ],
+    "answerIndex": 1,
+    "explanation": "Phục hưng là cuộc đấu tranh công khai đầu tiên của giai cấp tư sản chống tư tưởng phong kiến, Giáo hội trên lĩnh vực văn hóa. Nó không chỉ khôi phục văn hóa cổ mà sáng tạo nền văn hóa mới, cũng chưa lật đổ chế độ phong kiến.",
+    "source": [
+      "https://vietjack.com/giai-bai-tap-lich-su-10/cau-3-trang-65-sgk-lich-su-10.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-534",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Kháng chiến chống quân Mông – Nguyên",
+    "content": "Nhà Trần mời các bô lão trong cả nước về họp ở điện Diên Hồng để hỏi kế đánh giặc. Hội nghị này thể hiện điều gì?",
+    "options": [
+      "Sự bất lực của triều đình trước quân Nguyên",
+      "Quyết tâm cầu hòa của nhà Trần",
+      "Chủ trương dời đô để tránh giặc",
+      "Ý chí đoàn kết, quyết tâm đánh giặc của toàn dân"
+    ],
+    "answerIndex": 3,
+    "explanation": "Các bô lão đồng thanh hô \"Đánh!\", thể hiện ý chí đoàn kết, quyết tâm kháng chiến của toàn dân. Đừng nhầm với hội nghị Bình Than (1282) chỉ họp vương hầu, quan lại.",
+    "source": [
+      "https://loigiaihay.com/nha-tran-chuan-bi-khang-chien-chong-quan-nguyen-lan-2-c82a13752.html",
+      "https://www.vietjack.com/lich-su-7-kn/trac-nghiem-bai-14-ba-lan-khang-chien-chong-quan-xam-luoc-mong-nguyen.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-535",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Đại Việt thời Lý",
+    "content": "Nhà Lý thực hiện chính sách \"ngụ binh ư nông\", cho quân sĩ luân phiên về quê cày ruộng. Tác dụng chủ yếu của chính sách này là gì?",
+    "options": [
+      "Vừa đảm bảo quân số, vừa không bỏ bê sản xuất",
+      "Xóa bỏ hoàn toàn quân đội thường trực",
+      "Tăng thêm nguồn thu thuế cho triều đình",
+      "Giúp quân sĩ học thêm nghề thủ công"
+    ],
+    "answerIndex": 0,
+    "explanation": "Quân sĩ thay phiên nhau về làm ruộng nên khi có chiến tranh vẫn huy động được đông quân, thời bình vẫn duy trì sản xuất. Chính sách này không xóa bỏ quân thường trực (cấm quân vẫn có).",
+    "source": [
+      "https://loigiaihay.com/quan-doi-thoi-ly-duoc-to-chuc-nhu-the-nao-a13653.html",
+      "https://vndoc.com/tac-dung-cua-chinh-sach-ngu-binh-u-nong-la-gi-249333"
+    ]
+  },
+  {
+    "code": "7-NC-536",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Lịch sử – Khởi nghĩa Lam Sơn",
+    "content": "Sắp xếp theo thời gian: (1) Trận Tốt Động – Chúc Động; (2) Hội thề Lũng Nhai; (3) Trận Chi Lăng – Xương Giang; (4) Nghĩa quân giải phóng Nghệ An.",
+    "options": [
+      "(2) – (1) – (4) – (3)",
+      "(4) – (2) – (1) – (3)",
+      "(2) – (4) – (1) – (3)",
+      "(2) – (4) – (3) – (1)"
+    ],
+    "answerIndex": 2,
+    "explanation": "Hội thề Lũng Nhai năm 1416, giải phóng Nghệ An cuối năm 1424, Tốt Động – Chúc Động cuối năm 1426, Chi Lăng – Xương Giang năm 1427. Hay nhầm Tốt Động – Chúc Động diễn ra trước khi vào Nghệ An.",
+    "source": [
+      "https://vietjack.com/lich-su-7-kn/ly-thuyet-bai-16-khoi-nghia-lam-son-1418-1427.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-537",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Âu",
+    "content": "Vì sao vùng ven biển Tây Âu có khí hậu ôn đới hải dương, mùa đông ấm và mưa nhiều hơn vùng sâu trong lục địa?",
+    "options": [
+      "Có nhiều dãy núi cao chắn gió lạnh phía bắc",
+      "Nằm gần Xích đạo, nhận nhiều nhiệt",
+      "Chịu ảnh hưởng dòng biển nóng Bắc Đại Tây Dương, gió Tây",
+      "Có diện tích rừng lớn nhất châu Âu"
+    ],
+    "answerIndex": 2,
+    "explanation": "Dòng biển nóng Bắc Đại Tây Dương sưởi ấm vùng ven bờ, gió Tây ôn đới mang hơi ấm, ẩm vào đất liền. Càng vào sâu nội địa ảnh hưởng này càng yếu. Tây Âu ở vĩ độ trung bình, không gần Xích đạo.",
+    "source": [
+      "https://vndoc.com/giai-thich-vi-sao-o-phia-tay-chau-au-co-khi-hau-am-ap-va-mua-nhieu-hon-o-phia-dong-262995",
+      "https://hoc247.net/tu-lieu/chuyen-de-cac-moi-truong-tu-nhien-o-chau-au-mon-dia-ly-7-nam-2021-doc28774.html"
+    ]
+  },
+  {
+    "code": "7-NC-538",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Phi",
+    "content": "Hoang mạc Na-míp nằm sát bờ biển phía tây nam châu Phi nhưng rất khô hạn. Nguyên nhân chủ yếu là gì?",
+    "options": [
+      "Ảnh hưởng của dòng biển lạnh Ben-ghê-la",
+      "Nằm sâu trong nội địa, xa biển",
+      "Chịu ảnh hưởng của gió mùa mùa hạ",
+      "Nằm ngay trên đường Xích đạo"
+    ],
+    "answerIndex": 0,
+    "explanation": "Dòng biển lạnh Ben-ghê-la làm không khí ven bờ lạnh, ổn định, hơi nước khó ngưng tụ thành mưa nên hoang mạc hình thành sát biển. Na-míp nằm ngay ven biển chứ không sâu trong nội địa.",
+    "source": [
+      "https://vietjack.com/giai-bai-tap-dia-li-7/trac-nghiem-dia-li-7-bai-27.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-539",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Bắc Mỹ",
+    "content": "Hoa Kì và Ca-na-đa có tỉ lệ lao động nông nghiệp rất thấp nhưng sản lượng nông sản rất lớn. Nguyên nhân chủ yếu là gì?",
+    "options": [
+      "Khí hậu nhiệt đới nóng ẩm quanh năm",
+      "Lực lượng lao động nông nghiệp đông",
+      "Chủ yếu canh tác thủ công, quảng canh",
+      "Trình độ khoa học – kĩ thuật cao, cơ giới hóa"
+    ],
+    "answerIndex": 3,
+    "explanation": "Nông nghiệp Bắc Mỹ sử dụng nhiều máy móc, công nghệ sinh học, sản xuất quy mô lớn nên ít lao động mà năng suất cao. Lao động nông nghiệp ít chứ không đông; phần lớn Bắc Mỹ có khí hậu ôn đới.",
+    "source": [
+      "https://vietjack.com/giai-bai-tap-dia-li-7/cau-hoi-trac-nghiem-dia-li-7-bai-38.jsp",
+      "https://vietjack.com/sbt-dia-li-7-ct/bai-tap-2-trang-60-sbt-dia-li-7-chan-troi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-540",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Lịch sử và Địa lý",
+    "topic": "Địa lý – Châu Á",
+    "content": "Các sông Ô-bi, I-ê-nít-xây, Lê-na ở Bắc Á thường có lũ lớn vào mùa xuân. Nguyên nhân chủ yếu là gì?",
+    "options": [
+      "Mùa xuân có mưa lớn nhất trong năm",
+      "Sông chảy từ nam lên bắc, băng thượng nguồn tan trước",
+      "Chịu ảnh hưởng của bão nhiệt đới",
+      "Sông chảy từ bắc xuống nam, băng hạ lưu tan trước"
+    ],
+    "answerIndex": 1,
+    "explanation": "Các sông này chảy từ nam lên bắc; mùa xuân băng ở thượng nguồn phía nam tan trước, trong khi hạ lưu phía bắc còn đóng băng chặn dòng nên nước dâng gây lũ. Hướng chảy bắc xuống nam là sai.",
+    "source": [
+      "https://khoahoc.vietjack.com/question/907699/khu-vuc-bac-a-co-nhung-con-song-lon-nao",
+      "https://hoc247.net/hoi-dap/dia-ly-8/vi-sao-song-i-e-nit-xay-vao-mua-xuan-thuong-co-lu-lon-faq404370.html"
+    ]
+  },
+  {
+    "code": "7-NC-541",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Quan tâm, cảm thông và chia sẻ",
+    "content": "A tâm sự với N rằng bố mẹ A sắp li hôn, A rất buồn và muốn bỏ học, rồi dặn N giữ bí mật. N nên làm gì?",
+    "options": [
+      "Giữ bí mật tuyệt đối, không làm gì thêm",
+      "Động viên A và nhờ thầy cô chủ nhiệm giúp đỡ",
+      "Kể cho cả lớp để mọi người cùng hỏi han",
+      "Khuyên A nghỉ học vài hôm cho khuây khỏa"
+    ],
+    "answerIndex": 1,
+    "explanation": "A đang gặp khó khăn và có ý định bỏ học, nên N cần động viên và nhờ thầy cô tin cậy hỗ trợ kịp thời. Giữ im lặng tuyệt đối có thể khiến A rơi vào tình trạng tệ hơn.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-542",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Giữ chữ tín",
+    "content": "M hứa giúp bạn ôn Toán lúc 8 giờ sáng Chủ nhật. Sáng hôm đó M lại được rủ đi chơi. Cách xử lí nào thể hiện M giữ chữ tín?",
+    "options": [
+      "Đi chơi, không báo gì cho bạn",
+      "Nhắn bạn tự học vì mình bận",
+      "Đi chơi xong mới đến, muộn hai tiếng",
+      "Giúp bạn ôn bài đúng hẹn, hẹn đi chơi dịp khác"
+    ],
+    "answerIndex": 3,
+    "explanation": "Giữ chữ tín là thực hiện đúng lời hứa, đúng hẹn. Nhắn bạn “tự học” vào phút chót vẫn là thất hứa, làm mất lòng tin của bạn.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-543",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Bảo tồn di sản văn hóa",
+    "content": "Khi đào móng nhà, gia đình K phát hiện một chiếc trống đồng cổ. Cách xử lí đúng pháp luật là",
+    "options": [
+      "Bán cho người sưu tầm để lấy tiền",
+      "Giữ lại làm đồ trang trí trong nhà",
+      "Báo ngay cho chính quyền hoặc cơ quan văn hóa",
+      "Đập vỡ để xem bên trong có gì"
+    ],
+    "answerIndex": 2,
+    "explanation": "Người phát hiện di vật, cổ vật phải giữ nguyên trạng và báo cho cơ quan nhà nước có thẩm quyền để bảo vệ. Tự ý bán hay giữ làm của riêng là vi phạm pháp luật về di sản.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-544",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Ứng phó với tâm lí căng thẳng",
+    "content": "Sau một bài kiểm tra điểm thấp, P luôn nghĩ “mình kém cỏi, chẳng làm được gì” và mất ngủ nhiều đêm. Lời khuyên phù hợp nhất cho P là",
+    "options": [
+      "Suy nghĩ tích cực, chia sẻ với người tin cậy",
+      "Chơi game thâu đêm cho quên buồn",
+      "Giấu chuyện, tự chịu đựng một mình",
+      "Bỏ hẳn môn học đó cho đỡ áp lực"
+    ],
+    "answerIndex": 0,
+    "explanation": "Suy nghĩ tiêu cực là nguyên nhân chủ quan gây căng thẳng; cần nghĩ tích cực, tâm sự với người tin cậy để được hỗ trợ. Chơi game thâu đêm chỉ né tránh và làm mất ngủ thêm.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-1-giao-duc-cong-dan-lop-7-ket-noi.jsp",
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-2-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-545",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Phòng, chống bạo lực học đường",
+    "content": "Bị nhóm bạn chặn đường đánh, V về nhà tự băng bó vết thương và giấu bố mẹ, thầy cô vì sợ bị trả thù. Nhận xét nào đúng?",
+    "options": [
+      "V chưa ứng phó tích cực, cần báo người lớn",
+      "V ứng phó đúng vì tránh làm to chuyện",
+      "V nên rủ bạn bè đánh trả nhóm kia",
+      "V nên nghỉ học hẳn để tránh gặp lại"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giấu giếm khiến V không được bảo vệ và kẻ bắt nạt dễ tái phạm; cần báo bố mẹ, thầy cô, công an. Rủ bạn đánh trả chỉ làm bạo lực leo thang.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-2-giao-duc-cong-dan-lop-7-ket-noi.jsp",
+      "https://loigiaihay.com/ly-thuyet-bai-7-phong-chong-bao-luc-hoc-duong-gdcd-7-ket-noi-tri-thuc-voi-cuoc-song-a112992.html"
+    ]
+  },
+  {
+    "code": "7-NC-546",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Quản lí tiền",
+    "content": "Mỗi tháng H có 200 000 đồng tiêu vặt và để dành 30% số tiền đó. H muốn mua cuốn từ điển giá 180 000 đồng. Sau ít nhất bao nhiêu tháng H đủ tiền?",
+    "options": [
+      "2 tháng",
+      "4 tháng",
+      "3 tháng",
+      "6 tháng"
+    ],
+    "answerIndex": 2,
+    "explanation": "Mỗi tháng để dành 30% × 200 000 = 60 000 đồng; 180 000 : 60 000 = 3 tháng. Chọn 6 tháng là lấy nhầm 30 000 đồng mỗi tháng.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-giua-ki-2-giao-duc-cong-dan-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-547",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Phòng, chống tệ nạn xã hội",
+    "content": "Trong buổi sinh nhật, một người quen mời T thử “kẹo lạ”, nói rằng “ăn vào sẽ vui, không gây nghiện đâu”. T nên làm gì?",
+    "options": [
+      "Thử một viên cho biết",
+      "Cất vào túi mang về nhà",
+      "Nhận rồi chia cho các bạn",
+      "Kiên quyết từ chối, rời đi và báo người lớn"
+    ],
+    "answerIndex": 3,
+    "explanation": "Ma túy hay được ngụy trang thành kẹo, nước uống; chỉ cần thử một lần đã có thể gây nghiện. Cất giữ hay chia cho bạn còn có thể vi phạm pháp luật.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-cuong-on-tap-hoc-ki-2-gdcd-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-548",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "GDCD",
+    "topic": "Quyền và nghĩa vụ của công dân trong gia đình",
+    "content": "Bố mẹ đi làm xa, H (lớp 7) ở nhà cùng em trai học lớp 2. Việc làm nào thể hiện đúng bổn phận của H?",
+    "options": [
+      "Bỏ mặc em để đi chơi với bạn",
+      "Chăm sóc, kèm em học và nhường nhịn em",
+      "Đánh em mỗi khi em không nghe lời",
+      "Bắt em làm hết việc nhà thay mình"
+    ],
+    "answerIndex": 1,
+    "explanation": "Pháp luật quy định anh chị em có bổn phận thương yêu, chăm sóc, giúp đỡ nhau. Đánh em khi em không nghe lời là bạo lực, không phải cách dạy em.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-cuong-on-tap-hoc-ki-2-gdcd-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-549",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Bảng tính – Thứ tự thực hiện phép tính",
+    "content": "Ô A1 chứa 6, ô B1 chứa 2. Công thức =A1+B1*3^2 cho kết quả bao nhiêu?",
+    "options": [
+      "72",
+      "144",
+      "24",
+      "576"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thứ tự: lũy thừa trước (3^2 = 9), rồi nhân (2 × 9 = 18), cuối cùng cộng (6 + 18 = 24). Đáp số 72 là do cộng 6 + 2 trước rồi mới nhân với 9.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-8-cong-cu-ho-tro-tinh-toan.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-550",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Bảng tính – Tính toán tự động",
+    "content": "Ô C1 chứa công thức =A1*B1 và đang hiển thị 24, ô A1 chứa 6. Nếu sửa A1 thành 9 thì C1 hiển thị bao nhiêu?",
+    "options": [
+      "24",
+      "54",
+      "33",
+      "36"
+    ],
+    "answerIndex": 3,
+    "explanation": "Từ 6 × B1 = 24 suy ra B1 = 4. Công thức tự tính lại khi dữ liệu thay đổi: 9 × 4 = 36. Đáp số 24 là nghĩ rằng kết quả không cập nhật; 54 là lấy nhầm 9 × 6.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-8-cong-cu-ho-tro-tinh-toan.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-551",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Bảng tính – Hàm lồng nhau",
+    "content": "Ô A1 = 4, A2 = 9, A3 = 7. Công thức =MAX(SUM(A1:A2),A3*2) cho kết quả bao nhiêu?",
+    "options": [
+      "13",
+      "14",
+      "20",
+      "27"
+    ],
+    "answerIndex": 1,
+    "explanation": "SUM(A1:A2) = 13; A3*2 = 14; MAX(13, 14) = 14. Đáp số 13 là chọn nhầm giá trị nhỏ hơn; 20 là cộng 13 + 7 do bỏ qua phép nhân 2.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-8-cong-cu-ho-tro-tinh-toan.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-552",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Giải quyết vấn đề – Tìm kiếm nhị phân",
+    "content": "Dãy 100 số đã sắp xếp tăng dần. Dùng tìm kiếm nhị phân, trong trường hợp xấu nhất cần nhiều nhất bao nhiêu lần so sánh với phần tử giữa?",
+    "options": [
+      "7",
+      "10",
+      "50",
+      "100"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mỗi lần so sánh, vùng tìm kiếm giảm khoảng một nửa: 100 → 50 → 25 → 12 → 6 → 3 → 1, nên tối đa 7 lần (2^7 = 128 ≥ 100). 100 lần là số lần của tìm kiếm tuần tự.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-15-thuat-toan-tim-kiem-nhi-phan.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-553",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Giải quyết vấn đề – Tìm kiếm tuần tự",
+    "content": "Dùng tìm kiếm tuần tự để tìm một giá trị KHÔNG có trong dãy gồm 50 phần tử. Thuật toán so sánh giá trị cần tìm với các phần tử của dãy bao nhiêu lần?",
+    "options": [
+      "50",
+      "1",
+      "25",
+      "49"
+    ],
+    "answerIndex": 0,
+    "explanation": "Giá trị không có trong dãy nên thuật toán phải so sánh lần lượt với cả 50 phần tử mới kết luận \"không tìm thấy\". Đáp số 25 là nhầm với cách chia đôi của tìm kiếm nhị phân.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-15-thuat-toan-tim-kiem-nhi-phan.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-554",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Giải quyết vấn đề – Sắp xếp chọn",
+    "content": "Dùng sắp xếp chọn (mỗi vòng đổi phần tử nhỏ nhất còn lại về vị trí đang xét) để xếp tăng dần dãy 6, 9, 2, 8, 3, 5. Sau vòng thứ hai, dãy là?",
+    "options": [
+      "2, 9, 6, 8, 3, 5",
+      "2, 3, 6, 8, 9, 5",
+      "2, 3, 5, 6, 8, 9",
+      "2, 6, 9, 8, 3, 5"
+    ],
+    "answerIndex": 1,
+    "explanation": "Vòng 1: số nhỏ nhất là 2, đổi với 6 → 2, 9, 6, 8, 3, 5. Vòng 2: nhỏ nhất trong phần còn lại là 3, đổi với 9 → 2, 3, 6, 8, 9, 5. Dãy 2, 9, 6, 8, 3, 5 mới chỉ là kết quả sau vòng 1.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-16-thuat-toan-sap-xep.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-555",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Đạo đức, văn hoá – Bắt nạt trên mạng",
+    "content": "Một tài khoản đăng ảnh chế giễu bạn cùng lớp em, nhiều người vào bình luận chê bai. Em nên làm gì?",
+    "options": [
+      "Vào bình luận chê bai cho vui",
+      "Chia sẻ bài đăng để nhiều người biết",
+      "Lưu ảnh lại rồi gửi vào nhóm lớp",
+      "Không bình luận, báo cáo bài đăng và báo thầy cô"
+    ],
+    "answerIndex": 3,
+    "explanation": "Đây là hành vi bắt nạt trên mạng; không hùa theo, dùng chức năng báo cáo và nhờ thầy cô, cha mẹ can thiệp để bảo vệ bạn. Chia sẻ hay gửi ảnh vào nhóm lớp là tiếp tay cho việc bắt nạt.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-5-ung-xu-tren-mang.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-556",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Tin học",
+    "topic": "Máy tính và cộng đồng – Sao lưu dữ liệu",
+    "content": "Tài liệu học tập của An chỉ lưu ở ổ D của máy tính ở nhà. Cách sao lưu nào an toàn nhất?",
+    "options": [
+      "Sao chép sang một thư mục khác trong ổ D",
+      "Đổi tên tệp để dễ tìm hơn",
+      "Lưu thêm bản sao ở ổ cứng ngoài và trên đám mây",
+      "Nén các tệp lại thành một tệp trong ổ D"
+    ],
+    "answerIndex": 2,
+    "explanation": "Bản sao phải nằm ở thiết bị hoặc nơi khác; kết hợp ổ cứng ngoài (cục bộ) và đám mây giúp vẫn còn dữ liệu khi máy hỏng hoặc mất. Sao chép trong cùng ổ D sẽ mất hết nếu ổ đó hỏng.",
+    "source": [
+      "https://vietjack.com/tin-hoc-7-kn/trac-nghiem-bai-3-quan-li-du-lieu-trong-may-tinh.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-557",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Bón phân",
+    "content": "Ruộng rau rộng 2 500 m², lượng phân urê khuyến cáo là 200 kg/ha. Cần bao nhiêu kg urê cho ruộng? (1 ha = 10 000 m²)",
+    "options": [
+      "500 kg",
+      "50 kg",
+      "5 kg",
+      "80 kg"
+    ],
+    "answerIndex": 1,
+    "explanation": "2 500 m² = 0,25 ha nên lượng urê = 0,25 × 200 = 50 kg. Ra 500 kg là coi 2 500 m² bằng 2,5 ha (đổi đơn vị sai).",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-3-gieo-trong-cham-soc-va-phong-tru-sau.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-558",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Lâm nghiệp – Chăm sóc rừng sau khi trồng",
+    "content": "Một lô rừng trồng 1 200 cây, sau một năm kiểm tra thấy tỉ lệ cây sống là 85%. Cần trồng dặm bao nhiêu cây để đủ mật độ ban đầu?",
+    "options": [
+      "1 020 cây",
+      "85 cây",
+      "120 cây",
+      "180 cây"
+    ],
+    "answerIndex": 3,
+    "explanation": "Số cây sống = 1 200 × 85% = 1 020 cây, số cây chết = 1 200 − 1 020 = 180 cây, cần trồng dặm 180 cây. 1 020 là số cây còn sống, không phải số cây cần dặm.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-ct/trac-nghiem-bai-7-trong-cham-soc-va-bao-ve-rung.jsp",
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-2-cong-nghe-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-559",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Nhân giống cây trồng",
+    "content": "Vì sao cây ăn quả trồng từ cành chiết thường sớm ra quả hơn cây trồng từ hạt?",
+    "options": [
+      "Cành chiết đã trưởng thành, giữ đặc tính cây mẹ",
+      "Cây chiết có rễ cọc ăn sâu hơn cây từ hạt",
+      "Cành chiết không bao giờ bị sâu bệnh",
+      "Cây trồng từ hạt không thể ra hoa"
+    ],
+    "answerIndex": 0,
+    "explanation": "Cành chiết lấy từ cây mẹ đã ra quả nên đã trưởng thành, giữ đặc tính của cây mẹ, trồng sớm cho quả. Cây chiết có rễ chùm chứ không có rễ cọc; cây từ hạt vẫn ra hoa nhưng muộn hơn.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-3-gieo-trong-cham-soc-va-phong-tru-sau.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-560",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Trồng trọt – Phòng trừ sâu, bệnh hại",
+    "content": "Vì sao sau khi phun thuốc trừ sâu hóa học cho rau phải đợi đủ thời gian cách li mới được thu hoạch?",
+    "options": [
+      "Để rau kịp ra thêm lá non",
+      "Để sâu bệnh quay lại ăn hết thuốc",
+      "Để thuốc phân hủy hết, rau an toàn cho người ăn",
+      "Để rau hút thêm thuốc, lớn nhanh hơn"
+    ],
+    "answerIndex": 2,
+    "explanation": "Thuốc hóa học cần thời gian phân hủy; thu hoạch sớm thì dư lượng thuốc trên rau có thể gây ngộ độc. Thời gian cách li không nhằm giúp rau ra lá hay lớn nhanh.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-3-gieo-trong-cham-soc-va-phong-tru-sau.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-561",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Chăn nuôi – Nuôi dưỡng vật nuôi",
+    "content": "Một con lợn thịt lúc bắt đầu nuôi nặng 25 kg, sau 120 ngày nặng 97 kg. Tăng trọng bình quân mỗi ngày là bao nhiêu?",
+    "options": [
+      "0,8 kg/ngày",
+      "0,5 kg/ngày",
+      "0,6 kg/ngày",
+      "72 kg/ngày"
+    ],
+    "answerIndex": 2,
+    "explanation": "Khối lượng tăng = 97 − 25 = 72 kg; tăng trọng bình quân = 72 : 120 = 0,6 kg/ngày. Lấy 97 : 120 ≈ 0,8 là quên trừ khối lượng ban đầu; 72 kg là tổng cả đợt.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-9-gioi-thieu-ve-chan-nuoi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-562",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Chăn nuôi – Nuôi gà thịt",
+    "content": "Đàn gà thịt 60 con, trung bình mỗi con ăn 80 g thức ăn/ngày. Lượng thức ăn cần cho cả đàn trong 30 ngày là bao nhiêu?",
+    "options": [
+      "144 kg",
+      "4,8 kg",
+      "14,4 kg",
+      "1 440 kg"
+    ],
+    "answerIndex": 0,
+    "explanation": "Mỗi ngày cả đàn ăn 60 × 80 = 4 800 g = 4,8 kg; 30 ngày cần 4,8 × 30 = 144 kg. 4,8 kg mới là lượng của một ngày.",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-2-cong-nghe-lop-7-ket-noi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-563",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Chăn nuôi – Bảo vệ môi trường trong chăn nuôi",
+    "content": "Gia đình nuôi 20 con lợn xây hầm biogas để xử lí phân và nước thải chuồng nuôi. Lợi ích chủ yếu của việc này là gì?",
+    "options": [
+      "Giúp lợn tăng trọng nhanh gấp đôi",
+      "Thay thế hoàn toàn việc tiêm vắc xin",
+      "Làm chuồng nuôi ấm hơn vào mùa đông",
+      "Giảm ô nhiễm môi trường, tạo khí đốt"
+    ],
+    "answerIndex": 3,
+    "explanation": "Hầm biogas phân hủy chất thải trong điều kiện kín, giảm mùi hôi và ô nhiễm, đồng thời sinh khí đốt để đun nấu. Biogas không thay vắc xin và không làm lợn lớn nhanh.",
+    "source": [
+      "https://vietjack.com/cong-nghe-7-kn/trac-nghiem-bai-9-gioi-thieu-ve-chan-nuoi.jsp"
+    ]
+  },
+  {
+    "code": "7-NC-564",
+    "grade": 7,
+    "level": "advanced",
+    "subject": "Công nghệ",
+    "topic": "Thủy sản – Chuẩn bị ao nuôi",
+    "content": "Ao nuôi cá rộng 500 m². Khi cải tạo ao, người ta rắc vôi bột với lượng 10 kg/100 m². Cần bao nhiêu kg vôi bột?",
+    "options": [
+      "5 kg",
+      "50 kg",
+      "500 kg",
+      "10 kg"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ao có 500 : 100 = 5 phần 100 m², mỗi phần cần 10 kg nên tổng là 5 × 10 = 50 kg. Ra 500 kg là nhầm định mức thành 10 kg cho mỗi 10 m².",
+    "source": [
+      "https://vietjack.com/de-kiem-tra-lop-7/de-thi-hoc-ki-2-cong-nghe-lop-7-ket-noi.jsp"
+    ]
   }
 ]

@@ -387,7 +387,7 @@
   "code": "8-CB-011",
   "field": "explanation",
   "from": "Áp suất bằng áp lực chia cho diện tích bị ép: p = F / S, đơn vị là Pa (N/m²).",
-  "to": "Áp suất bằng áp lực chia cho diện tích bị ép: \\(p = F\\) / S, đơn vị là Pa \\((\\frac{N}{m}^2)\\)."
+  "to": "Áp suất bằng áp lực chia cho diện tích bị ép: \\(p = F\\) / S, đơn vị là Pa (N/m²)."
  },
  {
   "code": "8-CB-022",
@@ -1419,7 +1419,7 @@
   "code": "6-CB-323",
   "field": "explanation",
   "from": "Vườn: 20 · 12 = 240 m². Bồn hoa: 10 · 8 : 2 = 40 m². Cỏ: 240 − 40 = 200 m². Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi (240 − 80).",
-  "to": "Vườn: \\(20 \\cdot 12 = 240 m^2\\). Bồn hoa: \\(10 \\cdot 8 : 2 = 40 m^2\\). Cỏ: \\(240 - 40 = 200 m^2\\). Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi \\((240 - 80)\\)."
+  "to": "Vườn: \\(20 \\cdot 12 = 240\\) m². Bồn hoa: \\(10 \\cdot 8 : 2 = 40\\) m². Cỏ: \\(240 - 40 = 200\\) m². Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi \\((240 - 80)\\)."
  },
  {
   "code": "6-CB-324",
@@ -1690,6 +1690,282 @@
   "field": "explanation",
   "from": "Trọng lượng 4,5 N ứng với khối lượng 4,5 : 10 = 0,45 kg = 450 g. Chọn 4,5 kg là nhầm số chỉ lực kế (N) với khối lượng (kg).",
   "to": "Trọng lượng 4,5 N ứng với khối lượng \\(4{,}5 : 10 = 0{,}45\\) kg = 450 g. Chọn 4,5 kg là nhầm số chỉ lực kế (N) với khối lượng (kg)."
+ },
+ {
+  "code": "6-CB-501",
+  "field": "options.0",
+  "from": "5 ∈ B",
+  "to": "\\(5 \\in B\\)"
+ },
+ {
+  "code": "6-CB-501",
+  "field": "options.1",
+  "from": "0 ∈ B",
+  "to": "\\(0 \\in B\\)"
+ },
+ {
+  "code": "6-CB-501",
+  "field": "options.2",
+  "from": "6 ∈ B",
+  "to": "\\(6 \\in B\\)"
+ },
+ {
+  "code": "6-CB-501",
+  "field": "options.3",
+  "from": "B có 6 phần tử",
+  "to": "\\(B\\) có 6 phần tử"
+ },
+ {
+  "code": "6-CB-501",
+  "field": "explanation",
+  "from": "N* là tập các số tự nhiên khác 0 nên B = {1; 2; 3; 4; 5}, do đó 5 ∈ B. Nhầm N* với N sẽ cho rằng 0 ∈ B và B có 6 phần tử; 6 không thuộc B vì điều kiện x < 6.",
+  "to": "N* là tập các số tự nhiên khác 0 nên B = {1; 2; 3; 4; 5}, do đó \\(5 \\in B\\). Nhầm N* với \\(N\\) sẽ cho rằng \\(0 \\in B\\) và \\(B\\) có 6 phần tử; 6 không thuộc \\(B\\) vì điều kiện \\(x < 6\\)."
+ },
+ {
+  "code": "6-CB-502",
+  "field": "explanation",
+  "from": "51 = 3 · 17 có ước khác 1 và chính nó nên là hợp số. Các số 2, 13, 29 chỉ có hai ước là 1 và chính nó nên là số nguyên tố. 51 hay bị nhầm là số nguyên tố vì là số lẻ.",
+  "to": "\\(51 = 3 \\cdot 17\\) có ước khác 1 và chính nó nên là hợp số. Các số 2, 13, 29 chỉ có hai ước là 1 và chính nó nên là số nguyên tố. 51 hay bị nhầm là số nguyên tố vì là số lẻ."
+ },
+ {
+  "code": "6-CB-503",
+  "field": "content",
+  "from": "Kết quả của phép tính 5^7 : 5^3 viết dưới dạng một lũy thừa là",
+  "to": "Kết quả của phép tính \\(5^{7} : 5^{3}\\) viết dưới dạng một lũy thừa là"
+ },
+ {
+  "code": "6-CB-503",
+  "field": "options.0",
+  "from": "5^10",
+  "to": "\\(5^{10}\\)"
+ },
+ {
+  "code": "6-CB-503",
+  "field": "options.1",
+  "from": "5^21",
+  "to": "\\(5^{21}\\)"
+ },
+ {
+  "code": "6-CB-503",
+  "field": "options.2",
+  "from": "5^4",
+  "to": "\\(5^{4}\\)"
+ },
+ {
+  "code": "6-CB-503",
+  "field": "options.3",
+  "from": "1^4",
+  "to": "\\(1^{4}\\)"
+ },
+ {
+  "code": "6-CB-503",
+  "field": "explanation",
+  "from": "Chia hai lũy thừa cùng cơ số: giữ nguyên cơ số, trừ số mũ: 5^7 : 5^3 = 5^(7 − 3) = 5^4. Đáp án 5^10 là cộng số mũ (quy tắc nhân); 1^4 là chia nhầm cả cơ số.",
+  "to": "Chia hai lũy thừa cùng cơ số: giữ nguyên cơ số, trừ số mũ: \\(5^{7} : 5^{3} = 5^{7 - 3} = 5^{4}\\). Đáp án \\(5^{10}\\) là cộng số mũ (quy tắc nhân); \\(1^{4}\\) là chia nhầm cả cơ số."
+ },
+ {
+  "code": "6-CB-504",
+  "field": "content",
+  "from": "Giá trị của biểu thức 2^3 · 5 − 36 : 3^2 là",
+  "to": "Giá trị của biểu thức \\(2^{3} \\cdot 5 - 36 : 3^{2}\\) là"
+ },
+ {
+  "code": "6-CB-504",
+  "field": "explanation",
+  "from": "Tính lũy thừa trước: 2^3 = 8, 3^2 = 9; rồi nhân, chia: 8 · 5 = 40, 36 : 9 = 4; cuối cùng trừ: 40 − 4 = 36. Đáp án 26 do tính nhầm 2^3 = 6; đáp án 44 do cộng thay vì trừ.",
+  "to": "Tính lũy thừa trước: \\(2^{3} = 8\\), \\(3^{2} = 9\\); rồi nhân, chia: \\(8 \\cdot 5 = 40\\), \\(36 : 9 = 4\\); cuối cùng trừ: \\(40 - 4 = 36\\). Đáp án 26 do tính nhầm \\(2^{3} = 6\\); đáp án 44 do cộng thay vì trừ."
+ },
+ {
+  "code": "6-CB-505",
+  "field": "content",
+  "from": "Kết quả của phép tính (−15) − (−23) là",
+  "to": "Kết quả của phép tính \\((-15) - (-23)\\) là"
+ },
+ {
+  "code": "6-CB-505",
+  "field": "explanation",
+  "from": "Trừ một số nguyên là cộng với số đối của nó: (−15) − (−23) = (−15) + 23 = 8. Đáp án −38 do cộng nhầm (−15) + (−23); đáp án −8 do sai dấu.",
+  "to": "Trừ một số nguyên là cộng với số đối của nó: \\((-15) - (-23) = (-15) + 23 = 8\\). Đáp án −38 do cộng nhầm \\((-15) + (-23)\\); đáp án −8 do sai dấu."
+ },
+ {
+  "code": "6-CB-508",
+  "field": "explanation",
+  "from": "Lục giác đều ghép từ 6 tam giác đều chung đỉnh ở tâm nên đường chéo chính dài gấp đôi cạnh: cạnh = 1,2 : 2 = 0,6 m. Chu vi 6 · 0,6 = 3,6 m. Đáp án 7,2 m do lấy cạnh bằng đường chéo chính.",
+  "to": "Lục giác đều ghép từ 6 tam giác đều chung đỉnh ở tâm nên đường chéo chính dài gấp đôi cạnh: cạnh = \\(1{,}2 : 2 = 0{,}6\\) m. Chu vi \\(6 \\cdot 0{,}6 = 3{,}6\\) m. Đáp án 7,2 m do lấy cạnh bằng đường chéo chính."
+ },
+ {
+  "code": "6-CB-509",
+  "field": "explanation",
+  "from": "Diện tích hình thang: (20 + 30) · 12 : 2 = 300 m². Đáp án 600 m² do quên chia 2; đáp án 7 200 m² do nhân cả ba số đo.",
+  "to": "Diện tích hình thang: \\((20 + 30) \\cdot 12 : 2 = 300\\) m². Đáp án 600 m² do quên chia 2; đáp án 7 200 m² do nhân cả ba số đo."
+ },
+ {
+  "code": "6-CB-510",
+  "field": "content",
+  "from": "Số đối của phân số 5/(−3) là",
+  "to": "Số đối của phân số \\(\\frac{5}{-3}\\) là"
+ },
+ {
+  "code": "6-CB-510",
+  "field": "options.0",
+  "from": "−5/3",
+  "to": "\\(-\\frac{5}{3}\\)"
+ },
+ {
+  "code": "6-CB-510",
+  "field": "options.1",
+  "from": "3/5",
+  "to": "\\(\\frac{3}{5}\\)"
+ },
+ {
+  "code": "6-CB-510",
+  "field": "options.2",
+  "from": "−3/5",
+  "to": "\\(-\\frac{3}{5}\\)"
+ },
+ {
+  "code": "6-CB-510",
+  "field": "options.3",
+  "from": "5/3",
+  "to": "\\(\\frac{5}{3}\\)"
+ },
+ {
+  "code": "6-CB-510",
+  "field": "explanation",
+  "from": "5/(−3) = −5/3 nên số đối của nó là 5/3. Đáp án −5/3 thực chất là chính phân số đã cho; 3/5 và −3/5 là nhầm sang phân số nghịch đảo.",
+  "to": "\\(\\frac{5}{-3} = -\\frac{5}{3}\\) nên số đối của nó là \\(\\frac{5}{3}\\). Đáp án \\(-\\frac{5}{3}\\) thực chất là chính phân số đã cho; \\(\\frac{3}{5}\\) và \\(-\\frac{3}{5}\\) là nhầm sang phân số nghịch đảo."
+ },
+ {
+  "code": "6-CB-511",
+  "field": "explanation",
+  "from": "Số tiền được giảm: 60 000 · 15% = 9 000 đồng. Giá sau khi giảm: 60 000 − 9 000 = 51 000 đồng. 9 000 đồng chỉ là số tiền giảm; 69 000 đồng là cộng thêm thay vì trừ.",
+  "to": "Số tiền được giảm: \\(60\\,000 \\cdot 15\\% = 9\\,000\\) đồng. Giá sau khi giảm: \\(60\\,000 - 9\\,000 = 51\\,000\\) đồng. 9 000 đồng chỉ là số tiền giảm; 69 000 đồng là cộng thêm thay vì trừ."
+ },
+ {
+  "code": "6-NC-501",
+  "field": "explanation",
+  "from": "Gọi số học sinh là a thì a − 5 là bội chung của 12, 15, 18. BCNN(12, 15, 18) = 180 nên a − 5 ∈ {180; 360; 540; ...}. Vì 300 ≤ a ≤ 400 nên a − 5 = 360, a = 365. Đáp án 360 do quên cộng 5 em thừa.",
+  "to": "Gọi số học sinh là \\(a\\) thì \\(a - 5\\) là bội chung của 12, 15, 18. BCNN(12, 15, 18) = 180 nên a − 5 ∈ {180; 360; 540; ...}. Vì \\(300 \\le a \\le 400\\) nên \\(a - 5 = 360\\), \\(a = 365\\). Đáp án 360 do quên cộng 5 em thừa."
+ },
+ {
+  "code": "6-NC-502",
+  "field": "content",
+  "from": "Trong lớp, 1/3 số học sinh thích bóng đá, 1/4 thích cầu lông, 1/6 thích bơi, 15 bạn còn lại thích cờ vua (mỗi bạn thích một môn). Lớp có bao nhiêu học sinh?",
+  "to": "Trong lớp, \\(\\frac{1}{3}\\) số học sinh thích bóng đá, \\(\\frac{1}{4}\\) thích cầu lông, \\(\\frac{1}{6}\\) thích bơi, 15 bạn còn lại thích cờ vua (mỗi bạn thích một môn). Lớp có bao nhiêu học sinh?"
+ },
+ {
+  "code": "6-NC-502",
+  "field": "explanation",
+  "from": "Ba môn đầu chiếm 1/3 + 1/4 + 1/6 = 9/12 = 3/4 số học sinh. 15 bạn ứng với 1 − 3/4 = 1/4 số học sinh, nên lớp có 15 : 1/4 = 60 học sinh. Đáp án 45 do coi 15 bạn ứng với 1/3.",
+  "to": "Ba môn đầu chiếm \\(\\frac{1}{3} + \\frac{1}{4} + \\frac{1}{6} = \\frac{9}{12} = \\frac{3}{4}\\) số học sinh. 15 bạn ứng với \\(1 - \\frac{3}{4} = \\frac{1}{4}\\) số học sinh, nên lớp có \\(15 : \\frac{1}{4} = 60\\) học sinh. Đáp án 45 do coi 15 bạn ứng với \\(\\frac{1}{3}\\)."
+ },
+ {
+  "code": "6-NC-503",
+  "field": "content",
+  "from": "Tính tích P = (2^2/(1·3)) · (3^2/(2·4)) · (4^2/(3·5)) · ... · (9^2/(8·10)).",
+  "to": "Tính tích \\(P = (\\frac{2^{2}}{1\\cdot 3}) \\cdot (\\frac{3^{2}}{2\\cdot 4}) \\cdot (\\frac{4^{2}}{3\\cdot 5}) \\cdot \\ldots \\cdot (\\frac{9^{2}}{8\\cdot 10})\\)."
+ },
+ {
+  "code": "6-NC-503",
+  "field": "options.0",
+  "from": "9/10",
+  "to": "\\(\\frac{9}{10}\\)"
+ },
+ {
+  "code": "6-NC-503",
+  "field": "options.2",
+  "from": "81/80",
+  "to": "\\(\\frac{81}{80}\\)"
+ },
+ {
+  "code": "6-NC-503",
+  "field": "options.3",
+  "from": "9/5",
+  "to": "\\(\\frac{9}{5}\\)"
+ },
+ {
+  "code": "6-NC-503",
+  "field": "explanation",
+  "from": "Tách P = [(2·3·...·9)/(1·2·...·8)] · [(2·3·...·9)/(3·4·...·10)] = 9 · (2/10) = 9/5. Rút gọn chéo thiếu thừa số thường cho kết quả nhầm 9/10.",
+  "to": "Tách \\(P = [\\frac{2\\cdot 3\\cdot \\ldots \\cdot 9}{1\\cdot 2\\cdot \\ldots \\cdot 8}] \\cdot [\\frac{2\\cdot 3\\cdot \\ldots \\cdot 9}{3\\cdot 4\\cdot \\ldots \\cdot 10}] = 9 \\cdot (\\frac{2}{10}) = \\frac{9}{5}\\). Rút gọn chéo thiếu thừa số thường cho kết quả nhầm \\(\\frac{9}{10}\\)."
+ },
+ {
+  "code": "6-NC-504",
+  "field": "explanation",
+  "from": "Nếu không có 3 điểm nào thẳng hàng thì có 20 · 19 : 2 = 190 đường thẳng. 5 điểm thẳng hàng lẽ ra cho 5 · 4 : 2 = 10 đường nhưng thực tế chỉ là 1 đường, nên còn 190 − 10 + 1 = 181. Đáp án 180 do quên cộng lại 1 đường.",
+  "to": "Nếu không có 3 điểm nào thẳng hàng thì có \\(20 \\cdot 19 : 2 = 190\\) đường thẳng. 5 điểm thẳng hàng lẽ ra cho \\(5 \\cdot 4 : 2 = 10\\) đường nhưng thực tế chỉ là 1 đường, nên còn \\(190 - 10 + 1 = 181\\). Đáp án 180 do quên cộng lại 1 đường."
+ },
+ {
+  "code": "6-NC-505",
+  "field": "content",
+  "from": "Có bao nhiêu số nguyên tố p sao cho p + 2 và p + 4 cũng đều là số nguyên tố?",
+  "to": "Có bao nhiêu số nguyên tố p sao cho \\(p + 2\\) và \\(p + 4\\) cũng đều là số nguyên tố?"
+ },
+ {
+  "code": "6-NC-505",
+  "field": "explanation",
+  "from": "Trong ba số p, p + 2, p + 4 luôn có đúng một số chia hết cho 3. Để cả ba là số nguyên tố thì số đó phải bằng 3, chỉ có p = 3 (bộ 3; 5; 7) thỏa mãn. Chọn 'vô số' là nhầm với cặp số nguyên tố sinh đôi.",
+  "to": "Trong ba số \\(p\\), \\(p + 2\\), \\(p + 4\\) luôn có đúng một số chia hết cho 3. Để cả ba là số nguyên tố thì số đó phải bằng 3, chỉ có \\(p = 3\\) (bộ 3; 5; 7) thỏa mãn. Chọn 'vô số' là nhầm với cặp số nguyên tố sinh đôi."
+ },
+ {
+  "code": "6-NC-506",
+  "field": "content",
+  "from": "Trong một năm, cửa hàng A lãi 250 triệu đồng, cửa hàng B lỗ 70 triệu đồng, cửa hàng C lỗ 36 triệu đồng. Trung bình mỗi tháng, cả ba cửa hàng",
+  "to": "Trong một năm, cửa hàng \\(A\\) lãi 250 triệu đồng, cửa hàng \\(B\\) lỗ 70 triệu đồng, cửa hàng \\(C\\) lỗ 36 triệu đồng. Trung bình mỗi tháng, cả ba cửa hàng"
+ },
+ {
+  "code": "6-NC-506",
+  "field": "explanation",
+  "from": "Biểu thị lỗ bằng số âm: 250 + (−70) + (−36) = 144 (triệu đồng) cả năm. Trung bình mỗi tháng: 144 : 12 = 12 triệu đồng, tức lãi 12 triệu. 29,7 triệu là cộng cả tiền lỗ; 144 triệu là của cả năm.",
+  "to": "Biểu thị lỗ bằng số âm: \\(250 + (-70) + (-36) = 144\\) (triệu đồng) cả năm. Trung bình mỗi tháng: \\(144 : 12 = 12\\) triệu đồng, tức lãi 12 triệu. 29,7 triệu là cộng cả tiền lỗ; 144 triệu là của cả năm."
+ },
+ {
+  "code": "6-NC-507",
+  "field": "content",
+  "from": "Một người đi xe máy từ A đến B với vận tốc 36 km/h hết 2 giờ 30 phút. Lúc về, người đó đi với vận tốc 40 km/h. Thời gian lúc về là",
+  "to": "Một người đi xe máy từ \\(A\\) đến \\(B\\) với vận tốc 36 km/h hết 2 giờ 30 phút. Lúc về, người đó đi với vận tốc 40 km/h. Thời gian lúc về là"
+ },
+ {
+  "code": "6-NC-507",
+  "field": "explanation",
+  "from": "Quãng đường AB: 36 · 2,5 = 90 km. Thời gian về: 90 : 40 = 2,25 giờ = 2 giờ 15 phút. Đáp án 2 giờ 25 phút do đổi nhầm 0,25 giờ thành 25 phút.",
+  "to": "Quãng đường AB: \\(36 \\cdot 2{,}5 = 90\\) km. Thời gian về: \\(90 : 40 = 2{,}25\\) giờ = 2 giờ 15 phút. Đáp án 2 giờ 25 phút do đổi nhầm 0,25 giờ thành 25 phút."
+ },
+ {
+  "code": "6-NC-508",
+  "field": "explanation",
+  "from": "Tiền hàng: 2,5 · 120 000 + 3 · 35 000 = 300 000 + 105 000 = 405 000 đồng. Thuế: 405 000 · 8% = 32 400 đồng. Phải trả: 437 400 đồng. Đáp án 372 600 đồng do trừ 8% thay vì cộng.",
+  "to": "Tiền hàng: \\(2{,}5 \\cdot 120\\,000 + 3 \\cdot 35\\,000 = 300\\,000 + 105\\,000 = 405\\,000\\) đồng. Thuế: \\(405\\,000 \\cdot 8\\% = 32\\,400\\) đồng. Phải trả: 437 400 đồng. Đáp án 372 600 đồng do trừ 8% thay vì cộng."
+ },
+ {
+  "code": "6-NC-525",
+  "field": "content",
+  "from": "Một nhà du hành có khối lượng 60 kg. Biết lực hút của Mặt Trăng bằng khoảng 1/6 lực hút của Trái Đất. Trên Mặt Trăng, khối lượng và trọng lượng của người đó là",
+  "to": "Một nhà du hành có khối lượng 60 kg. Biết lực hút của Mặt Trăng bằng khoảng \\(\\frac{1}{6}\\) lực hút của Trái Đất. Trên Mặt Trăng, khối lượng và trọng lượng của người đó là"
+ },
+ {
+  "code": "6-NC-525",
+  "field": "explanation",
+  "from": "Khối lượng là lượng chất, không đổi khi lên Mặt Trăng: 60 kg. Trọng lượng trên Trái Đất là 600 N, trên Mặt Trăng còn 600 : 6 = 100 N. Sai lầm hay gặp là chia cả khối lượng cho 6.",
+  "to": "Khối lượng là lượng chất, không đổi khi lên Mặt Trăng: 60 kg. Trọng lượng trên Trái Đất là 600 N, trên Mặt Trăng còn \\(600 : 6 = 100\\) N. Sai lầm hay gặp là chia cả khối lượng cho 6."
+ },
+ {
+  "code": "6-NC-528",
+  "field": "content",
+  "from": "Một phòng học dài 10 m, rộng 7 m, cao 4 m. Coi oxygen chiếm 1/5 thể tích không khí. Thể tích khí oxygen trong phòng khoảng",
+  "to": "Một phòng học dài 10 m, rộng 7 m, cao 4 m. Coi oxygen chiếm \\(\\frac{1}{5}\\) thể tích không khí. Thể tích khí oxygen trong phòng khoảng"
+ },
+ {
+  "code": "6-NC-528",
+  "field": "explanation",
+  "from": "Thể tích không khí: 10 . 7 . 4 = 280 m³. Thể tích oxygen: 280 : 5 = 56 m³. Đáp số 224 m³ là thể tích các khí còn lại (4/5), còn 280 m³ là quên nhân với 1/5.",
+  "to": "Thể tích không khí: \\(10 \\cdot 7 \\cdot 4 = 280\\) m³. Thể tích oxygen: \\(280 : 5 = 56\\) m³. Đáp số 224 m³ là thể tích các khí còn lại \\((\\frac{4}{5})\\), còn 280 m³ là quên nhân với \\(\\frac{1}{5}\\)."
+ },
+ {
+  "code": "6-NC-530",
+  "field": "explanation",
+  "from": "Thể tích ethanol = 5% . 40 = 0,05 . 40 = 2 lít; 38 lít còn lại là xăng khoáng. Đáp số 5 lít là nhầm 5% thành 5 lít.",
+  "to": "Thể tích ethanol = \\(5\\% . 40 = 0{,}05 \\cdot 40 = 2\\) lít; 38 lít còn lại là xăng khoáng. Đáp số 5 lít là nhầm 5% thành 5 lít."
  },
  {
   "code": "7-CB-101",
@@ -3148,6 +3424,420 @@
   "field": "explanation",
   "from": "Lúc sau người cách gương 2 − 0,5 = 1,5 m. Ảnh cách gương cũng 1,5 m nên người cách ảnh 3 m. Kết quả 1,5 m là chỉ tính khoảng cách từ người đến gương.",
   "to": "Lúc sau người cách gương \\(2 - 0{,}5 = 1{,}5\\) m. Ảnh cách gương cũng 1,5 m nên người cách ảnh 3 m. Kết quả 1,5 m là chỉ tính khoảng cách từ người đến gương."
+ },
+ {
+  "code": "7-CB-501",
+  "field": "content",
+  "from": "Kết quả của phép tính (−3/4) : (9/8) là",
+  "to": "Kết quả của phép tính \\((-\\frac{3}{4}) : (\\frac{9}{8})\\) là"
+ },
+ {
+  "code": "7-CB-501",
+  "field": "options.0",
+  "from": "−2/3",
+  "to": "\\(-\\frac{2}{3}\\)"
+ },
+ {
+  "code": "7-CB-501",
+  "field": "options.1",
+  "from": "−27/32",
+  "to": "\\(-\\frac{27}{32}\\)"
+ },
+ {
+  "code": "7-CB-501",
+  "field": "options.2",
+  "from": "2/3",
+  "to": "\\(\\frac{2}{3}\\)"
+ },
+ {
+  "code": "7-CB-501",
+  "field": "options.3",
+  "from": "−3/2",
+  "to": "\\(-\\frac{3}{2}\\)"
+ },
+ {
+  "code": "7-CB-501",
+  "field": "explanation",
+  "from": "(−3/4) : (9/8) = (−3/4) · (8/9) = −24/36 = −2/3. Đáp án −27/32 là nhân thẳng hai phân số thay vì nhân với nghịch đảo; −3/2 là nghịch đảo của kết quả đúng.",
+  "to": "\\((-\\frac{3}{4}) : (\\frac{9}{8}) = (-\\frac{3}{4}) \\cdot (\\frac{8}{9}) = -\\frac{24}{36} = -\\frac{2}{3}\\). Đáp án \\(-\\frac{27}{32}\\) là nhân thẳng hai phân số thay vì nhân với nghịch đảo; \\(-\\frac{3}{2}\\) là nghịch đảo của kết quả đúng."
+ },
+ {
+  "code": "7-CB-502",
+  "field": "content",
+  "from": "Số lớn nhất trong các số 7; √50; 7,1; √48 là",
+  "to": "Số lớn nhất trong các số 7; \\(\\sqrt{50}\\); 7,1; \\(\\sqrt{48}\\) là"
+ },
+ {
+  "code": "7-CB-502",
+  "field": "options.0",
+  "from": "√50",
+  "to": "\\(\\sqrt{50}\\)"
+ },
+ {
+  "code": "7-CB-502",
+  "field": "options.3",
+  "from": "√48",
+  "to": "\\(\\sqrt{48}\\)"
+ },
+ {
+  "code": "7-CB-502",
+  "field": "explanation",
+  "from": "So sánh bình phương các số dương: 7^2 = 49; (√50)^2 = 50; 7,1^2 = 50,41; (√48)^2 = 48. Vì 50,41 lớn nhất nên 7,1 lớn nhất. Nhiều bạn chọn √50 vì nghĩ số có căn luôn lớn hơn.",
+  "to": "So sánh bình phương các số dương: \\(7^{2} = 49\\); \\((\\sqrt{50})^{2} = 50\\); \\(7{,}1^{2} = 50{,}41\\); \\((\\sqrt{48})^{2} = 48\\). Vì 50,41 lớn nhất nên 7,1 lớn nhất. Nhiều bạn chọn \\(\\sqrt{50}\\) vì nghĩ số có căn luôn lớn hơn."
+ },
+ {
+  "code": "7-CB-503",
+  "field": "content",
+  "from": "Qua điểm A nằm ngoài đường thẳng d, có bao nhiêu đường thẳng đi qua A và song song với d?",
+  "to": "Qua điểm \\(A\\) nằm ngoài đường thẳng \\(d\\), có bao nhiêu đường thẳng đi qua A và song song với \\(d\\)?"
+ },
+ {
+  "code": "7-CB-503",
+  "field": "explanation",
+  "from": "Theo tiên đề Euclid, qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó. 'Vô số' là số đường thẳng đi qua A nói chung, không phải số đường song song với d.",
+  "to": "Theo tiên đề Euclid, qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó. 'Vô số' là số đường thẳng đi qua A nói chung, không phải số đường song song với \\(d\\)."
+ },
+ {
+  "code": "7-CB-504",
+  "field": "content",
+  "from": "Cho ΔMNP = ΔDEF. Khẳng định nào sau đây đúng?",
+  "to": "Cho \\(\\Delta MNP = \\Delta DEF\\). Khẳng định nào sau đây đúng?"
+ },
+ {
+  "code": "7-CB-504",
+  "field": "options.0",
+  "from": "NP = DE",
+  "to": "\\(NP = DE\\)"
+ },
+ {
+  "code": "7-CB-504",
+  "field": "options.1",
+  "from": "MP = EF",
+  "to": "\\(MP = EF\\)"
+ },
+ {
+  "code": "7-CB-504",
+  "field": "explanation",
+  "from": "Thứ tự đỉnh tương ứng: M ↔ D, N ↔ E, P ↔ F nên ∠MNP = ∠DEF. Các phương án khác ghép sai đỉnh: NP phải bằng EF, MP phải bằng DF, ∠MPN phải bằng ∠DFE.",
+  "to": "Thứ tự đỉnh tương ứng: \\(M\\) ↔ \\(D\\), \\(N\\) ↔ \\(E\\), \\(P\\) ↔ \\(F\\) nên ∠MNP = ∠DEF. Các phương án khác ghép sai đỉnh: NP phải bằng EF, MP phải bằng DF, ∠MPN phải bằng ∠DFE."
+ },
+ {
+  "code": "7-CB-505",
+  "field": "content",
+  "from": "Cho tam giác ABC cân tại A. Khẳng định nào sau đây SAI?",
+  "to": "Cho tam giác ABC cân tại \\(A\\). Khẳng định nào sau đây SAI?"
+ },
+ {
+  "code": "7-CB-505",
+  "field": "options.0",
+  "from": "AB = AC",
+  "to": "\\(AB = AC\\)"
+ },
+ {
+  "code": "7-CB-505",
+  "field": "options.1",
+  "from": "AB = BC",
+  "to": "\\(AB = BC\\)"
+ },
+ {
+  "code": "7-CB-505",
+  "field": "explanation",
+  "from": "Tam giác cân tại A có hai cạnh bên AB = AC và hai góc ở đáy ∠B = ∠C = (180° − ∠A) : 2. Đẳng thức AB = BC chỉ đúng khi tam giác đều, nên không luôn đúng.",
+  "to": "Tam giác cân tại \\(A\\) có hai cạnh bên \\(AB = AC\\) và hai góc ở đáy ∠B = ∠C = (180° − ∠A) : 2. Đẳng thức \\(AB = BC\\) chỉ đúng khi tam giác đều, nên không luôn đúng."
+ },
+ {
+  "code": "7-CB-506",
+  "field": "explanation",
+  "from": "Cả hình tròn (360°) ứng với 100%, nên 25% ứng với 360° · 25% = 90°. Đáp án 25° do đồng nhất số phần trăm với số đo góc.",
+  "to": "Cả hình tròn (360°) ứng với 100%, nên 25% ứng với \\(360^\\circ \\cdot 25\\% = 90^\\circ\\). Đáp án 25° do đồng nhất số phần trăm với số đo góc."
+ },
+ {
+  "code": "7-CB-507",
+  "field": "content",
+  "from": "Ba số x, y, z tỉ lệ với 6; 4; 3. Cách viết nào sau đây đúng?",
+  "to": "Ba số \\(x\\), \\(y\\), \\(z\\) tỉ lệ với 6; 4; 3. Cách viết nào sau đây đúng?"
+ },
+ {
+  "code": "7-CB-507",
+  "field": "options.0",
+  "from": "6x = 4y = 3z",
+  "to": "\\(6x = 4y = 3z\\)"
+ },
+ {
+  "code": "7-CB-507",
+  "field": "options.1",
+  "from": "x/3 = y/4 = z/6",
+  "to": "\\(\\frac{x}{3} = \\frac{y}{4} = \\frac{z}{6}\\)"
+ },
+ {
+  "code": "7-CB-507",
+  "field": "options.2",
+  "from": "x/4 = y/3 = z/6",
+  "to": "\\(\\frac{x}{4} = \\frac{y}{3} = \\frac{z}{6}\\)"
+ },
+ {
+  "code": "7-CB-507",
+  "field": "options.3",
+  "from": "x/6 = y/4 = z/3",
+  "to": "\\(\\frac{x}{6} = \\frac{y}{4} = \\frac{z}{3}\\)"
+ },
+ {
+  "code": "7-CB-507",
+  "field": "explanation",
+  "from": "x, y, z tỉ lệ với 6; 4; 3 nghĩa là x/6 = y/4 = z/3. Cách viết 6x = 4y = 3z lại thể hiện x, y, z tỉ lệ nghịch với 6; 4; 3. Hai phương án còn lại đảo thứ tự các mẫu.",
+  "to": "\\(x\\), \\(y\\), \\(z\\) tỉ lệ với 6; 4; 3 nghĩa là \\(\\frac{x}{6} = \\frac{y}{4} = \\frac{z}{3}\\). Cách viết \\(6x = 4y = 3z\\) lại thể hiện \\(x\\), \\(y\\), \\(z\\) tỉ lệ nghịch với 6; 4; 3. Hai phương án còn lại đảo thứ tự các mẫu."
+ },
+ {
+  "code": "7-CB-508",
+  "field": "content",
+  "from": "Nếu x tỉ lệ thuận với y theo hệ số tỉ lệ 8 thì y tỉ lệ thuận với x theo hệ số tỉ lệ",
+  "to": "Nếu \\(x\\) tỉ lệ thuận với \\(y\\) theo hệ số tỉ lệ 8 thì \\(y\\) tỉ lệ thuận với \\(x\\) theo hệ số tỉ lệ"
+ },
+ {
+  "code": "7-CB-508",
+  "field": "options.0",
+  "from": "1/8",
+  "to": "\\(\\frac{1}{8}\\)"
+ },
+ {
+  "code": "7-CB-508",
+  "field": "explanation",
+  "from": "x = 8y suy ra y = (1/8)x, nên y tỉ lệ thuận với x theo hệ số 1/8. Chọn 8 là nhầm giữ nguyên hệ số khi đổi vai trò hai đại lượng.",
+  "to": "\\(x = 8y\\) suy ra \\(y = (\\frac{1}{8})x\\), nên \\(y\\) tỉ lệ thuận với \\(x\\) theo hệ số \\(\\frac{1}{8}\\). Chọn 8 là nhầm giữ nguyên hệ số khi đổi vai trò hai đại lượng."
+ },
+ {
+  "code": "7-CB-509",
+  "field": "options.0",
+  "from": "8 000x + 5 000",
+  "to": "\\(8\\,000x + 5\\,000\\)"
+ },
+ {
+  "code": "7-CB-509",
+  "field": "options.1",
+  "from": "13 000x",
+  "to": "\\(13\\,000x\\)"
+ },
+ {
+  "code": "7-CB-509",
+  "field": "options.2",
+  "from": "8 000x + 10 000",
+  "to": "\\(8\\,000x + 10\\,000\\)"
+ },
+ {
+  "code": "7-CB-509",
+  "field": "options.3",
+  "from": "8 000 + 10 000x",
+  "to": "\\(8\\,000 + 10\\,000x\\)"
+ },
+ {
+  "code": "7-CB-509",
+  "field": "explanation",
+  "from": "x quyển vở giá 8 000x đồng, 2 chiếc bút giá 2 · 5 000 = 10 000 đồng. Tổng: 8 000x + 10 000. Đáp án 8 000x + 5 000 do quên nhân 2 với giá bút.",
+  "to": "\\(x\\) quyển vở giá \\(8\\,000x\\) đồng, 2 chiếc bút giá \\(2 \\cdot 5\\,000 = 10\\,000\\) đồng. Tổng: \\(8\\,000x + 10\\,000\\). Đáp án \\(8\\,000x + 5\\,000 do\\) quên nhân 2 với giá bút."
+ },
+ {
+  "code": "7-CB-510",
+  "field": "content",
+  "from": "Tích của hai đơn thức 7x^2 và −3x là",
+  "to": "Tích của hai đơn thức \\(7x^{2}\\) và \\(-3x\\) là"
+ },
+ {
+  "code": "7-CB-510",
+  "field": "options.0",
+  "from": "4x^3",
+  "to": "\\(4x^{3}\\)"
+ },
+ {
+  "code": "7-CB-510",
+  "field": "options.1",
+  "from": "−21x^2",
+  "to": "\\(-21x^{2}\\)"
+ },
+ {
+  "code": "7-CB-510",
+  "field": "options.2",
+  "from": "21x^3",
+  "to": "\\(21x^{3}\\)"
+ },
+ {
+  "code": "7-CB-510",
+  "field": "options.3",
+  "from": "−21x^3",
+  "to": "\\(-21x^{3}\\)"
+ },
+ {
+  "code": "7-CB-510",
+  "field": "explanation",
+  "from": "Nhân hệ số với hệ số, phần biến với phần biến: 7 · (−3) = −21; x^2 · x = x^3. Kết quả −21x^3. Đáp án −21x^2 do quên cộng số mũ; 21x^3 sai dấu.",
+  "to": "Nhân hệ số với hệ số, phần biến với phần biến: \\(7 \\cdot (-3) = -21\\); \\(x^{2} \\cdot x = x^{3}\\). Kết quả \\(-21x^{3}\\). Đáp án \\(-21x^{2} do\\) quên cộng số mũ; \\(21x^{3}\\) sai dấu."
+ },
+ {
+  "code": "7-CB-512",
+  "field": "explanation",
+  "from": "Ba đoạn là ba cạnh tam giác khi cạnh lớn nhất nhỏ hơn tổng hai cạnh kia: 20 < 11 + 11. Các bộ khác không thỏa: 10 > 4 + 5; 12 > 5 + 5; 20 = 9 + 11 (phải nhỏ hơn hẳn).",
+  "to": "Ba đoạn là ba cạnh tam giác khi cạnh lớn nhất nhỏ hơn tổng hai cạnh kia: \\(20 < 11 + 11\\). Các bộ khác không thỏa: \\(10 > 4 + 5\\); \\(12 > 5 + 5\\); \\(20 = 9 + 11\\) (phải nhỏ hơn hẳn)."
+ },
+ {
+  "code": "7-NC-501",
+  "field": "content",
+  "from": "Cho x, y thỏa mãn (x − 1)^2 + |3x − 2y + 5| = 0. Giá trị của B = 2x + y là",
+  "to": "Cho \\(x\\), \\(y\\) thỏa mãn \\((x - 1)^{2} + |3x - 2y + 5| = 0\\). Giá trị của \\(B = 2x + y\\) là"
+ },
+ {
+  "code": "7-NC-501",
+  "field": "explanation",
+  "from": "Vì (x − 1)^2 ≥ 0 và |3x − 2y + 5| ≥ 0 nên tổng bằng 0 khi cả hai bằng 0: x = 1 và 3 − 2y + 5 = 0, suy ra y = 4. Vậy B = 2 · 1 + 4 = 6.",
+  "to": "Vì \\((x - 1)^{2} \\ge 0\\) và \\(|3x - 2y + 5| \\ge 0\\) nên tổng bằng 0 khi cả hai bằng 0: \\(x = 1\\) và \\(3 - 2y + 5 = 0\\), suy ra \\(y = 4\\). Vậy \\(B = 2 \\cdot 1 + 4 = 6\\)."
+ },
+ {
+  "code": "7-NC-502",
+  "field": "content",
+  "from": "Cho x/2 = y/3, y/4 = z/5 và x + y + z = 70. Giá trị của z là",
+  "to": "Cho \\(\\frac{x}{2} = \\frac{y}{3}\\), \\(\\frac{y}{4} = \\frac{z}{5}\\) và \\(x + y + z = 70\\). Giá trị của \\(z\\) là"
+ },
+ {
+  "code": "7-NC-502",
+  "field": "explanation",
+  "from": "x/2 = y/3 ⇒ x/8 = y/12; y/4 = z/5 ⇒ y/12 = z/15. Vậy x/8 = y/12 = z/15 = 70/35 = 2, nên z = 30. Sai lầm thường gặp: cộng 2 + 3 + 5 = 10 rồi tính z = 70 : 10 · 5 = 35.",
+  "to": "\\(\\frac{x}{2} = \\frac{y}{3} \\Rightarrow \\frac{x}{8} = \\frac{y}{12}\\); \\(\\frac{y}{4} = \\frac{z}{5} \\Rightarrow \\frac{y}{12} = \\frac{z}{15}\\). Vậy \\(\\frac{x}{8} = \\frac{y}{12} = \\frac{z}{15} = \\frac{70}{35} = 2\\), nên \\(z = 30\\). Sai lầm thường gặp: cộng \\(2 + 3 + 5 = 10\\) rồi tính \\(z = 70 : 10 \\cdot 5 = 35\\)."
+ },
+ {
+  "code": "7-NC-503",
+  "field": "content",
+  "from": "Hai lớp 7A, 7B có tổng 82 học sinh. Nếu chuyển 4 học sinh từ 7A sang 7C thì số học sinh ba lớp 7A, 7B, 7C tỉ lệ với 6; 7; 8. Số học sinh lớp 7C lúc đầu là",
+  "to": "Hai lớp \\(7A\\), \\(7B\\) có tổng 82 học sinh. Nếu chuyển 4 học sinh từ \\(7A\\) sang \\(7C\\) thì số học sinh ba lớp \\(7A\\), \\(7B\\), \\(7C\\) tỉ lệ với 6; 7; 8. Số học sinh lớp \\(7C\\) lúc đầu là"
+ },
+ {
+  "code": "7-NC-503",
+  "field": "explanation",
+  "from": "Sau khi chuyển: (a − 4)/6 = b/7 = (c + 4)/8, với (a − 4) + b = 82 − 4 = 78. Mỗi phần bằng 78 : 13 = 6, nên c + 4 = 48, c = 44. Đáp án 48 là số học sinh 7C sau khi chuyển.",
+  "to": "Sau khi chuyển: \\(\\frac{a - 4}{6} = \\frac{b}{7} = \\frac{c + 4}{8}\\), với \\((a - 4) + b = 82 - 4 = 78\\). Mỗi phần bằng \\(78 : 13 = 6\\), nên \\(c + 4 = 48\\), \\(c = 44\\). Đáp án 48 là số học sinh \\(7C sau\\) khi chuyển."
+ },
+ {
+  "code": "7-NC-504",
+  "field": "content",
+  "from": "Với mọi số nguyên tố p > 3, khẳng định nào sau đây luôn đúng?",
+  "to": "Với mọi số nguyên tố \\(p > 3\\), khẳng định nào sau đây luôn đúng?"
+ },
+ {
+  "code": "7-NC-504",
+  "field": "options.0",
+  "from": "p^2 − 1 chia hết cho 48",
+  "to": "\\(p^{2} - 1\\) chia hết cho 48"
+ },
+ {
+  "code": "7-NC-504",
+  "field": "options.1",
+  "from": "p^2 − 1 chia hết cho 24",
+  "to": "\\(p^{2} - 1\\) chia hết cho 24"
+ },
+ {
+  "code": "7-NC-504",
+  "field": "options.2",
+  "from": "p^2 + 1 chia hết cho 3",
+  "to": "\\(p^{2} + 1\\) chia hết cho 3"
+ },
+ {
+  "code": "7-NC-504",
+  "field": "options.3",
+  "from": "p^2 − 1 chia hết cho 9",
+  "to": "\\(p^{2} - 1\\) chia hết cho 9"
+ },
+ {
+  "code": "7-NC-504",
+  "field": "explanation",
+  "from": "p lẻ nên p − 1, p + 1 là hai số chẵn liên tiếp, tích chia hết cho 8; p không chia hết cho 3 nên p − 1 hoặc p + 1 chia hết cho 3. Vậy p^2 − 1 chia hết cho 24. Với p = 5: 24 không chia hết cho 48, 9 và 26 không chia hết cho 3.",
+  "to": "\\(p\\) lẻ nên \\(p - 1\\), \\(p + 1\\) là hai số chẵn liên tiếp, tích chia hết cho 8; \\(p\\) không chia hết cho 3 nên \\(p - 1\\) hoặc \\(p + 1\\) chia hết cho 3. Vậy \\(p^{2} - 1\\) chia hết cho 24. Với \\(p = 5\\): 24 không chia hết cho 48, 9 và 26 không chia hết cho 3."
+ },
+ {
+  "code": "7-NC-505",
+  "field": "content",
+  "from": "Khai triển (3x − 2)^2024 thành đa thức. Tổng tất cả các hệ số của đa thức đó (kể cả hệ số tự do) bằng",
+  "to": "Khai triển \\((3x - 2)^{2024}\\) thành đa thức. Tổng tất cả các hệ số của đa thức đó (kể cả hệ số tự do) bằng"
+ },
+ {
+  "code": "7-NC-505",
+  "field": "options.3",
+  "from": "3^2024",
+  "to": "\\(3^{2024}\\)"
+ },
+ {
+  "code": "7-NC-505",
+  "field": "explanation",
+  "from": "Tổng các hệ số của đa thức P(x) bằng P(1). Ở đây P(1) = (3 · 1 − 2)^2024 = 1^2024 = 1. Đáp án 3^2024 chỉ là hệ số cao nhất; đáp án 0 do nhầm với P(0) hoặc với nghiệm.",
+  "to": "Tổng các hệ số của đa thức \\(P(x)\\) bằng \\(P(1)\\). Ở đây \\(P(1) = (3 \\cdot 1 - 2)^{2024} = 1^{2024} = 1\\). Đáp án \\(3^{2024}\\) chỉ là hệ số cao nhất; đáp án 0 do nhầm với \\(P(0)\\) hoặc với nghiệm."
+ },
+ {
+  "code": "7-NC-506",
+  "field": "content",
+  "from": "Tam giác ABC cân tại A có ∠A = 120°, BC = 9 cm. Đường thẳng vuông góc với AB tại A cắt BC tại D. Độ dài BD là",
+  "to": "Tam giác ABC cân tại \\(A\\) có ∠A = 120°, \\(BC = 9\\) cm. Đường thẳng vuông góc với AB tại \\(A\\) cắt BC tại \\(D\\). Độ dài BD là"
+ },
+ {
+  "code": "7-NC-506",
+  "field": "explanation",
+  "from": "∠B = ∠C = 30°; ∠DAC = 120° − 90° = 30° = ∠C nên ΔADC cân tại D, DA = DC. ΔABD vuông tại A có ∠B = 30° nên AD = BD : 2. Suy ra BD = 2DC, BD = 9 · 2/3 = 6 cm. Đáp án 3 cm là độ dài DC.",
+  "to": "∠B = ∠C = 30°; ∠DAC = \\(120^\\circ - 90^\\circ = 30^\\circ\\) = ∠C nên ΔADC cân tại D, \\(DA = \\mathrm{DC}\\). ΔABD vuông tại A có ∠B = 30° nên \\(AD = BD : 2\\). Suy ra \\(BD = 2\\mathrm{DC}\\), \\(BD = 9 \\cdot \\frac{2}{3} = 6\\) cm. Đáp án 3 cm là độ dài DC."
+ },
+ {
+  "code": "7-NC-507",
+  "field": "content",
+  "from": "Tam giác ABC có ∠A = 70°. Các tia phân giác của góc B và góc C cắt nhau tại I. Số đo góc BIC là",
+  "to": "Tam giác ABC có ∠A = 70°. Các tia phân giác của góc \\(B\\) và góc \\(C\\) cắt nhau tại \\(I\\). Số đo góc BIC là"
+ },
+ {
+  "code": "7-NC-507",
+  "field": "explanation",
+  "from": "∠B + ∠C = 180° − 70° = 110° nên ∠IBC + ∠ICB = 55°. Do đó ∠BIC = 180° − 55° = 125° (= 90° + ∠A/2). Đáp án 110° là ∠B + ∠C; 145° do tính 180° − ∠A/2.",
+  "to": "∠B + ∠C = \\(180^\\circ - 70^\\circ = 110^\\circ\\) nên ∠IBC + ∠ICB = 55°. Do đó ∠BIC = \\(180^\\circ - 55^\\circ = 125^\\circ\\) (= 90° + ∠A/2). Đáp án 110° là ∠B + ∠C; 145° do tính 180° − ∠A/2."
+ },
+ {
+  "code": "7-NC-508",
+  "field": "explanation",
+  "from": "Chiều cao mực nước: 45 − 5 = 40 cm. Thể tích nước: 80 · 50 · 40 = 160 000 cm³ = 160 dm³ = 160 lít. Đáp án 180 lít do dùng cả chiều cao bể; 16 lít do đổi đơn vị sai.",
+  "to": "Chiều cao mực nước: \\(45 - 5 = 40\\) cm. Thể tích nước: \\(80 \\cdot 50 \\cdot 40 = 160\\,000\\) cm³ = 160 dm³ = 160 lít. Đáp án 180 lít do dùng cả chiều cao bể; 16 lít do đổi đơn vị sai."
+ },
+ {
+  "code": "7-NC-525",
+  "field": "explanation",
+  "from": "M(K₂SO₄) = 2 . 39 + 32 + 4 . 16 = 174 amu; %K = 78 : 174 . 100% ≈ 44,8%. Đáp án 22,4% là quên nhân 2 nguyên tử K; 36,8% là phần trăm của oxygen.",
+  "to": "M(K₂SO₄) = \\(2 \\cdot 39 + 32 + 4 \\cdot 16 = 174\\) amu; %K = 78 : 174 . 100% ≈ 44,8%. Đáp án 22,4% là quên nhân 2 nguyên tử K; 36,8% là phần trăm của oxygen."
+ },
+ {
+  "code": "7-NC-526",
+  "field": "content",
+  "from": "Oxide của nguyên tố R (hóa trị III) có khối lượng phân tử là 102 amu. Nguyên tố R là (O = 16)",
+  "to": "Oxide của nguyên tố R (hóa trị III) có khối lượng phân tử là 102 amu. Nguyên tố R là \\((O = 16)\\)"
+ },
+ {
+  "code": "7-NC-526",
+  "field": "options.2",
+  "from": "Boron (B = 11)",
+  "to": "Boron \\((B = 11)\\)"
+ },
+ {
+  "code": "7-NC-527",
+  "field": "explanation",
+  "from": "M(X₂O) = 31 . 2 = 62 amu ⇒ 2X + 16 = 62 ⇒ X = 23, là sodium. Nếu nhầm M(H₂) = 1 thì ra 2X = 15, vô lí.",
+  "to": "M(X₂O) = \\(31 \\cdot 2 = 62\\) amu ⇒ 2X + 16 = 62 ⇒ X = 23, là sodium. Nếu nhầm M(H₂) = 1 thì ra 2X = 15, vô lí."
+ },
+ {
+  "code": "7-NC-528",
+  "field": "explanation",
+  "from": "Đổi 12 phút = 0,2 h; v = s : t = 9 : 0,2 = 45 km/h. Đáp án 0,75 km/h là lấy 9 : 12 mà không đổi phút ra giờ.",
+  "to": "Đổi 12 phút = 0,2 h; \\(v = s : t = 9 : 0{,}2 = 45\\) km/h. Đáp án 0,75 km/h là lấy \\(9 : 12\\) mà không đổi phút ra giờ."
+ },
+ {
+  "code": "7-NC-529",
+  "field": "explanation",
+  "from": "Quay gương 15° thì pháp tuyến quay 15°, góc tới và góc phản xạ đều thay đổi 15°, nên tia phản xạ quay 2 . 15° = 30°. Đáp án 15° là nghĩ tia phản xạ quay cùng góc với gương.",
+  "to": "Quay gương 15° thì pháp tuyến quay 15°, góc tới và góc phản xạ đều thay đổi 15°, nên tia phản xạ quay \\(2 \\cdot 15^\\circ = 30^\\circ\\). Đáp án 15° là nghĩ tia phản xạ quay cùng góc với gương."
+ },
+ {
+  "code": "7-NC-530",
+  "field": "explanation",
+  "from": "f = 15 : 3 = 5 Hz < 20 Hz nên là hạ âm, tai người không nghe được. Lấy 15 . 3 = 45 Hz là nhầm công thức; siêu âm là âm có tần số trên 20 000 Hz.",
+  "to": "\\(f = 15 : 3 = 5\\) Hz < 20 Hz nên là hạ âm, tai người không nghe được. Lấy \\(15 \\cdot 3 = 45\\) Hz là nhầm công thức; siêu âm là âm có tần số trên 20 000 Hz."
  },
  {
   "code": "8-CB-101",
@@ -4678,6 +5368,492 @@
   "field": "explanation",
   "from": "Áp suất được chất lỏng truyền nguyên vẹn: F/S = f/s, nên F = 100·200 : 2 = 10 000 N. Đáp số 1 N là lập tỉ số ngược, trong khi pít-tông lớn phải nhận lực lớn hơn.",
   "to": "Áp suất được chất lỏng truyền nguyên vẹn: \\(\\frac{F}{S} = \\frac{f}{s}\\), nên \\(F = 100\\cdot 200 : 2 = 10\\,000\\) N. Đáp số 1 N là lập tỉ số ngược, trong khi pít-tông lớn phải nhận lực lớn hơn."
+ },
+ {
+  "code": "8-CB-501",
+  "field": "options.0",
+  "from": "−(1/2)x^3y",
+  "to": "\\(-(\\frac{1}{2})x^{3}y\\)"
+ },
+ {
+  "code": "8-CB-501",
+  "field": "options.1",
+  "from": "2x^2y + 3",
+  "to": "\\(2x^{2}y + 3\\)"
+ },
+ {
+  "code": "8-CB-501",
+  "field": "options.2",
+  "from": "−2/(xy)",
+  "to": "\\(-\\frac{2}{xy}\\)"
+ },
+ {
+  "code": "8-CB-501",
+  "field": "options.3",
+  "from": "x − y",
+  "to": "\\(x - y\\)"
+ },
+ {
+  "code": "8-CB-501",
+  "field": "explanation",
+  "from": "Đơn thức là biểu thức chỉ gồm một số, một biến hoặc tích giữa các số và các biến: −(1/2)x^3y thỏa mãn. 2x^2y + 3 và x − y là đa thức nhiều hạng tử; −2/(xy) có biến ở mẫu.",
+  "to": "Đơn thức là biểu thức chỉ gồm một số, một biến hoặc tích giữa các số và các biến: \\(-(\\frac{1}{2})x^{3}y\\) thỏa mãn. \\(2x^{2}y + 3\\) và \\(x - y\\) là đa thức nhiều hạng tử; \\(-\\frac{2}{xy}\\) có biến ở mẫu."
+ },
+ {
+  "code": "8-CB-502",
+  "field": "options.0",
+  "from": "−3x + 4y^2 − x",
+  "to": "\\(-3x + 4y^{2} - x\\)"
+ },
+ {
+  "code": "8-CB-502",
+  "field": "options.1",
+  "from": "2x^2y + 3xy^2",
+  "to": "\\(2x^{2}y + 3xy^{2}\\)"
+ },
+ {
+  "code": "8-CB-502",
+  "field": "options.2",
+  "from": "2xy − 3x + xy",
+  "to": "\\(2xy - 3x + xy\\)"
+ },
+ {
+  "code": "8-CB-502",
+  "field": "options.3",
+  "from": "2x^3y + 7x^2 · xy",
+  "to": "\\(2x^{3}y + 7x^{2} \\cdot xy\\)"
+ },
+ {
+  "code": "8-CB-502",
+  "field": "explanation",
+  "from": "2x^2y và 3xy^2 không đồng dạng nên đa thức đã thu gọn. Các đa thức còn lại có hạng tử đồng dạng chưa cộng: −3x và −x; 2xy và xy; 2x^3y và 7x^2 · xy = 7x^3y.",
+  "to": "\\(2x^{2}y\\) và \\(3xy^{2}\\) không đồng dạng nên đa thức đã thu gọn. Các đa thức còn lại có hạng tử đồng dạng chưa cộng: \\(-3x\\) và −x; \\(2xy\\) và xy; \\(2x^{3}y\\) và \\(7x^{2} \\cdot xy = 7x^{3}y\\)."
+ },
+ {
+  "code": "8-CB-503",
+  "field": "content",
+  "from": "Kết quả của phép nhân (2x − 1)(2x + 1) là",
+  "to": "Kết quả của phép nhân \\((2x - 1)(2x + 1)\\) là"
+ },
+ {
+  "code": "8-CB-503",
+  "field": "options.0",
+  "from": "2x^2 − 1",
+  "to": "\\(2x^{2} - 1\\)"
+ },
+ {
+  "code": "8-CB-503",
+  "field": "options.1",
+  "from": "4x^2 + 1",
+  "to": "\\(4x^{2} + 1\\)"
+ },
+ {
+  "code": "8-CB-503",
+  "field": "options.2",
+  "from": "4x^2 − 1",
+  "to": "\\(4x^{2} - 1\\)"
+ },
+ {
+  "code": "8-CB-503",
+  "field": "options.3",
+  "from": "4x^2 − 4x + 1",
+  "to": "\\(4x^{2} - 4x + 1\\)"
+ },
+ {
+  "code": "8-CB-503",
+  "field": "explanation",
+  "from": "Áp dụng (A − B)(A + B) = A^2 − B^2 với A = 2x, B = 1: (2x)^2 − 1 = 4x^2 − 1. Đáp án 2x^2 − 1 do quên bình phương hệ số 2; 4x^2 − 4x + 1 là (2x − 1)^2.",
+  "to": "Áp dụng \\((A - B)(A + B) = A^{2} - B^{2}\\) với \\(A = 2x\\), \\(B = 1\\): \\((2x)^{2} - 1 = 4x^{2} - 1\\). Đáp án \\(2x^{2} - 1 do\\) quên bình phương hệ số 2; \\(4x^{2} - 4x + 1\\) là \\((2x - 1)^{2}\\)."
+ },
+ {
+  "code": "8-CB-504",
+  "field": "content",
+  "from": "Phân thức nghịch đảo của phân thức 2/(x − 4) (với x ≠ 4) là",
+  "to": "Phân thức nghịch đảo của phân thức \\(\\frac{2}{x - 4}\\) (với \\(x \\ne 4\\)) là"
+ },
+ {
+  "code": "8-CB-504",
+  "field": "options.0",
+  "from": "−2/(x − 4)",
+  "to": "\\(-\\frac{2}{x - 4}\\)"
+ },
+ {
+  "code": "8-CB-504",
+  "field": "options.1",
+  "from": "(x + 4)/2",
+  "to": "\\(\\frac{x + 4}{2}\\)"
+ },
+ {
+  "code": "8-CB-504",
+  "field": "options.2",
+  "from": "(4 − x)/2",
+  "to": "\\(\\frac{4 - x}{2}\\)"
+ },
+ {
+  "code": "8-CB-504",
+  "field": "options.3",
+  "from": "(x − 4)/2",
+  "to": "\\(\\frac{x - 4}{2}\\)"
+ },
+ {
+  "code": "8-CB-504",
+  "field": "explanation",
+  "from": "Phân thức nghịch đảo của A/B (A, B ≠ 0) là B/A, nên nghịch đảo của 2/(x − 4) là (x − 4)/2. Phân thức −2/(x − 4) là phân thức đối; (4 − x)/2 sai dấu.",
+  "to": "Phân thức nghịch đảo của A/B (A, \\(B \\ne 0\\)) là \\(\\frac{B}{A}\\), nên nghịch đảo của \\(\\frac{2}{x - 4}\\) là \\(\\frac{x - 4}{2}\\). Phân thức \\(-\\frac{2}{x - 4}\\) là phân thức đối; \\(\\frac{4 - x}{2}\\) sai dấu."
+ },
+ {
+  "code": "8-CB-505",
+  "field": "content",
+  "from": "Rút gọn phân thức 2xy/(3x^2y) (với x ≠ 0, y ≠ 0) ta được",
+  "to": "Rút gọn phân thức \\(\\frac{2xy}{3x^{2}y}\\) (với \\(x \\ne 0\\), \\(y \\ne 0\\)) ta được"
+ },
+ {
+  "code": "8-CB-505",
+  "field": "options.0",
+  "from": "2y/(3x)",
+  "to": "\\(\\frac{2y}{3x}\\)"
+ },
+ {
+  "code": "8-CB-505",
+  "field": "options.1",
+  "from": "2/(3x)",
+  "to": "\\(\\frac{2}{3x}\\)"
+ },
+ {
+  "code": "8-CB-505",
+  "field": "options.2",
+  "from": "2x/3",
+  "to": "\\(\\frac{2x}{3}\\)"
+ },
+ {
+  "code": "8-CB-505",
+  "field": "options.3",
+  "from": "3x/2",
+  "to": "\\(\\frac{3x}{2}\\)"
+ },
+ {
+  "code": "8-CB-505",
+  "field": "explanation",
+  "from": "Chia cả tử và mẫu cho nhân tử chung xy: 2xy/(3x^2y) = 2/(3x). Đáp án 2y/(3x) do quên rút gọn y; 3x/2 là nghịch đảo của kết quả.",
+  "to": "Chia cả tử và mẫu cho nhân tử chung xy: \\(\\frac{2xy}{3x^{2}y} = \\frac{2}{3x}\\). Đáp án \\(\\frac{2y}{3x} do\\) quên rút gọn \\(y\\); \\(\\frac{3x}{2}\\) là nghịch đảo của kết quả."
+ },
+ {
+  "code": "8-CB-507",
+  "field": "explanation",
+  "from": "Cạnh góc vuông còn lại: √(13^2 − 5^2) = √144 = 12 cm. Diện tích: 5 · 12 : 2 = 30 cm². Đáp án 32,5 cm² do lấy cạnh huyền làm cạnh góc vuông; 60 cm² do quên chia 2.",
+  "to": "Cạnh góc vuông còn lại: \\(\\sqrt{13^{2} - 5^{2}} = \\sqrt{144} = 12\\) cm. Diện tích: \\(5 \\cdot 12 : 2 = 30\\) cm². Đáp án 32,5 cm² do lấy cạnh huyền làm cạnh góc vuông; 60 cm² do quên chia 2."
+ },
+ {
+  "code": "8-CB-508",
+  "field": "content",
+  "from": "Gọi x (km) là độ dài quãng đường AB. Một xe đạp đi hết quãng đường AB trong 5 giờ. Biểu thức biểu thị vận tốc (km/h) của xe đạp là",
+  "to": "Gọi \\(x\\) (km) là độ dài quãng đường AB. Một xe đạp đi hết quãng đường AB trong 5 giờ. Biểu thức biểu thị vận tốc (km/h) của xe đạp là"
+ },
+ {
+  "code": "8-CB-508",
+  "field": "options.0",
+  "from": "x/5",
+  "to": "\\(\\frac{x}{5}\\)"
+ },
+ {
+  "code": "8-CB-508",
+  "field": "options.1",
+  "from": "5x",
+  "to": "\\(5x\\)"
+ },
+ {
+  "code": "8-CB-508",
+  "field": "options.2",
+  "from": "5/x",
+  "to": "\\(\\frac{5}{x}\\)"
+ },
+ {
+  "code": "8-CB-508",
+  "field": "options.3",
+  "from": "x + 5",
+  "to": "\\(x + 5\\)"
+ },
+ {
+  "code": "8-CB-508",
+  "field": "explanation",
+  "from": "Vận tốc = quãng đường : thời gian = x : 5 = x/5 (km/h). Đáp án 5x là nhầm sang công thức tính quãng đường; 5/x là đảo ngược thương.",
+  "to": "Vận tốc = quãng đường : thời gian = \\(x : 5 = \\frac{x}{5}\\) (km/h). Đáp án \\(5x\\) là nhầm sang công thức tính quãng đường; \\(\\frac{5}{x}\\) là đảo ngược thương."
+ },
+ {
+  "code": "8-CB-509",
+  "field": "options.0",
+  "from": "y = x^2 − 2",
+  "to": "\\(y = x^{2} - 2\\)"
+ },
+ {
+  "code": "8-CB-509",
+  "field": "options.1",
+  "from": "y = 2/x + 1",
+  "to": "\\(y = \\frac{2}{x} + 1\\)"
+ },
+ {
+  "code": "8-CB-509",
+  "field": "options.2",
+  "from": "y = 1 − 3x",
+  "to": "\\(y = 1 - 3x\\)"
+ },
+ {
+  "code": "8-CB-509",
+  "field": "options.3",
+  "from": "y = 0x + 5",
+  "to": "\\(y = 0x + 5\\)"
+ },
+ {
+  "code": "8-CB-509",
+  "field": "explanation",
+  "from": "Hàm số bậc nhất có dạng y = ax + b với a ≠ 0; y = 1 − 3x có a = −3, b = 1. y = x^2 − 2 có x bậc hai; y = 2/x + 1 có biến ở mẫu; y = 0x + 5 có a = 0.",
+  "to": "Hàm số bậc nhất có dạng \\(y = ax + b\\) với \\(a \\ne 0\\); \\(y = 1 - 3x\\) có \\(a = -3\\), \\(b = 1\\). \\(y = x^{2} - 2\\) có \\(x\\) bậc hai; \\(y = \\frac{2}{x} + 1\\) có biến ở mẫu; \\(y = 0x + 5\\) có \\(a = 0\\)."
+ },
+ {
+  "code": "8-CB-510",
+  "field": "content",
+  "from": "Đường thẳng y = −2x + 3 cắt trục tung tại điểm có tọa độ",
+  "to": "Đường thẳng \\(y = -2x + 3\\) cắt trục tung tại điểm có tọa độ"
+ },
+ {
+  "code": "8-CB-510",
+  "field": "explanation",
+  "from": "Điểm trên trục tung có hoành độ x = 0, khi đó y = −2 · 0 + 3 = 3, tọa độ (0; 3). Điểm (1,5; 0) là giao điểm với trục hoành; (3; 0) là đảo thứ tự tọa độ.",
+  "to": "Điểm trên trục tung có hoành độ \\(x = 0\\), khi đó \\(y = -2 \\cdot 0 + 3 = 3\\), tọa độ (0; 3). Điểm (1,5; 0) là giao điểm với trục hoành; (3; 0) là đảo thứ tự tọa độ."
+ },
+ {
+  "code": "8-CB-511",
+  "field": "explanation",
+  "from": "Tính được ∠C = 70°, ∠F = 60°. Các góc bằng nhau: A ↔ D, B ↔ F, C ↔ E nên ΔABC ∽ ΔDFE (g.g). Viết ΔABC ∽ ΔDEF là sai thứ tự đỉnh tương ứng.",
+  "to": "Tính được ∠C = 70°, ∠F = 60°. Các góc bằng nhau: \\(A\\) ↔ \\(D\\), \\(B\\) ↔ \\(F\\), \\(C\\) ↔ \\(E\\) nên ΔABC ∽ ΔDFE (g.g). Viết ΔABC ∽ ΔDEF là sai thứ tự đỉnh tương ứng."
+ },
+ {
+  "code": "8-CB-512",
+  "field": "explanation",
+  "from": "Mỗi mặt bên là tam giác có đáy là cạnh đáy, đường cao là trung đoạn d, nên S_xq = p · d với p là nửa chu vi đáy. Dùng chiều cao hình chóp thay cho trung đoạn là lỗi thường gặp.",
+  "to": "Mỗi mặt bên là tam giác có đáy là cạnh đáy, đường cao là trung đoạn \\(d\\), nên \\(S_{\\text{xq}} = p \\cdot d\\) với \\(p\\) là nửa chu vi đáy. Dùng chiều cao hình chóp thay cho trung đoạn là lỗi thường gặp."
+ },
+ {
+  "code": "8-NC-501",
+  "field": "content",
+  "from": "Cho a, b thỏa mãn a^3 − 3a^2 + 5a − 17 = 0 và b^3 − 3b^2 + 5b + 11 = 0. Giá trị của a + b là",
+  "to": "Cho \\(a\\), \\(b\\) thỏa mãn \\(a^{3} - 3a^{2} + 5a - 17 = 0\\) và \\(b^{3} - 3b^{2} + 5b + 11 = 0\\). Giá trị của \\(a + b\\) là"
+ },
+ {
+  "code": "8-NC-501",
+  "field": "explanation",
+  "from": "Đặt a = x + 1, b = y + 1 thì x^3 + 2x = 14 và y^3 + 2y = −14. Cộng lại: (x + y)(x^2 − xy + y^2 + 2) = 0, mà x^2 − xy + y^2 + 2 > 0 nên x + y = 0, suy ra a + b = 2.",
+  "to": "Đặt \\(a = x + 1\\), \\(b = y + 1\\) thì \\(x^{3} + 2x = 14\\) và \\(y^{3} + 2y = -14\\). Cộng lại: \\((x + y)(x^{2} - xy + y^{2} + 2) = 0\\), mà \\(x^{2} - xy + y^{2} + 2 > 0\\) nên \\(x + y = 0\\), suy ra \\(a + b = 2\\)."
+ },
+ {
+  "code": "8-NC-502",
+  "field": "content",
+  "from": "Phân tích đa thức x^2 − 6xy + 9y^2 + 3x − 9y thành nhân tử ta được",
+  "to": "Phân tích đa thức \\(x^{2} - 6xy + 9y^{2} + 3x - 9y\\) thành nhân tử ta được"
+ },
+ {
+  "code": "8-NC-502",
+  "field": "options.0",
+  "from": "(x − 3y)(x − 3y + 3)",
+  "to": "\\((x - 3y)(x - 3y + 3)\\)"
+ },
+ {
+  "code": "8-NC-502",
+  "field": "options.1",
+  "from": "(x − 3y)(x + 3y + 3)",
+  "to": "\\((x - 3y)(x + 3y + 3)\\)"
+ },
+ {
+  "code": "8-NC-502",
+  "field": "options.2",
+  "from": "(x − 3y)^2 + 3",
+  "to": "\\((x - 3y)^{2} + 3\\)"
+ },
+ {
+  "code": "8-NC-502",
+  "field": "options.3",
+  "from": "(x + 3y)(x − 3y − 3)",
+  "to": "\\((x + 3y)(x - 3y - 3)\\)"
+ },
+ {
+  "code": "8-NC-502",
+  "field": "explanation",
+  "from": "Nhóm: (x^2 − 6xy + 9y^2) + (3x − 9y) = (x − 3y)^2 + 3(x − 3y) = (x − 3y)(x − 3y + 3). Đáp án (x − 3y)^2 + 3 sai vì 3x − 9y = 3(x − 3y) chứ không bằng 3.",
+  "to": "Nhóm: \\((x^{2} - 6xy + 9y^{2}) + (3x - 9y) = (x - 3y)^{2} + 3(x - 3y) = (x - 3y)(x - 3y + 3)\\). Đáp án \\((x - 3y)^{2} + 3\\) sai vì \\(3x - 9y = 3(x - 3y)\\) chứ không bằng 3."
+ },
+ {
+  "code": "8-NC-503",
+  "field": "content",
+  "from": "Tập nghiệm của phương trình (x − 7)(x − 5)(x − 4)(x − 2) = 72 là",
+  "to": "Tập nghiệm của phương trình \\((x - 7)(x - 5)(x - 4)(x - 2) = 72\\) là"
+ },
+ {
+  "code": "8-NC-503",
+  "field": "explanation",
+  "from": "(x − 7)(x − 2) = x^2 − 9x + 14; (x − 5)(x − 4) = x^2 − 9x + 20. Đặt t = x^2 − 9x + 17: t^2 − 9 = 72, t = ±9. t = 9 cho (x − 1)(x − 8) = 0; t = −9 cho x^2 − 9x + 26 = 0 vô nghiệm. Vậy S = {1; 8}.",
+  "to": "\\((x - 7)(x - 2) = x^{2} - 9x + 14\\); \\((x - 5)(x - 4) = x^{2} - 9x + 20\\). Đặt \\(t = x^{2} - 9x + 17\\): \\(t^{2} - 9 = 72\\), \\(t = \\pm 9\\). \\(t = 9\\) cho \\((x - 1)(x - 8) = 0\\); \\(t = -9\\) cho \\(x^{2} - 9x + 26 = 0\\) vô nghiệm. Vậy S = {1; 8}."
+ },
+ {
+  "code": "8-NC-504",
+  "field": "content",
+  "from": "Cho d: y = (2 − m)x + 3m − 1 (m ≠ 2) và d': y = −x + 2. Giá trị của m để d cắt d' tại một điểm trên trục tung là",
+  "to": "Cho \\(d\\): \\(y = (2 - m)x\\) + 3m − 1 (m ≠ 2) và d': \\(y = -x + 2\\). Giá trị của \\(m\\) để \\(d\\) cắt d' tại một điểm trên trục tung là"
+ },
+ {
+  "code": "8-NC-504",
+  "field": "options.0",
+  "from": "m = 3",
+  "to": "\\(m = 3\\)"
+ },
+ {
+  "code": "8-NC-504",
+  "field": "options.1",
+  "from": "m = 1",
+  "to": "\\(m = 1\\)"
+ },
+ {
+  "code": "8-NC-504",
+  "field": "options.2",
+  "from": "m = −1",
+  "to": "\\(m = -1\\)"
+ },
+ {
+  "code": "8-NC-504",
+  "field": "options.3",
+  "from": "m = 1/3",
+  "to": "\\(m = \\frac{1}{3}\\)"
+ },
+ {
+  "code": "8-NC-504",
+  "field": "explanation",
+  "from": "d cắt d' tại một điểm trên trục tung khi hệ số góc khác nhau và tung độ gốc bằng nhau: 2 − m ≠ −1 và 3m − 1 = 2, suy ra m = 1 (thỏa m ≠ 3). Với m = 3 thì d song song với d'.",
+  "to": "\\(d\\) cắt d' tại một điểm trên trục tung khi hệ số góc khác nhau và tung độ gốc bằng nhau: \\(2 - m \\ne -1\\) và 3m − \\(1 = 2\\), suy ra \\(m = 1\\) (thỏa \\(m \\ne 3\\)). Với \\(m = 3\\) thì \\(d\\) song song với d'."
+ },
+ {
+  "code": "8-NC-505",
+  "field": "options.0",
+  "from": "1/10",
+  "to": "\\(\\frac{1}{10}\\)"
+ },
+ {
+  "code": "8-NC-505",
+  "field": "options.1",
+  "from": "3/100",
+  "to": "\\(\\frac{3}{100}\\)"
+ },
+ {
+  "code": "8-NC-505",
+  "field": "options.2",
+  "from": "33/100",
+  "to": "\\(\\frac{33}{100}\\)"
+ },
+ {
+  "code": "8-NC-505",
+  "field": "options.3",
+  "from": "1/25",
+  "to": "\\(\\frac{1}{25}\\)"
+ },
+ {
+  "code": "8-NC-505",
+  "field": "explanation",
+  "from": "Từ 1 đến 100 có 10 số chính phương (1, 4, 9, ..., 100); trong đó chia hết cho 3 có 9, 36, 81. Xác suất là 3/100. Đáp án 1/10 là xác suất rút được số chính phương; 33/100 là xác suất rút được số chia hết cho 3.",
+  "to": "Từ 1 đến 100 có 10 số chính phương (1, 4, 9, ..., 100); trong đó chia hết cho 3 có 9, 36, 81. Xác suất là \\(\\frac{3}{100}\\). Đáp án \\(\\frac{1}{10}\\) là xác suất rút được số chính phương; \\(\\frac{33}{100}\\) là xác suất rút được số chia hết cho 3."
+ },
+ {
+  "code": "8-NC-506",
+  "field": "content",
+  "from": "Hình chữ nhật ABCD có AB = 6 cm, AD = 10 cm. Gấp theo nếp AF (F thuộc cạnh CD) để đỉnh D trùng với điểm E trên cạnh BC. Độ dài DF là",
+  "to": "Hình chữ nhật ABCD có \\(AB = 6\\) cm, \\(AD = 10\\) cm. Gấp theo nếp AF (F thuộc cạnh CD) để đỉnh D trùng với điểm E trên cạnh BC. Độ dài DF là"
+ },
+ {
+  "code": "8-NC-506",
+  "field": "options.2",
+  "from": "8/3 cm",
+  "to": "\\(\\frac{8}{3}\\) cm"
+ },
+ {
+  "code": "8-NC-506",
+  "field": "options.3",
+  "from": "10/3 cm",
+  "to": "\\(\\frac{10}{3}\\) cm"
+ },
+ {
+  "code": "8-NC-506",
+  "field": "explanation",
+  "from": "AE = AD = 10 nên BE = √(10^2 − 6^2) = 8, EC = 2. Đặt DF = EF = x thì FC = 6 − x; trong ΔECF vuông tại C: x^2 = (6 − x)^2 + 2^2, suy ra 12x = 40, x = 10/3 cm. Đáp án 2 cm là độ dài EC.",
+  "to": "\\(AE = AD = 10\\) nên \\(BE = \\sqrt{10^{2} - 6^{2}} = 8\\), \\(EC = 2\\). Đặt \\(DF = EF = x\\) thì \\(FC = 6 - x\\); trong ΔECF vuông tại \\(C\\): \\(x^{2} = (6 - x)^{2} + 2^{2}\\), suy ra \\(12x = 40\\), \\(x = \\frac{10}{3}\\) cm. Đáp án 2 cm là độ dài EC."
+ },
+ {
+  "code": "8-NC-507",
+  "field": "content",
+  "from": "Tam giác ABC vuông tại A có AB = 3 cm, AC = 4 cm, AD là đường phân giác của góc A (D ∈ BC). Độ dài AD là",
+  "to": "Tam giác ABC vuông tại \\(A\\) có \\(AB = 3\\) cm, \\(AC = 4\\) cm, AD là đường phân giác của góc \\(A (D \\in BC)\\). Độ dài AD là"
+ },
+ {
+  "code": "8-NC-507",
+  "field": "options.0",
+  "from": "12√2/7 cm",
+  "to": "\\(\\frac{12\\sqrt{2}}{7}\\) cm"
+ },
+ {
+  "code": "8-NC-507",
+  "field": "options.1",
+  "from": "12/7 cm",
+  "to": "\\(\\frac{12}{7}\\) cm"
+ },
+ {
+  "code": "8-NC-507",
+  "field": "options.2",
+  "from": "15/7 cm",
+  "to": "\\(\\frac{15}{7}\\) cm"
+ },
+ {
+  "code": "8-NC-507",
+  "field": "options.3",
+  "from": "5√2/2 cm",
+  "to": "\\(\\frac{5\\sqrt{2}}{2}\\) cm"
+ },
+ {
+  "code": "8-NC-507",
+  "field": "explanation",
+  "from": "Kẻ DE ⊥ AB, DF ⊥ AC thì AEDF là hình vuông cạnh a. Vì DE // AC: a/4 = BD/BC = 3/7 (tính chất phân giác) nên a = 12/7. Vậy AD = a√2 = 12√2/7 cm. Đáp án 12/7 cm là cạnh hình vuông; 15/7 cm là BD.",
+  "to": "Kẻ DE ⊥ AB, DF ⊥ AC thì AEDF là hình vuông cạnh \\(a\\). Vì DE // AC: \\(\\frac{a}{4} = \\frac{BD}{BC} = \\frac{3}{7}\\) (tính chất phân giác) nên \\(a = \\frac{12}{7}\\). Vậy \\(AD = a\\sqrt{2} = \\frac{12\\sqrt{2}}{7}\\) cm. Đáp án \\(\\frac{12}{7}\\) cm là cạnh hình vuông; \\(\\frac{15}{7}\\) cm là BD."
+ },
+ {
+  "code": "8-NC-508",
+  "field": "explanation",
+  "from": "Thể tích khối đá: (1/3) · 20^2 · 30 = 4 000 cm³. Thể tích nước: 50 · 40 · 50 − 4 000 = 96 000 cm³. Mực nước: 96 000 : 2 000 = 48 cm. Đáp án 44 cm do quên nhân 1/3 khi tính thể tích hình chóp.",
+  "to": "Thể tích khối đá: \\((\\frac{1}{3}) \\cdot 20^{2} \\cdot 30 = 4\\,000\\) cm³. Thể tích nước: \\(50 \\cdot 40 \\cdot 50 - 4\\,000 = 96\\,000\\) cm³. Mực nước: \\(96\\,000 : 2\\,000 = 48\\) cm. Đáp án 44 cm do quên nhân \\(\\frac{1}{3}\\) khi tính thể tích hình chóp."
+ },
+ {
+  "code": "8-NC-525",
+  "field": "explanation",
+  "from": "n(Al) = 0,3 mol; n(O₂) = 3,7185 : 24,79 = 0,15 mol. 0,3 mol Al cần 0,225 mol O₂ > 0,15 nên O₂ hết, Al dư. n(Al₂O₃) = 0,15 . 2/3 = 0,1 mol ⇒ 10,2 g. Đáp án 15,3 g là tính theo Al (chất dư).",
+  "to": "n(Al) = 0,3 mol; n(O₂) = \\(3{,}7185 : 24{,}79 = 0{,}15\\) mol. 0,3 mol Al cần 0,225 mol O₂ > 0,15 nên O₂ hết, Al dư. n(Al₂O₃) = \\(0{,}15 \\cdot \\frac{2}{3} = 0{,}1\\) mol ⇒ 10,2 g. Đáp án 15,3 g là tính theo Al (chất dư)."
+ },
+ {
+  "code": "8-NC-526",
+  "field": "explanation",
+  "from": "n(CO₂) = 4,958 : 24,79 = 0,2 mol = n(CaCO₃); m = 0,2 . 100 = 20 g. Đáp án 14,8 g là khối lượng Ca(OH)₂ phản ứng (0,2 . 74), không phải kết tủa.",
+  "to": "n(CO₂) = \\(4{,}958 : 24{,}79 = 0{,}2\\) mol = n(CaCO₃); \\(m = 0{,}2 \\cdot 100 = 20\\) g. Đáp án 14,8 g là khối lượng Ca(OH)₂ phản ứng \\((0{,}2 \\cdot 74)\\), không phải kết tủa."
+ },
+ {
+  "code": "8-NC-527",
+  "field": "explanation",
+  "from": "n(Mg) = 0,2 mol = n(H₂SO₄) ⇒ m(H₂SO₄) = 0,2 . 98 = 19,6 g; m(dd) = 19,6 . 100 : 9,8 = 200 g. Đáp án 19,6 g mới chỉ là khối lượng chất tan.",
+  "to": "n(Mg) = 0,2 mol = n(H₂SO₄) ⇒ m(H₂SO₄) = \\(0{,}2 \\cdot 98 = 19{,}6\\) g; m(dd) = \\(19{,}6 \\cdot 100 : 9{,}8 = 200\\) g. Đáp án 19,6 g mới chỉ là khối lượng chất tan."
+ },
+ {
+  "code": "8-NC-528",
+  "field": "explanation",
+  "from": "F_A = 3,9 − 3,4 = 0,5 N ⇒ V = 0,5 : 10 000 = 5 . 10^(−5) m³. m = 0,39 kg ⇒ D = 0,39 : (5 . 10^(−5)) = 7 800 kg/m³. Sai thường gặp là lấy P chia V mà quên đổi P ra khối lượng.",
+  "to": "\\(F_A = 3{,}9 - 3{,}4 = 0{,}5\\) N ⇒ \\(V = 0{,}5 : 10\\,000 = 5 \\cdot 10^{-5}\\) m³. \\(m = 0{,}39\\) kg ⇒ \\(D = 0{,}39 : (5 \\cdot 10^{-5}) = 7\\,800\\) kg/m³. Sai thường gặp là lấy P chia V mà quên đổi P ra khối lượng."
+ },
+ {
+  "code": "8-NC-529",
+  "field": "content",
+  "from": "Hai quả cầu đặc cùng kích thước, một bằng đồng (D = 8 900 kg/m³), một bằng sắt (D = 7 800 kg/m³), treo ở hai đầu A, B của đòn bẩy với OA = OB. Đòn bẩy sẽ",
+  "to": "Hai quả cầu đặc cùng kích thước, một bằng đồng (\\(D = 8\\,900\\) kg/m³), một bằng sắt (\\(D = 7\\,800\\) kg/m³), treo ở hai đầu A, B của đòn bẩy với OA = OB. Đòn bẩy sẽ"
  },
  {
   "code": "9-CB-101",
@@ -6273,7 +7449,7 @@
   "code": "9-NC-313",
   "field": "explanation",
   "from": "r = 0,6 m; V = π r^2 h ≈ 3,14 . 0,36 . 1,5 ≈ 1,696 m³ ≈ 1 696 lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính.",
-  "to": "\\(r = 0{,}6\\) m; \\(V = \\pi r^{2} h \\approx 3{,}14 \\cdot 0{,}36 \\cdot 1{,}5 \\approx 1{,}696 m^3 \\approx 1\\,696\\) lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính."
+  "to": "\\(r = 0{,}6\\) m; \\(V = \\pi r^{2} h \\approx 3{,}14 \\cdot 0{,}36 \\cdot 1{,}5 \\approx 1{,}696\\) m³ ≈ 1 696 lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính."
  },
  {
   "code": "9-NC-314",
@@ -6363,7 +7539,7 @@
   "code": "9-NC-319",
   "field": "explanation",
   "from": "R = ρl/S = 0,4 . 10^(−6) . 10 / (0,2 . 10^(−6)) = 20 Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = 10^(−6) m²) nên ra kết quả lệch bậc.",
-  "to": "R = ρl/S = \\(0{,}4 \\cdot 10^{-6} \\cdot 10\\) / \\((0{,}2 \\cdot 10^{-6}) = 20\\) Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = \\(10^{-6} m^2\\)) nên ra kết quả lệch bậc."
+  "to": "R = ρl/S = \\(0{,}4 \\cdot 10^{-6} \\cdot 10\\) / \\((0{,}2 \\cdot 10^{-6}) = 20\\) Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = \\(10^{-6}\\) m²) nên ra kết quả lệch bậc."
  },
  {
   "code": "9-NC-320",
@@ -6375,7 +7551,7 @@
   "code": "9-NC-321",
   "field": "content",
   "from": "Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy g = 10 m/s². Độ cao cực đại vật đạt được là",
-  "to": "Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy \\(g = 10 \\frac{m}{s}^2\\). Độ cao cực đại vật đạt được là"
+  "to": "Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy \\(g = 10\\) m/s². Độ cao cực đại vật đạt được là"
  },
  {
   "code": "9-NC-321",
@@ -6490,5 +7666,598 @@
   "field": "explanation",
   "from": "Ở kì sau, mỗi NST kép tách thành hai NST đơn đi về hai cực, trong tế bào có 4n = 92 NST đơn. 46 NST kép là trạng thái ở kì giữa.",
   "to": "Ở kì sau, mỗi NST kép tách thành hai NST đơn đi về hai cực, trong tế bào có \\(4n = 92\\) NST đơn. 46 NST kép là trạng thái ở kì giữa."
+ },
+ {
+  "code": "9-CB-501",
+  "field": "content",
+  "from": "Với a < 0, rút gọn biểu thức √(36a^2) + 5a ta được",
+  "to": "Với \\(a < 0\\), rút gọn biểu thức \\(\\sqrt{36a^{2}} + 5a\\) ta được"
+ },
+ {
+  "code": "9-CB-501",
+  "field": "options.1",
+  "from": "11a",
+  "to": "\\(11a\\)"
+ },
+ {
+  "code": "9-CB-501",
+  "field": "options.2",
+  "from": "a",
+  "to": "\\(a\\)"
+ },
+ {
+  "code": "9-CB-501",
+  "field": "options.3",
+  "from": "−11a",
+  "to": "\\(-11a\\)"
+ },
+ {
+  "code": "9-CB-501",
+  "field": "explanation",
+  "from": "√(36a^2) = |6a| = −6a vì a < 0. Do đó −6a + 5a = −a. Đáp án 11a do bỏ dấu giá trị tuyệt đối, coi √(36a^2) = 6a.",
+  "to": "\\(\\sqrt{36a^{2}} = |6a| = -6a\\) vì \\(a < 0\\). Do đó \\(-6a + 5a = -a\\). Đáp án \\(11a do\\) bỏ dấu giá trị tuyệt đối, \\(coi \\sqrt{36a^{2}} = 6a\\)."
+ },
+ {
+  "code": "9-CB-502",
+  "field": "content",
+  "from": "Giá trị của biểu thức 2√20 − 3√45 + 4√80 là",
+  "to": "Giá trị của biểu thức \\(2\\sqrt{20} - 3\\sqrt{45} + 4\\sqrt{80}\\) là"
+ },
+ {
+  "code": "9-CB-502",
+  "field": "options.0",
+  "from": "9√5",
+  "to": "\\(9\\sqrt{5}\\)"
+ },
+ {
+  "code": "9-CB-502",
+  "field": "options.1",
+  "from": "11√5",
+  "to": "\\(11\\sqrt{5}\\)"
+ },
+ {
+  "code": "9-CB-502",
+  "field": "options.2",
+  "from": "13√5",
+  "to": "\\(13\\sqrt{5}\\)"
+ },
+ {
+  "code": "9-CB-502",
+  "field": "options.3",
+  "from": "29√5",
+  "to": "\\(29\\sqrt{5}\\)"
+ },
+ {
+  "code": "9-CB-502",
+  "field": "explanation",
+  "from": "Đưa thừa số ra ngoài dấu căn: 2√20 = 4√5; 3√45 = 9√5; 4√80 = 16√5. Biểu thức bằng (4 − 9 + 16)√5 = 11√5. Đáp án 29√5 do cộng cả hạng tử bị trừ.",
+  "to": "Đưa thừa số ra ngoài dấu căn: \\(2\\sqrt{20} = 4\\sqrt{5}\\); \\(3\\sqrt{45} = 9\\sqrt{5}\\); \\(4\\sqrt{80} = 16\\sqrt{5}\\). Biểu thức bằng \\((4 - 9 + 16)\\sqrt{5} = 11\\sqrt{5}\\). Đáp án \\(29\\sqrt{5} do\\) cộng cả hạng tử bị trừ."
+ },
+ {
+  "code": "9-CB-503",
+  "field": "options.0",
+  "from": "x + y = 5",
+  "to": "\\(x + y = 5\\)"
+ },
+ {
+  "code": "9-CB-503",
+  "field": "options.1",
+  "from": "x − 2y = 1",
+  "to": "\\(x - 2y = 1\\)"
+ },
+ {
+  "code": "9-CB-503",
+  "field": "options.2",
+  "from": "2x + 3y = 0",
+  "to": "\\(2x + 3y = 0\\)"
+ },
+ {
+  "code": "9-CB-503",
+  "field": "options.3",
+  "from": "3x + y = 9",
+  "to": "\\(3x + y = 9\\)"
+ },
+ {
+  "code": "9-CB-503",
+  "field": "explanation",
+  "from": "Thay x = 3, y = −2: 2 · 3 + 3 · (−2) = 0, đúng. Các phương án khác: 3 + (−2) = 1 ≠ 5; 3 − 2 · (−2) = 7 ≠ 1; 3 · 3 + (−2) = 7 ≠ 9.",
+  "to": "Thay \\(x = 3\\), \\(y = -2\\): \\(2 \\cdot 3 + 3 \\cdot (-2) = 0\\), đúng. Các phương án khác: \\(3 + (-2) = 1 \\ne 5\\); \\(3 - 2 \\cdot (-2) = 7 \\ne 1\\); \\(3 \\cdot 3 + (-2) = 7 \\ne 9\\)."
+ },
+ {
+  "code": "9-CB-504",
+  "field": "content",
+  "from": "Hệ phương trình x − 2y = 3 và −2x + 4y = 1 có bao nhiêu nghiệm?",
+  "to": "Hệ phương trình \\(x - 2y = 3\\) và \\(-2x + 4y = 1\\) có bao nhiêu nghiệm?"
+ },
+ {
+  "code": "9-CB-504",
+  "field": "explanation",
+  "from": "Nhân phương trình đầu với −2 được −2x + 4y = −6, mâu thuẫn với −2x + 4y = 1. Hai đường thẳng song song nên hệ vô nghiệm. Chọn 'vô số nghiệm' là chỉ để ý các hệ số của x, y tỉ lệ mà quên so sánh hệ số tự do.",
+  "to": "Nhân phương trình đầu với −2 được \\(-2x + 4y = -6\\), mâu thuẫn với \\(-2x + 4y = 1\\). Hai đường thẳng song song nên hệ vô nghiệm. Chọn 'vô số nghiệm' là chỉ để ý các hệ số của \\(x\\), \\(y\\) tỉ lệ mà quên so sánh hệ số tự do."
+ },
+ {
+  "code": "9-CB-505",
+  "field": "options.3",
+  "from": "32π/3 cm²",
+  "to": "\\(\\frac{32\\pi}{3}\\) cm²"
+ },
+ {
+  "code": "9-CB-505",
+  "field": "explanation",
+  "from": "Diện tích mặt cầu S = 4πR^2 = 4π · 2^2 = 16π cm². Đáp án 32π/3 là số đo thể tích hình cầu (4/3)πR^3; 8π do dùng nhầm 2πR^2.",
+  "to": "Diện tích mặt cầu \\(S = 4\\pi R^{2} = 4\\pi \\cdot 2^{2} = 16\\pi\\) cm². Đáp án \\(\\frac{32\\pi}{3}\\) là số đo thể tích hình cầu \\((\\frac{4}{3})\\pi R^{3}\\); 8π do dùng nhầm \\(2\\pi R^{2}\\)."
+ },
+ {
+  "code": "9-CB-506",
+  "field": "content",
+  "from": "Nghiệm của phương trình (x + 1)/(x − 2) − 1 = 24/((x + 3)(x − 2)) là",
+  "to": "Nghiệm của phương trình \\(\\frac{x + 1}{x - 2} - 1 = \\frac{24}{(x + 3)(x - 2)}\\) là"
+ },
+ {
+  "code": "9-CB-506",
+  "field": "options.0",
+  "from": "x = 2",
+  "to": "\\(x = 2\\)"
+ },
+ {
+  "code": "9-CB-506",
+  "field": "options.1",
+  "from": "x = −3",
+  "to": "\\(x = -3\\)"
+ },
+ {
+  "code": "9-CB-506",
+  "field": "options.2",
+  "from": "x = 5",
+  "to": "\\(x = 5\\)"
+ },
+ {
+  "code": "9-CB-506",
+  "field": "options.3",
+  "from": "x = −5",
+  "to": "\\(x = -5\\)"
+ },
+ {
+  "code": "9-CB-506",
+  "field": "explanation",
+  "from": "ĐKXĐ: x ≠ 2, x ≠ −3. Quy đồng và khử mẫu: (x + 1)(x + 3) − (x + 3)(x − 2) = 24 ⇔ 3(x + 3) = 24 ⇔ x = 5 (thỏa mãn). x = 2 và x = −3 làm mẫu bằng 0 nên không thể là nghiệm.",
+  "to": "ĐKXĐ: \\(x \\ne 2\\), \\(x \\ne -3\\). Quy đồng và khử mẫu: \\((x + 1)(x + 3) - (x + 3)(x - 2) = 24 \\Leftrightarrow 3(x + 3) = 24 \\Leftrightarrow x = 5\\) (thỏa mãn). \\(x = 2\\) và \\(x = -3\\) làm mẫu bằng 0 nên không thể là nghiệm."
+ },
+ {
+  "code": "9-CB-507",
+  "field": "content",
+  "from": "Tam giác ABC vuông tại A có AB = (2/3)BC. Giá trị của cot C là",
+  "to": "Tam giác ABC vuông tại \\(A\\) có \\(AB = (\\frac{2}{3})BC\\). Giá trị của cot C là"
+ },
+ {
+  "code": "9-CB-507",
+  "field": "options.0",
+  "from": "2/3",
+  "to": "\\(\\frac{2}{3}\\)"
+ },
+ {
+  "code": "9-CB-507",
+  "field": "options.1",
+  "from": "2√5/5",
+  "to": "\\(\\frac{2\\sqrt{5}}{5}\\)"
+ },
+ {
+  "code": "9-CB-507",
+  "field": "options.2",
+  "from": "√5/3",
+  "to": "\\(\\frac{\\sqrt{5}}{3}\\)"
+ },
+ {
+  "code": "9-CB-507",
+  "field": "options.3",
+  "from": "√5/2",
+  "to": "\\(\\frac{\\sqrt{5}}{2}\\)"
+ },
+ {
+  "code": "9-CB-507",
+  "field": "explanation",
+  "from": "Đặt BC = 3k thì AB = 2k, AC = √(9k^2 − 4k^2) = k√5. Với góc C, AC là cạnh kề, AB là cạnh đối: cot C = AC/AB = √5/2. Đáp án 2√5/5 là tan C; 2/3 là sin C; √5/3 là cos C.",
+  "to": "Đặt \\(BC = 3k\\) thì \\(AB = 2k\\), \\(AC = \\sqrt{9k^{2} - 4k^{2}} = k\\sqrt{5}\\). Với góc \\(C\\), AC là cạnh kề, AB là cạnh đối: \\(\\cot C = \\frac{AC}{AB} = \\frac{\\sqrt{5}}{2}\\). Đáp án \\(\\frac{2\\sqrt{5}}{5}\\) là tan C; \\(\\frac{2}{3}\\) là sin C; \\(\\frac{\\sqrt{5}}{3}\\) là cos C."
+ },
+ {
+  "code": "9-CB-508",
+  "field": "content",
+  "from": "Tam giác ABC vuông tại A có AB = 6 cm, ∠ABC = 60°. Độ dài cạnh BC là",
+  "to": "Tam giác ABC vuông tại \\(A\\) có \\(AB = 6\\) cm, ∠ABC = 60°. Độ dài cạnh BC là"
+ },
+ {
+  "code": "9-CB-508",
+  "field": "options.2",
+  "from": "6√3 cm",
+  "to": "\\(6\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-CB-508",
+  "field": "options.3",
+  "from": "4√3 cm",
+  "to": "\\(4\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-CB-508",
+  "field": "explanation",
+  "from": "AB là cạnh kề góc B: AB = BC · cos B nên BC = 6 : cos 60° = 6 : (1/2) = 12 cm. Đáp án 3 cm do nhân với cos 60°; 6√3 cm là độ dài AC; 4√3 cm do dùng nhầm sin 60°.",
+  "to": "AB là cạnh kề góc \\(B\\): \\(AB = BC \\cdot \\cos B\\) nên \\(BC = 6 : \\cos 60^\\circ = 6 : (\\frac{1}{2}) = 12\\) cm. Đáp án 3 cm do nhân với cos 60°; \\(6\\sqrt{3}\\) cm là độ dài AC; \\(4\\sqrt{3}\\) cm do dùng nhầm sin 60°."
+ },
+ {
+  "code": "9-CB-509",
+  "field": "content",
+  "from": "Hai đường tròn (O; 3 cm) và (O'; 5 cm) có OO' = 2 cm. Vị trí tương đối của hai đường tròn là",
+  "to": "Hai đường tròn (\\(O\\); 3 cm) và (O'; 5 cm) có \\(OO' = 2\\) cm. Vị trí tương đối của hai đường tròn là"
+ },
+ {
+  "code": "9-CB-509",
+  "field": "explanation",
+  "from": "OO' = 2 cm = 5 − 3 = R − r nên hai đường tròn tiếp xúc trong. Tiếp xúc ngoài cần OO' = R + r = 8 cm; cắt nhau cần 2 < OO' < 8.",
+  "to": "\\(OO' = 2\\) cm = \\(5 - 3 = R - r\\) nên hai đường tròn tiếp xúc trong. Tiếp xúc ngoài cần \\(OO' = R + r = 8\\) cm; cắt nhau cần \\(2 < OO' < 8\\)."
+ },
+ {
+  "code": "9-CB-510",
+  "field": "options.0",
+  "from": "x^2 − 5x − 14 = 0",
+  "to": "\\(x^{2} - 5x - 14 = 0\\)"
+ },
+ {
+  "code": "9-CB-510",
+  "field": "options.1",
+  "from": "x^2 + 5x + 14 = 0",
+  "to": "\\(x^{2} + 5x + 14 = 0\\)"
+ },
+ {
+  "code": "9-CB-510",
+  "field": "options.2",
+  "from": "x^2 − 5x + 14 = 0",
+  "to": "\\(x^{2} - 5x + 14 = 0\\)"
+ },
+ {
+  "code": "9-CB-510",
+  "field": "options.3",
+  "from": "x^2 + 5x − 14 = 0",
+  "to": "\\(x^{2} + 5x - 14 = 0\\)"
+ },
+ {
+  "code": "9-CB-510",
+  "field": "explanation",
+  "from": "Hai số có tổng S, tích P là nghiệm của x^2 − Sx + P = 0, tức x^2 + 5x − 14 = 0 (hai số là 2 và −7). Đáp án x^2 − 5x − 14 = 0 do quên đổi dấu S.",
+  "to": "Hai số có tổng \\(S\\), tích \\(P\\) là nghiệm của \\(x^{2} - Sx + P = 0\\), tức x^2 + 5x − 14 = 0 (hai số là 2 và −7). Đáp án \\(x^{2} - 5x - 14 = 0 do\\) quên đổi dấu \\(S\\)."
+ },
+ {
+  "code": "9-CB-511",
+  "field": "explanation",
+  "from": "Mỗi lần gieo có 6 kết quả nên có 6 · 6 = 36 cặp kết quả (i; j). Đáp án 12 do cộng 6 + 6; đáp án 21 do đếm các cặp không phân biệt thứ tự gieo.",
+  "to": "Mỗi lần gieo có 6 kết quả nên có \\(6 \\cdot 6 = 36\\) cặp kết quả (\\(i\\); \\(j\\)). Đáp án 12 do cộng \\(6 + 6\\); đáp án 21 do đếm các cặp không phân biệt thứ tự gieo."
+ },
+ {
+  "code": "9-CB-512",
+  "field": "content",
+  "from": "Đường tròn nội tiếp một tam giác đều có bán kính √3 cm. Độ dài cạnh tam giác đều đó là",
+  "to": "Đường tròn nội tiếp một tam giác đều có bán kính \\(\\sqrt{3}\\) cm. Độ dài cạnh tam giác đều đó là"
+ },
+ {
+  "code": "9-CB-512",
+  "field": "options.2",
+  "from": "2√3 cm",
+  "to": "\\(2\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-CB-512",
+  "field": "options.3",
+  "from": "3√3 cm",
+  "to": "\\(3\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-CB-512",
+  "field": "explanation",
+  "from": "Bán kính đường tròn nội tiếp tam giác đều cạnh a là r = a√3/6, nên a = 6r/√3 = 6 cm. Đáp án 3 cm do dùng nhầm công thức bán kính đường tròn ngoại tiếp R = a√3/3.",
+  "to": "Bán kính đường tròn nội tiếp tam giác đều cạnh \\(a\\) là \\(r = \\frac{a\\sqrt{3}}{6}\\), nên \\(a = \\frac{6r}{\\sqrt{3}} = 6\\) cm. Đáp án 3 cm do dùng nhầm công thức bán kính đường tròn ngoại tiếp \\(R = \\frac{a\\sqrt{3}}{3}\\)."
+ },
+ {
+  "code": "9-CB-537",
+  "field": "explanation",
+  "from": "Công suất cho biết công thực hiện được trong một đơn vị thời gian, tức là tốc độ thực hiện công: P = A/t. Máy có công suất lớn thực hiện cùng một công trong thời gian ngắn hơn.",
+  "to": "Công suất cho biết công thực hiện được trong một đơn vị thời gian, tức là tốc độ thực hiện công: \\(P = \\frac{A}{t}\\). Máy có công suất lớn thực hiện cùng một công trong thời gian ngắn hơn."
+ },
+ {
+  "code": "9-CB-545",
+  "field": "explanation",
+  "from": "Hội chứng Turner gặp ở nữ, chỉ có một NST giới tính X (XO, 2n = 45). XXY là hội chứng Klinefelter ở nam; XXX là hội chứng 3X.",
+  "to": "Hội chứng Turner gặp ở nữ, chỉ có một NST giới tính X (XO, \\(2n = 45\\)). XXY là hội chứng Klinefelter ở nam; XXX là hội chứng \\(3\\mathrm{X}\\)."
+ },
+ {
+  "code": "9-CB-548",
+  "field": "content",
+  "from": "Kết quả của quá trình giảm phân từ một tế bào mẹ (2n) là tạo ra",
+  "to": "Kết quả của quá trình giảm phân từ một tế bào mẹ \\((2n)\\) là tạo ra"
+ },
+ {
+  "code": "9-CB-548",
+  "field": "options.0",
+  "from": "2 tế bào con, mỗi tế bào có bộ NST 2n",
+  "to": "2 tế bào con, mỗi tế bào có bộ NST \\(2n\\)"
+ },
+ {
+  "code": "9-CB-548",
+  "field": "options.1",
+  "from": "4 tế bào con, mỗi tế bào có bộ NST 2n",
+  "to": "4 tế bào con, mỗi tế bào có bộ NST \\(2n\\)"
+ },
+ {
+  "code": "9-CB-548",
+  "field": "explanation",
+  "from": "Giảm phân gồm hai lần phân bào liên tiếp nhưng NST chỉ nhân đôi một lần, tạo 4 tế bào con có bộ NST giảm một nửa (n). 2 tế bào con 2n là kết quả của nguyên phân.",
+  "to": "Giảm phân gồm hai lần phân bào liên tiếp nhưng NST chỉ nhân đôi một lần, tạo 4 tế bào con có bộ NST giảm một nửa (n). 2 tế bào con \\(2n\\) là kết quả của nguyên phân."
+ },
+ {
+  "code": "9-NC-501",
+  "field": "content",
+  "from": "Giá trị của biểu thức √((2 − 3√2)^2) − √(6 − 4√2) là",
+  "to": "Giá trị của biểu thức \\(\\sqrt{(2 - 3\\sqrt{2})^{2}} - \\sqrt{6 - 4\\sqrt{2}}\\) là"
+ },
+ {
+  "code": "9-NC-501",
+  "field": "options.0",
+  "from": "−2√2",
+  "to": "\\(-2\\sqrt{2}\\)"
+ },
+ {
+  "code": "9-NC-501",
+  "field": "options.1",
+  "from": "4 − 2√2",
+  "to": "\\(4 - 2\\sqrt{2}\\)"
+ },
+ {
+  "code": "9-NC-501",
+  "field": "options.2",
+  "from": "4√2 − 4",
+  "to": "\\(4\\sqrt{2} - 4\\)"
+ },
+ {
+  "code": "9-NC-501",
+  "field": "options.3",
+  "from": "4√2",
+  "to": "\\(4\\sqrt{2}\\)"
+ },
+ {
+  "code": "9-NC-501",
+  "field": "explanation",
+  "from": "Vì 3√2 > 2 nên √((2 − 3√2)^2) = 3√2 − 2. Lại có 6 − 4√2 = (2 − √2)^2 nên √(6 − 4√2) = 2 − √2. Hiệu: 3√2 − 2 − 2 + √2 = 4√2 − 4. Đáp án −2√2 do quên lấy giá trị tuyệt đối.",
+  "to": "Vì \\(3\\sqrt{2} > 2\\) nên \\(\\sqrt{(2 - 3\\sqrt{2})^{2}} = 3\\sqrt{2} - 2\\). Lại có \\(6 - 4\\sqrt{2} = (2 - \\sqrt{2})^{2}\\) nên \\(\\sqrt{6 - 4\\sqrt{2}} = 2 - \\sqrt{2}\\). Hiệu: \\(3\\sqrt{2} - 2 - 2 + \\sqrt{2} = 4\\sqrt{2} - 4\\). Đáp án \\(-2\\sqrt{2} do\\) quên lấy giá trị tuyệt đối."
+ },
+ {
+  "code": "9-NC-502",
+  "field": "content",
+  "from": "Một vật lăn xuống con dốc dài 72 m; quãng đường y (m) sau x giây là y = ax^2. Sau 3 giây đầu vật lăn được 4,5 m. Thời gian vật lăn hết dốc là",
+  "to": "Một vật lăn xuống con dốc dài 72 m; quãng đường y (m) sau x giây là \\(y = ax^{2}\\). Sau 3 giây đầu vật lăn được 4,5 m. Thời gian vật lăn hết dốc là"
+ },
+ {
+  "code": "9-NC-502",
+  "field": "explanation",
+  "from": "Thay x = 3, y = 4,5: 9a = 4,5 nên a = 0,5. Khi y = 72: 0,5x^2 = 72, x^2 = 144, x = 12 (x > 0). Đáp án 144 giây do quên khai căn; 16 giây do coi vật lăn đều (72 : 4,5).",
+  "to": "Thay \\(x = 3\\), \\(y = 4{,}5\\): \\(9a = 4{,}5\\) nên \\(a = 0{,}5\\). Khi \\(y = 72\\): \\(0{,}5x^{2} = 72\\), \\(x^{2} = 144\\), \\(x = 12 (x > 0)\\). Đáp án 144 giây do quên khai căn; 16 giây do coi vật lăn đều \\((72 : 4{,}5)\\)."
+ },
+ {
+  "code": "9-NC-503",
+  "field": "explanation",
+  "from": "Gọi giá vở là x, giá bút là y (đồng): 4x + 3y = 41 000 và 2x + 5y = 31 000. Nhân phương trình hai với 2 rồi trừ: 7y = 21 000, y = 3 000; suy ra x = 8 000. Đáp án 3 000 đồng là giá một cây bút.",
+  "to": "Gọi giá vở là \\(x\\), giá bút là \\(y\\) (đồng): \\(4x + 3y = 41\\,000\\) và \\(2x + 5y = 31\\,000\\). Nhân phương trình hai với 2 rồi trừ: \\(7y = 21\\,000\\), \\(y = 3\\,000\\); suy ra \\(x = 8\\,000\\). Đáp án 3 000 đồng là giá một cây bút."
+ },
+ {
+  "code": "9-NC-504",
+  "field": "content",
+  "from": "Cho phương trình x^2 − 2(m + 1)x + m^2 + 2 = 0. Giá trị của m để phương trình có hai nghiệm x₁, x₂ thỏa mãn x₁x₂ − 2(x₁ + x₂) = 3 là",
+  "to": "Cho phương trình \\(x^{2} - 2(m + 1)x + m^{2} + 2 = 0\\). Giá trị của \\(m\\) để phương trình có hai nghiệm \\(x_1\\), \\(x_2\\) thỏa mãn \\(x_1x_2 - 2(x_1 + x_2) = 3\\) là"
+ },
+ {
+  "code": "9-NC-504",
+  "field": "options.0",
+  "from": "m = −1",
+  "to": "\\(m = -1\\)"
+ },
+ {
+  "code": "9-NC-504",
+  "field": "options.1",
+  "from": "m = 5",
+  "to": "\\(m = 5\\)"
+ },
+ {
+  "code": "9-NC-504",
+  "field": "options.2",
+  "from": "m = 5 hoặc m = −1",
+  "to": "\\(m = 5\\) hoặc \\(m = -1\\)"
+ },
+ {
+  "code": "9-NC-504",
+  "field": "options.3",
+  "from": "m = 1",
+  "to": "\\(m = 1\\)"
+ },
+ {
+  "code": "9-NC-504",
+  "field": "explanation",
+  "from": "Δ' = (m + 1)^2 − (m^2 + 2) = 2m − 1 ≥ 0 ⇔ m ≥ 1/2. Vi-ét: x₁ + x₂ = 2(m + 1), x₁x₂ = m^2 + 2. Điều kiện thành m^2 − 4m − 5 = 0 ⇔ m = 5 hoặc m = −1. Chỉ m = 5 thỏa m ≥ 1/2.",
+  "to": "\\(\\Delta ' = (m + 1)^{2} - (m^{2} + 2)\\) = 2m − \\(1 \\ge 0 \\Leftrightarrow m \\ge \\frac{1}{2}\\). Vi-ét: \\(x_1 + x_2 = 2(m + 1)\\), \\(x_1x_2 = m^{2} + 2\\). Điều kiện thành \\(m^{2}\\) − 4m − \\(5 = 0 \\Leftrightarrow m = 5\\) hoặc \\(m = -1\\). Chỉ \\(m = 5\\) thỏa \\(m \\ge \\frac{1}{2}\\)."
+ },
+ {
+  "code": "9-NC-505",
+  "field": "content",
+  "from": "Tam giác ABC nội tiếp đường tròn (O; R) có ∠BAC = 60° và BC = 6 cm. Bán kính R bằng",
+  "to": "Tam giác ABC nội tiếp đường tròn (\\(O\\); \\(R\\)) có ∠BAC = 60° và \\(BC = 6\\) cm. Bán kính \\(R\\) bằng"
+ },
+ {
+  "code": "9-NC-505",
+  "field": "options.1",
+  "from": "2√3 cm",
+  "to": "\\(2\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-NC-505",
+  "field": "options.3",
+  "from": "3√3 cm",
+  "to": "\\(3\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-NC-505",
+  "field": "explanation",
+  "from": "Góc ở tâm ∠BOC = 2∠BAC = 120°. Tam giác cân OBC có OB = OC = R, góc ở đỉnh 120° nên BC = R√3. Vậy R = 6 : √3 = 2√3 cm. Đáp án 3 cm do coi BC là đường kính.",
+  "to": "Góc ở tâm ∠BOC = 2∠BAC = 120°. Tam giác cân OBC có \\(OB = OC = R\\), góc ở đỉnh 120° nên \\(BC = R\\sqrt{3}\\). Vậy \\(R = 6 : \\sqrt{3} = 2\\sqrt{3}\\) cm. Đáp án 3 cm do coi BC là đường kính."
+ },
+ {
+  "code": "9-NC-506",
+  "field": "explanation",
+  "from": "S_xq = πrl ⇒ r = 60π : (10π) = 6 cm; chiều cao h = √(10^2 − 6^2) = 8 cm. V = (1/3)πr^2h = (1/3)π · 36 · 8 = 96π cm³. Đáp án 288π cm³ do quên nhân 1/3.",
+  "to": "\\(S_{\\text{xq}} = \\pi rl \\Rightarrow r = 60\\pi : (10\\pi ) = 6\\) cm; chiều cao \\(h = \\sqrt{10^{2} - 6^{2}} = 8\\) cm. \\(V = (\\frac{1}{3})\\pi r^{2}h = (\\frac{1}{3})\\pi \\cdot 36 \\cdot 8 = 96\\pi\\) cm³. Đáp án 288π cm³ do quên nhân \\(\\frac{1}{3}\\)."
+ },
+ {
+  "code": "9-NC-507",
+  "field": "content",
+  "from": "Túi A có 3 quả bóng ghi số 4; 5; 6, túi B có 3 quả bóng ghi số 1; 2; 3. Lấy ngẫu nhiên từ mỗi túi 1 quả. Xác suất để hai số lấy được chênh nhau đúng 3 đơn vị là",
+  "to": "Túi \\(A\\) có 3 quả bóng ghi số 4; 5; 6, túi \\(B\\) có 3 quả bóng ghi số 1; 2; 3. Lấy ngẫu nhiên từ mỗi túi 1 quả. Xác suất để hai số lấy được chênh nhau đúng 3 đơn vị là"
+ },
+ {
+  "code": "9-NC-507",
+  "field": "options.0",
+  "from": "1/3",
+  "to": "\\(\\frac{1}{3}\\)"
+ },
+ {
+  "code": "9-NC-507",
+  "field": "options.1",
+  "from": "1/2",
+  "to": "\\(\\frac{1}{2}\\)"
+ },
+ {
+  "code": "9-NC-507",
+  "field": "options.2",
+  "from": "1/9",
+  "to": "\\(\\frac{1}{9}\\)"
+ },
+ {
+  "code": "9-NC-507",
+  "field": "options.3",
+  "from": "2/3",
+  "to": "\\(\\frac{2}{3}\\)"
+ },
+ {
+  "code": "9-NC-507",
+  "field": "explanation",
+  "from": "Không gian mẫu có 3 · 3 = 9 kết quả. Các kết quả thuận lợi: (4; 1), (5; 2), (6; 3). Xác suất 3/9 = 1/3. Đáp án 1/9 do chỉ đếm một cặp thuận lợi.",
+  "to": "Không gian mẫu có \\(3 \\cdot 3 = 9\\) kết quả. Các kết quả thuận lợi: (4; 1), (5; 2), (6; 3). Xác suất \\(\\frac{3}{9} = \\frac{1}{3}\\). Đáp án \\(\\frac{1}{9} do\\) chỉ đếm một cặp thuận lợi."
+ },
+ {
+  "code": "9-NC-508",
+  "field": "content",
+  "from": "Tam giác ABC vuông tại A có đường cao AH, AB = 6 cm, HC = 9 cm. Độ dài AC là",
+  "to": "Tam giác ABC vuông tại \\(A\\) có đường cao AH, \\(AB = 6\\) cm, \\(HC = 9\\) cm. Độ dài AC là"
+ },
+ {
+  "code": "9-NC-508",
+  "field": "options.0",
+  "from": "3√13 cm",
+  "to": "\\(3\\sqrt{13}\\) cm"
+ },
+ {
+  "code": "9-NC-508",
+  "field": "options.2",
+  "from": "6√3 cm",
+  "to": "\\(6\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-NC-508",
+  "field": "options.3",
+  "from": "3√3 cm",
+  "to": "\\(3\\sqrt{3}\\) cm"
+ },
+ {
+  "code": "9-NC-508",
+  "field": "explanation",
+  "from": "Đặt BH = x: AB^2 = BH · BC ⇒ 36 = x(x + 9) ⇒ x = 3, BC = 12 cm. Khi đó AC^2 = HC · BC = 9 · 12 = 108, AC = 6√3 cm. Đáp án 3√13 cm do coi AB và HC là hai cạnh góc vuông.",
+  "to": "Đặt \\(BH = x\\): \\(AB^{2} = BH \\cdot BC \\Rightarrow 36 = x(x + 9) \\Rightarrow x = 3\\), \\(BC = 12\\) cm. Khi đó \\(AC^{2} = HC \\cdot BC = 9 \\cdot 12 = 108\\), \\(AC = 6\\sqrt{3}\\) cm. Đáp án \\(3\\sqrt{13}\\) cm do coi AB và HC là hai cạnh góc vuông."
+ },
+ {
+  "code": "9-NC-525",
+  "field": "explanation",
+  "from": "Cường độ định mức: I = P/U = 60 : 220 ≈ 0,27 A. Dòng thực tế 0,18 A nhỏ hơn định mức nên đèn sáng yếu hơn bình thường. Nhầm số 0,18 A với giá trị định mức sẽ chọn 'sáng bình thường'.",
+  "to": "Cường độ định mức: \\(I = \\frac{P}{U} = 60 : 220 \\approx 0{,}27\\) A. Dòng thực tế 0,18 A nhỏ hơn định mức nên đèn sáng yếu hơn bình thường. Nhầm số 0,18 A với giá trị định mức sẽ chọn 'sáng bình thường'."
+ },
+ {
+  "code": "9-NC-526",
+  "field": "explanation",
+  "from": "Mỗi số công tơ là 1 kWh: A = 72 kWh; t = 30 . 4 = 120 h; P = A/t = 0,6 kW = 600 W. Đáp án 2,4 kW là chia 72 cho 30 ngày mà quên số giờ mỗi ngày.",
+  "to": "Mỗi số công tơ là 1 kWh: \\(A = 72\\) kWh; \\(t = 30 \\cdot 4 = 120\\) h; \\(P = \\frac{A}{t} = 0{,}6 kW = 600\\) W. Đáp án 2,4 kW là chia 72 cho 30 ngày mà quên số giờ mỗi ngày."
+ },
+ {
+  "code": "9-NC-527",
+  "field": "explanation",
+  "from": "R = U/I = 12 : 0,5 = 24 Ω. Dòng điện mới I' = 0,5 − 0,2 = 0,3 A ⇒ U' = 0,3 . 24 = 7,2 V. Đáp án 4,8 V là hiểu nhầm dòng điện giảm còn 0,2 A.",
+  "to": "\\(R = \\frac{U}{I} = 12 : 0{,}5 = 24\\) Ω. Dòng điện mới \\(I' = 0{,}5 - 0{,}2 = 0{,}3\\) A ⇒ \\(U' = 0{,}3 \\cdot 24 = 7{,}2\\) V. Đáp án 4,8 V là hiểu nhầm dòng điện giảm còn 0,2 A."
+ },
+ {
+  "code": "9-NC-528",
+  "field": "explanation",
+  "from": "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Cứ 1 mol Cu phản ứng, thanh tăng 216 − 64 = 152 g ⇒ n(Cu) = 0,01 mol, n(AgNO₃) = 0,02 mol; C = 0,02 : 0,2 = 0,1 M. Đáp án 0,05 M là quên hệ số 2.",
+  "to": "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Cứ 1 mol Cu phản ứng, thanh tăng \\(216 - 64 = 152\\) g ⇒ n(Cu) = 0,01 mol, n(AgNO₃) = 0,02 mol; C = 0,02 : 0,2 = 0,1 M. Đáp án 0,05 M là quên hệ số 2."
+ },
+ {
+  "code": "9-NC-529",
+  "field": "explanation",
+  "from": "1 mol CₙH₂ₙ cháy tạo n mol CO₂ và n mol H₂O: 44n + 18n = 62n = 186 ⇒ n = 3, X là C₃H₆. Nếu chỉ tính khối lượng CO₂ (44n = 186) sẽ ra n không nguyên.",
+  "to": "1 mol CₙH₂ₙ cháy tạo n mol CO₂ và n mol H₂O: \\(44n + 18n = 62n = 186 \\Rightarrow n = 3\\), X là C₃H₆. Nếu chỉ tính khối lượng CO₂ \\((44n = 186)\\) sẽ ra n không nguyên."
+ },
+ {
+  "code": "9-NC-530",
+  "field": "explanation",
+  "from": "n(glucose) = 18 : 180 = 0,1 mol; mỗi mol glucose tạo 2 mol Ag ⇒ n(Ag) = 0,2 mol, m = 21,6 g. Đáp án 10,8 g là quên tỉ lệ 1 : 2.",
+  "to": "n(glucose) = \\(18 : 180 = 0{,}1\\) mol; mỗi mol glucose tạo 2 mol Ag ⇒ n(Ag) = 0,2 mol, \\(m = 21{,}6\\) g. Đáp án 10,8 g là quên tỉ lệ \\(1 : 2\\)."
+ },
+ {
+  "code": "9-NC-532",
+  "field": "content",
+  "from": "Ở người (2n = 46), một tế bào đang ở kì sau của giảm phân II có bao nhiêu NST?",
+  "to": "Ở người \\((2n = 46)\\), một tế bào đang ở kì sau của giảm phân II có bao nhiêu NST?"
+ },
+ {
+  "code": "9-NC-532",
+  "field": "explanation",
+  "from": "Sau giảm phân I, mỗi tế bào có n = 23 NST kép. Ở kì sau II, mỗi NST kép tách thành 2 NST đơn nên tế bào có 2 . 23 = 46 NST đơn. 92 NST đơn là số NST ở kì sau nguyên phân.",
+  "to": "Sau giảm phân I, mỗi tế bào có \\(n = 23\\) NST kép. Ở kì sau II, mỗi NST kép tách thành 2 NST đơn nên tế bào có \\(2 \\cdot 23 = 46\\) NST đơn. 92 NST đơn là số NST ở kì sau nguyên phân."
+ },
+ {
+  "code": "8-CB-011",
+  "field": "explanation",
+  "from": "Áp suất bằng áp lực chia cho diện tích bị ép: \\(p = F\\) / S, đơn vị là Pa \\((\\frac{N}{m}^2)\\).",
+  "to": "Áp suất bằng áp lực chia cho diện tích bị ép: \\(p = F\\) / S, đơn vị là Pa (N/m²).",
+  "upgrade": true
+ },
+ {
+  "code": "6-CB-323",
+  "field": "explanation",
+  "from": "Vườn: \\(20 \\cdot 12 = 240 m^2\\). Bồn hoa: \\(10 \\cdot 8 : 2 = 40 m^2\\). Cỏ: \\(240 - 40 = 200 m^2\\). Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi \\((240 - 80)\\).",
+  "to": "Vườn: \\(20 \\cdot 12 = 240\\) m². Bồn hoa: \\(10 \\cdot 8 : 2 = 40\\) m². Cỏ: \\(240 - 40 = 200\\) m². Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi \\((240 - 80)\\).",
+  "upgrade": true
+ },
+ {
+  "code": "9-NC-313",
+  "field": "explanation",
+  "from": "\\(r = 0{,}6\\) m; \\(V = \\pi r^{2} h \\approx 3{,}14 \\cdot 0{,}36 \\cdot 1{,}5 \\approx 1{,}696 m^3 \\approx 1\\,696\\) lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính.",
+  "to": "\\(r = 0{,}6\\) m; \\(V = \\pi r^{2} h \\approx 3{,}14 \\cdot 0{,}36 \\cdot 1{,}5 \\approx 1{,}696\\) m³ ≈ 1 696 lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính.",
+  "upgrade": true
+ },
+ {
+  "code": "9-NC-319",
+  "field": "explanation",
+  "from": "R = ρl/S = \\(0{,}4 \\cdot 10^{-6} \\cdot 10\\) / \\((0{,}2 \\cdot 10^{-6}) = 20\\) Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = \\(10^{-6} m^2\\)) nên ra kết quả lệch bậc.",
+  "to": "R = ρl/S = \\(0{,}4 \\cdot 10^{-6} \\cdot 10\\) / \\((0{,}2 \\cdot 10^{-6}) = 20\\) Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = \\(10^{-6}\\) m²) nên ra kết quả lệch bậc.",
+  "upgrade": true
+ },
+ {
+  "code": "9-NC-321",
+  "field": "content",
+  "from": "Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy \\(g = 10 \\frac{m}{s}^2\\). Độ cao cực đại vật đạt được là",
+  "to": "Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy \\(g = 10\\) m/s². Độ cao cực đại vật đạt được là",
+  "upgrade": true
  }
 ]

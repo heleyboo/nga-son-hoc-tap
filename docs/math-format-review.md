@@ -1,6 +1,6 @@
 # Chuyển công thức sang LaTeX — danh sách để thầy cô rà soát
 
-Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột phải là nội dung mới, công thức nằm trong \\( … \\).
+Sinh bởi `node scripts/math-format.mjs`. 1376 trường (Toán, KHTN). Cột phải là nội dung mới, công thức nằm trong \\( … \\).
 
 | Mã | Trường | Trước | Sau |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 8-CB-011 | options.1 | P = F . S | \(P = F \cdot S\) |
 | 8-CB-011 | options.2 | P = S / F | \(P = S\) / F |
 | 8-CB-011 | options.3 | P = m . g | \(P = m \cdot g\) |
-| 8-CB-011 | explanation | Áp suất bằng áp lực chia cho diện tích bị ép: p = F / S, đơn vị là Pa (N/m²). | Áp suất bằng áp lực chia cho diện tích bị ép: \(p = F\) / S, đơn vị là Pa \((\frac{N}{m}^2)\). |
+| 8-CB-011 | explanation | Áp suất bằng áp lực chia cho diện tích bị ép: p = F / S, đơn vị là Pa (N/m²). | Áp suất bằng áp lực chia cho diện tích bị ép: \(p = F\) / S, đơn vị là Pa (N/m²). |
 | 8-CB-022 | explanation | Công cơ học A = F . s, đơn vị là jun (J), với 1 J = 1 N . 1 m. Oát (W) là đơn vị công suất, Niu-tơn (N) là đơn vị lực. | Công cơ học \(A = F \cdot s\), đơn vị là jun (J), với 1 J = 1 N . 1 m. Oát (W) là đơn vị công suất, Niu-tơn (N) là đơn vị lực. |
 | 8-NC-001 | content | Phân tích x^4 + 64 thành nhân tử? | Phân tích \(x^{4} + 64\) thành nhân tử? |
 | 8-NC-001 | options.0 | (x2+8)2 | \((x^{2}+8)^{2}\) |
@@ -240,7 +240,7 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 6-CB-322 | options.2 | 2^2 · 3^2 · 5 | \(2^{2} \cdot 3^{2} \cdot 5\) |
 | 6-CB-322 | options.3 | 2^3 · 3 · 5 | \(2^{3} \cdot 3 \cdot 5\) |
 | 6-CB-322 | explanation | 120 = 8 · 15 = 2^3 · 3 · 5. Cách 2^3 · 15 sai vì 15 không phải số nguyên tố; 2^2 · 3^2 · 5 = 180. | \(120 = 8 \cdot 15 = 2^{3} \cdot 3 \cdot 5\). Cách \(2^{3} \cdot 15\) sai vì 15 không phải số nguyên tố; \(2^{2} \cdot 3^{2} \cdot 5 = 180\). |
-| 6-CB-323 | explanation | Vườn: 20 · 12 = 240 m². Bồn hoa: 10 · 8 : 2 = 40 m². Cỏ: 240 − 40 = 200 m². Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi (240 − 80). | Vườn: \(20 \cdot 12 = 240 m^2\). Bồn hoa: \(10 \cdot 8 : 2 = 40 m^2\). Cỏ: \(240 - 40 = 200 m^2\). Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi \((240 - 80)\). |
+| 6-CB-323 | explanation | Vườn: 20 · 12 = 240 m². Bồn hoa: 10 · 8 : 2 = 40 m². Cỏ: 240 − 40 = 200 m². Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi (240 − 80). | Vườn: \(20 \cdot 12 = 240\) m². Bồn hoa: \(10 \cdot 8 : 2 = 40\) m². Cỏ: \(240 - 40 = 200\) m². Chọn 160 m² là quên chia đôi khi tính diện tích hình thoi \((240 - 80)\). |
 | 6-CB-324 | content | Điểm M thuộc tia Ox, điểm N thuộc tia đối của tia Ox (M, N khác O). Trong ba điểm M, O, N, điểm nào nằm giữa hai điểm còn lại? | Điểm \(M\) thuộc tia Ox, điểm \(N\) thuộc tia đối của tia Ox (M, \(N\) khác \(O\)). Trong ba điểm \(M\), \(O\), \(N\), điểm nào nằm giữa hai điểm còn lại? |
 | 6-CB-324 | options.0 | Điểm M | Điểm \(M\) |
 | 6-CB-324 | options.1 | Điểm O | Điểm \(O\) |
@@ -286,6 +286,52 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 6-NC-317 | explanation | Thêm 200 g lò xo dài thêm 2 cm, nên cứ 100 g lò xo dãn 1 cm. Treo 100 g dãn 1 cm thì chiều dài tự nhiên là 13 − 1 = 12 cm. Chọn 13 cm là quên lò xo đã dãn. | Thêm 200 g lò xo dài thêm 2 cm, nên cứ 100 g lò xo dãn 1 cm. Treo 100 g dãn 1 cm thì chiều dài tự nhiên là \(13 - 1 = 12\) cm. Chọn 13 cm là quên lò xo đã dãn. |
 | 6-NC-318 | explanation | Quả nặng đứng yên nên lực đàn hồi cân bằng với trọng lực. Trọng lượng của vật 200 g = 0,2 kg là khoảng 0,2 · 10 = 2 N. Chọn 20 N là đổi nhầm 200 g ra 2 kg. | Quả nặng đứng yên nên lực đàn hồi cân bằng với trọng lực. Trọng lượng của vật 200 g = 0,2 kg là khoảng \(0{,}2 \cdot 10 = 2\) N. Chọn 20 N là đổi nhầm 200 g ra 2 kg. |
 | 6-NC-320 | explanation | Trọng lượng 4,5 N ứng với khối lượng 4,5 : 10 = 0,45 kg = 450 g. Chọn 4,5 kg là nhầm số chỉ lực kế (N) với khối lượng (kg). | Trọng lượng 4,5 N ứng với khối lượng \(4{,}5 : 10 = 0{,}45\) kg = 450 g. Chọn 4,5 kg là nhầm số chỉ lực kế (N) với khối lượng (kg). |
+| 6-CB-501 | options.0 | 5 ∈ B | \(5 \in B\) |
+| 6-CB-501 | options.1 | 0 ∈ B | \(0 \in B\) |
+| 6-CB-501 | options.2 | 6 ∈ B | \(6 \in B\) |
+| 6-CB-501 | options.3 | B có 6 phần tử | \(B\) có 6 phần tử |
+| 6-CB-501 | explanation | N* là tập các số tự nhiên khác 0 nên B = {1; 2; 3; 4; 5}, do đó 5 ∈ B. Nhầm N* với N sẽ cho rằng 0 ∈ B và B có 6 phần tử; 6 không thuộc B vì điều kiện x < 6. | N* là tập các số tự nhiên khác 0 nên B = {1; 2; 3; 4; 5}, do đó \(5 \in B\). Nhầm N* với \(N\) sẽ cho rằng \(0 \in B\) và \(B\) có 6 phần tử; 6 không thuộc \(B\) vì điều kiện \(x < 6\). |
+| 6-CB-502 | explanation | 51 = 3 · 17 có ước khác 1 và chính nó nên là hợp số. Các số 2, 13, 29 chỉ có hai ước là 1 và chính nó nên là số nguyên tố. 51 hay bị nhầm là số nguyên tố vì là số lẻ. | \(51 = 3 \cdot 17\) có ước khác 1 và chính nó nên là hợp số. Các số 2, 13, 29 chỉ có hai ước là 1 và chính nó nên là số nguyên tố. 51 hay bị nhầm là số nguyên tố vì là số lẻ. |
+| 6-CB-503 | content | Kết quả của phép tính 5^7 : 5^3 viết dưới dạng một lũy thừa là | Kết quả của phép tính \(5^{7} : 5^{3}\) viết dưới dạng một lũy thừa là |
+| 6-CB-503 | options.0 | 5^10 | \(5^{10}\) |
+| 6-CB-503 | options.1 | 5^21 | \(5^{21}\) |
+| 6-CB-503 | options.2 | 5^4 | \(5^{4}\) |
+| 6-CB-503 | options.3 | 1^4 | \(1^{4}\) |
+| 6-CB-503 | explanation | Chia hai lũy thừa cùng cơ số: giữ nguyên cơ số, trừ số mũ: 5^7 : 5^3 = 5^(7 − 3) = 5^4. Đáp án 5^10 là cộng số mũ (quy tắc nhân); 1^4 là chia nhầm cả cơ số. | Chia hai lũy thừa cùng cơ số: giữ nguyên cơ số, trừ số mũ: \(5^{7} : 5^{3} = 5^{7 - 3} = 5^{4}\). Đáp án \(5^{10}\) là cộng số mũ (quy tắc nhân); \(1^{4}\) là chia nhầm cả cơ số. |
+| 6-CB-504 | content | Giá trị của biểu thức 2^3 · 5 − 36 : 3^2 là | Giá trị của biểu thức \(2^{3} \cdot 5 - 36 : 3^{2}\) là |
+| 6-CB-504 | explanation | Tính lũy thừa trước: 2^3 = 8, 3^2 = 9; rồi nhân, chia: 8 · 5 = 40, 36 : 9 = 4; cuối cùng trừ: 40 − 4 = 36. Đáp án 26 do tính nhầm 2^3 = 6; đáp án 44 do cộng thay vì trừ. | Tính lũy thừa trước: \(2^{3} = 8\), \(3^{2} = 9\); rồi nhân, chia: \(8 \cdot 5 = 40\), \(36 : 9 = 4\); cuối cùng trừ: \(40 - 4 = 36\). Đáp án 26 do tính nhầm \(2^{3} = 6\); đáp án 44 do cộng thay vì trừ. |
+| 6-CB-505 | content | Kết quả của phép tính (−15) − (−23) là | Kết quả của phép tính \((-15) - (-23)\) là |
+| 6-CB-505 | explanation | Trừ một số nguyên là cộng với số đối của nó: (−15) − (−23) = (−15) + 23 = 8. Đáp án −38 do cộng nhầm (−15) + (−23); đáp án −8 do sai dấu. | Trừ một số nguyên là cộng với số đối của nó: \((-15) - (-23) = (-15) + 23 = 8\). Đáp án −38 do cộng nhầm \((-15) + (-23)\); đáp án −8 do sai dấu. |
+| 6-CB-508 | explanation | Lục giác đều ghép từ 6 tam giác đều chung đỉnh ở tâm nên đường chéo chính dài gấp đôi cạnh: cạnh = 1,2 : 2 = 0,6 m. Chu vi 6 · 0,6 = 3,6 m. Đáp án 7,2 m do lấy cạnh bằng đường chéo chính. | Lục giác đều ghép từ 6 tam giác đều chung đỉnh ở tâm nên đường chéo chính dài gấp đôi cạnh: cạnh = \(1{,}2 : 2 = 0{,}6\) m. Chu vi \(6 \cdot 0{,}6 = 3{,}6\) m. Đáp án 7,2 m do lấy cạnh bằng đường chéo chính. |
+| 6-CB-509 | explanation | Diện tích hình thang: (20 + 30) · 12 : 2 = 300 m². Đáp án 600 m² do quên chia 2; đáp án 7 200 m² do nhân cả ba số đo. | Diện tích hình thang: \((20 + 30) \cdot 12 : 2 = 300\) m². Đáp án 600 m² do quên chia 2; đáp án 7 200 m² do nhân cả ba số đo. |
+| 6-CB-510 | content | Số đối của phân số 5/(−3) là | Số đối của phân số \(\frac{5}{-3}\) là |
+| 6-CB-510 | options.0 | −5/3 | \(-\frac{5}{3}\) |
+| 6-CB-510 | options.1 | 3/5 | \(\frac{3}{5}\) |
+| 6-CB-510 | options.2 | −3/5 | \(-\frac{3}{5}\) |
+| 6-CB-510 | options.3 | 5/3 | \(\frac{5}{3}\) |
+| 6-CB-510 | explanation | 5/(−3) = −5/3 nên số đối của nó là 5/3. Đáp án −5/3 thực chất là chính phân số đã cho; 3/5 và −3/5 là nhầm sang phân số nghịch đảo. | \(\frac{5}{-3} = -\frac{5}{3}\) nên số đối của nó là \(\frac{5}{3}\). Đáp án \(-\frac{5}{3}\) thực chất là chính phân số đã cho; \(\frac{3}{5}\) và \(-\frac{3}{5}\) là nhầm sang phân số nghịch đảo. |
+| 6-CB-511 | explanation | Số tiền được giảm: 60 000 · 15% = 9 000 đồng. Giá sau khi giảm: 60 000 − 9 000 = 51 000 đồng. 9 000 đồng chỉ là số tiền giảm; 69 000 đồng là cộng thêm thay vì trừ. | Số tiền được giảm: \(60\,000 \cdot 15\% = 9\,000\) đồng. Giá sau khi giảm: \(60\,000 - 9\,000 = 51\,000\) đồng. 9 000 đồng chỉ là số tiền giảm; 69 000 đồng là cộng thêm thay vì trừ. |
+| 6-NC-501 | explanation | Gọi số học sinh là a thì a − 5 là bội chung của 12, 15, 18. BCNN(12, 15, 18) = 180 nên a − 5 ∈ {180; 360; 540; ...}. Vì 300 ≤ a ≤ 400 nên a − 5 = 360, a = 365. Đáp án 360 do quên cộng 5 em thừa. | Gọi số học sinh là \(a\) thì \(a - 5\) là bội chung của 12, 15, 18. BCNN(12, 15, 18) = 180 nên a − 5 ∈ {180; 360; 540; ...}. Vì \(300 \le a \le 400\) nên \(a - 5 = 360\), \(a = 365\). Đáp án 360 do quên cộng 5 em thừa. |
+| 6-NC-502 | content | Trong lớp, 1/3 số học sinh thích bóng đá, 1/4 thích cầu lông, 1/6 thích bơi, 15 bạn còn lại thích cờ vua (mỗi bạn thích một môn). Lớp có bao nhiêu học sinh? | Trong lớp, \(\frac{1}{3}\) số học sinh thích bóng đá, \(\frac{1}{4}\) thích cầu lông, \(\frac{1}{6}\) thích bơi, 15 bạn còn lại thích cờ vua (mỗi bạn thích một môn). Lớp có bao nhiêu học sinh? |
+| 6-NC-502 | explanation | Ba môn đầu chiếm 1/3 + 1/4 + 1/6 = 9/12 = 3/4 số học sinh. 15 bạn ứng với 1 − 3/4 = 1/4 số học sinh, nên lớp có 15 : 1/4 = 60 học sinh. Đáp án 45 do coi 15 bạn ứng với 1/3. | Ba môn đầu chiếm \(\frac{1}{3} + \frac{1}{4} + \frac{1}{6} = \frac{9}{12} = \frac{3}{4}\) số học sinh. 15 bạn ứng với \(1 - \frac{3}{4} = \frac{1}{4}\) số học sinh, nên lớp có \(15 : \frac{1}{4} = 60\) học sinh. Đáp án 45 do coi 15 bạn ứng với \(\frac{1}{3}\). |
+| 6-NC-503 | content | Tính tích P = (2^2/(1·3)) · (3^2/(2·4)) · (4^2/(3·5)) · ... · (9^2/(8·10)). | Tính tích \(P = (\frac{2^{2}}{1\cdot 3}) \cdot (\frac{3^{2}}{2\cdot 4}) \cdot (\frac{4^{2}}{3\cdot 5}) \cdot \ldots \cdot (\frac{9^{2}}{8\cdot 10})\). |
+| 6-NC-503 | options.0 | 9/10 | \(\frac{9}{10}\) |
+| 6-NC-503 | options.2 | 81/80 | \(\frac{81}{80}\) |
+| 6-NC-503 | options.3 | 9/5 | \(\frac{9}{5}\) |
+| 6-NC-503 | explanation | Tách P = [(2·3·...·9)/(1·2·...·8)] · [(2·3·...·9)/(3·4·...·10)] = 9 · (2/10) = 9/5. Rút gọn chéo thiếu thừa số thường cho kết quả nhầm 9/10. | Tách \(P = [\frac{2\cdot 3\cdot \ldots \cdot 9}{1\cdot 2\cdot \ldots \cdot 8}] \cdot [\frac{2\cdot 3\cdot \ldots \cdot 9}{3\cdot 4\cdot \ldots \cdot 10}] = 9 \cdot (\frac{2}{10}) = \frac{9}{5}\). Rút gọn chéo thiếu thừa số thường cho kết quả nhầm \(\frac{9}{10}\). |
+| 6-NC-504 | explanation | Nếu không có 3 điểm nào thẳng hàng thì có 20 · 19 : 2 = 190 đường thẳng. 5 điểm thẳng hàng lẽ ra cho 5 · 4 : 2 = 10 đường nhưng thực tế chỉ là 1 đường, nên còn 190 − 10 + 1 = 181. Đáp án 180 do quên cộng lại 1 đường. | Nếu không có 3 điểm nào thẳng hàng thì có \(20 \cdot 19 : 2 = 190\) đường thẳng. 5 điểm thẳng hàng lẽ ra cho \(5 \cdot 4 : 2 = 10\) đường nhưng thực tế chỉ là 1 đường, nên còn \(190 - 10 + 1 = 181\). Đáp án 180 do quên cộng lại 1 đường. |
+| 6-NC-505 | content | Có bao nhiêu số nguyên tố p sao cho p + 2 và p + 4 cũng đều là số nguyên tố? | Có bao nhiêu số nguyên tố p sao cho \(p + 2\) và \(p + 4\) cũng đều là số nguyên tố? |
+| 6-NC-505 | explanation | Trong ba số p, p + 2, p + 4 luôn có đúng một số chia hết cho 3. Để cả ba là số nguyên tố thì số đó phải bằng 3, chỉ có p = 3 (bộ 3; 5; 7) thỏa mãn. Chọn 'vô số' là nhầm với cặp số nguyên tố sinh đôi. | Trong ba số \(p\), \(p + 2\), \(p + 4\) luôn có đúng một số chia hết cho 3. Để cả ba là số nguyên tố thì số đó phải bằng 3, chỉ có \(p = 3\) (bộ 3; 5; 7) thỏa mãn. Chọn 'vô số' là nhầm với cặp số nguyên tố sinh đôi. |
+| 6-NC-506 | content | Trong một năm, cửa hàng A lãi 250 triệu đồng, cửa hàng B lỗ 70 triệu đồng, cửa hàng C lỗ 36 triệu đồng. Trung bình mỗi tháng, cả ba cửa hàng | Trong một năm, cửa hàng \(A\) lãi 250 triệu đồng, cửa hàng \(B\) lỗ 70 triệu đồng, cửa hàng \(C\) lỗ 36 triệu đồng. Trung bình mỗi tháng, cả ba cửa hàng |
+| 6-NC-506 | explanation | Biểu thị lỗ bằng số âm: 250 + (−70) + (−36) = 144 (triệu đồng) cả năm. Trung bình mỗi tháng: 144 : 12 = 12 triệu đồng, tức lãi 12 triệu. 29,7 triệu là cộng cả tiền lỗ; 144 triệu là của cả năm. | Biểu thị lỗ bằng số âm: \(250 + (-70) + (-36) = 144\) (triệu đồng) cả năm. Trung bình mỗi tháng: \(144 : 12 = 12\) triệu đồng, tức lãi 12 triệu. 29,7 triệu là cộng cả tiền lỗ; 144 triệu là của cả năm. |
+| 6-NC-507 | content | Một người đi xe máy từ A đến B với vận tốc 36 km/h hết 2 giờ 30 phút. Lúc về, người đó đi với vận tốc 40 km/h. Thời gian lúc về là | Một người đi xe máy từ \(A\) đến \(B\) với vận tốc 36 km/h hết 2 giờ 30 phút. Lúc về, người đó đi với vận tốc 40 km/h. Thời gian lúc về là |
+| 6-NC-507 | explanation | Quãng đường AB: 36 · 2,5 = 90 km. Thời gian về: 90 : 40 = 2,25 giờ = 2 giờ 15 phút. Đáp án 2 giờ 25 phút do đổi nhầm 0,25 giờ thành 25 phút. | Quãng đường AB: \(36 \cdot 2{,}5 = 90\) km. Thời gian về: \(90 : 40 = 2{,}25\) giờ = 2 giờ 15 phút. Đáp án 2 giờ 25 phút do đổi nhầm 0,25 giờ thành 25 phút. |
+| 6-NC-508 | explanation | Tiền hàng: 2,5 · 120 000 + 3 · 35 000 = 300 000 + 105 000 = 405 000 đồng. Thuế: 405 000 · 8% = 32 400 đồng. Phải trả: 437 400 đồng. Đáp án 372 600 đồng do trừ 8% thay vì cộng. | Tiền hàng: \(2{,}5 \cdot 120\,000 + 3 \cdot 35\,000 = 300\,000 + 105\,000 = 405\,000\) đồng. Thuế: \(405\,000 \cdot 8\% = 32\,400\) đồng. Phải trả: 437 400 đồng. Đáp án 372 600 đồng do trừ 8% thay vì cộng. |
+| 6-NC-525 | content | Một nhà du hành có khối lượng 60 kg. Biết lực hút của Mặt Trăng bằng khoảng 1/6 lực hút của Trái Đất. Trên Mặt Trăng, khối lượng và trọng lượng của người đó là | Một nhà du hành có khối lượng 60 kg. Biết lực hút của Mặt Trăng bằng khoảng \(\frac{1}{6}\) lực hút của Trái Đất. Trên Mặt Trăng, khối lượng và trọng lượng của người đó là |
+| 6-NC-525 | explanation | Khối lượng là lượng chất, không đổi khi lên Mặt Trăng: 60 kg. Trọng lượng trên Trái Đất là 600 N, trên Mặt Trăng còn 600 : 6 = 100 N. Sai lầm hay gặp là chia cả khối lượng cho 6. | Khối lượng là lượng chất, không đổi khi lên Mặt Trăng: 60 kg. Trọng lượng trên Trái Đất là 600 N, trên Mặt Trăng còn \(600 : 6 = 100\) N. Sai lầm hay gặp là chia cả khối lượng cho 6. |
+| 6-NC-528 | content | Một phòng học dài 10 m, rộng 7 m, cao 4 m. Coi oxygen chiếm 1/5 thể tích không khí. Thể tích khí oxygen trong phòng khoảng | Một phòng học dài 10 m, rộng 7 m, cao 4 m. Coi oxygen chiếm \(\frac{1}{5}\) thể tích không khí. Thể tích khí oxygen trong phòng khoảng |
+| 6-NC-528 | explanation | Thể tích không khí: 10 . 7 . 4 = 280 m³. Thể tích oxygen: 280 : 5 = 56 m³. Đáp số 224 m³ là thể tích các khí còn lại (4/5), còn 280 m³ là quên nhân với 1/5. | Thể tích không khí: \(10 \cdot 7 \cdot 4 = 280\) m³. Thể tích oxygen: \(280 : 5 = 56\) m³. Đáp số 224 m³ là thể tích các khí còn lại \((\frac{4}{5})\), còn 280 m³ là quên nhân với \(\frac{1}{5}\). |
+| 6-NC-530 | explanation | Thể tích ethanol = 5% . 40 = 0,05 . 40 = 2 lít; 38 lít còn lại là xăng khoáng. Đáp số 5 lít là nhầm 5% thành 5 lít. | Thể tích ethanol = \(5\% . 40 = 0{,}05 \cdot 40 = 2\) lít; 38 lít còn lại là xăng khoáng. Đáp số 5 lít là nhầm 5% thành 5 lít. |
 | 7-CB-101 | content | Kết quả của phép tính 2/3 + (-1/2) là bao nhiêu? | Kết quả của phép tính \(\frac{2}{3} + (-\frac{1}{2})\) là bao nhiêu? |
 | 7-CB-101 | options.0 | 1/6 | \(\frac{1}{6}\) |
 | 7-CB-101 | options.1 | 1/5 | \(\frac{1}{5}\) |
@@ -529,6 +575,75 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 7-NC-325 | explanation | Trong 1/15 s, âm đi được 340/15 ≈ 22,7 m. Quãng đường này gồm cả lượt đi và lượt về, nên khoảng cách tới vách ≈ 11,3 m. Chọn 22,7 m là quên chia đôi. | Trong \(\frac{1}{15} s\), âm đi được \(\frac{340}{15} \approx 22{,}7\) m. Quãng đường này gồm cả lượt đi và lượt về, nên khoảng cách tới vách ≈ 11,3 m. Chọn 22,7 m là quên chia đôi. |
 | 7-NC-326 | explanation | Tần số của A = 1 200 : 60 = 20 Hz, của B = 30 Hz. Tần số lớn hơn thì âm cao hơn, nên B phát âm cao hơn. Con số 1 200 lần lớn hơn nhưng được đếm trong thời gian dài hơn. | Tần số của \(A = 1\,200 : 60 = 20\) Hz, của \(B = 30\) Hz. Tần số lớn hơn thì âm cao hơn, nên B phát âm cao hơn. Con số 1 200 lần lớn hơn nhưng được đếm trong thời gian dài hơn. |
 | 7-NC-327 | explanation | Lúc sau người cách gương 2 − 0,5 = 1,5 m. Ảnh cách gương cũng 1,5 m nên người cách ảnh 3 m. Kết quả 1,5 m là chỉ tính khoảng cách từ người đến gương. | Lúc sau người cách gương \(2 - 0{,}5 = 1{,}5\) m. Ảnh cách gương cũng 1,5 m nên người cách ảnh 3 m. Kết quả 1,5 m là chỉ tính khoảng cách từ người đến gương. |
+| 7-CB-501 | content | Kết quả của phép tính (−3/4) : (9/8) là | Kết quả của phép tính \((-\frac{3}{4}) : (\frac{9}{8})\) là |
+| 7-CB-501 | options.0 | −2/3 | \(-\frac{2}{3}\) |
+| 7-CB-501 | options.1 | −27/32 | \(-\frac{27}{32}\) |
+| 7-CB-501 | options.2 | 2/3 | \(\frac{2}{3}\) |
+| 7-CB-501 | options.3 | −3/2 | \(-\frac{3}{2}\) |
+| 7-CB-501 | explanation | (−3/4) : (9/8) = (−3/4) · (8/9) = −24/36 = −2/3. Đáp án −27/32 là nhân thẳng hai phân số thay vì nhân với nghịch đảo; −3/2 là nghịch đảo của kết quả đúng. | \((-\frac{3}{4}) : (\frac{9}{8}) = (-\frac{3}{4}) \cdot (\frac{8}{9}) = -\frac{24}{36} = -\frac{2}{3}\). Đáp án \(-\frac{27}{32}\) là nhân thẳng hai phân số thay vì nhân với nghịch đảo; \(-\frac{3}{2}\) là nghịch đảo của kết quả đúng. |
+| 7-CB-502 | content | Số lớn nhất trong các số 7; √50; 7,1; √48 là | Số lớn nhất trong các số 7; \(\sqrt{50}\); 7,1; \(\sqrt{48}\) là |
+| 7-CB-502 | options.0 | √50 | \(\sqrt{50}\) |
+| 7-CB-502 | options.3 | √48 | \(\sqrt{48}\) |
+| 7-CB-502 | explanation | So sánh bình phương các số dương: 7^2 = 49; (√50)^2 = 50; 7,1^2 = 50,41; (√48)^2 = 48. Vì 50,41 lớn nhất nên 7,1 lớn nhất. Nhiều bạn chọn √50 vì nghĩ số có căn luôn lớn hơn. | So sánh bình phương các số dương: \(7^{2} = 49\); \((\sqrt{50})^{2} = 50\); \(7{,}1^{2} = 50{,}41\); \((\sqrt{48})^{2} = 48\). Vì 50,41 lớn nhất nên 7,1 lớn nhất. Nhiều bạn chọn \(\sqrt{50}\) vì nghĩ số có căn luôn lớn hơn. |
+| 7-CB-503 | content | Qua điểm A nằm ngoài đường thẳng d, có bao nhiêu đường thẳng đi qua A và song song với d? | Qua điểm \(A\) nằm ngoài đường thẳng \(d\), có bao nhiêu đường thẳng đi qua A và song song với \(d\)? |
+| 7-CB-503 | explanation | Theo tiên đề Euclid, qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó. 'Vô số' là số đường thẳng đi qua A nói chung, không phải số đường song song với d. | Theo tiên đề Euclid, qua một điểm ở ngoài một đường thẳng chỉ có một đường thẳng song song với đường thẳng đó. 'Vô số' là số đường thẳng đi qua A nói chung, không phải số đường song song với \(d\). |
+| 7-CB-504 | content | Cho ΔMNP = ΔDEF. Khẳng định nào sau đây đúng? | Cho \(\Delta MNP = \Delta DEF\). Khẳng định nào sau đây đúng? |
+| 7-CB-504 | options.0 | NP = DE | \(NP = DE\) |
+| 7-CB-504 | options.1 | MP = EF | \(MP = EF\) |
+| 7-CB-504 | explanation | Thứ tự đỉnh tương ứng: M ↔ D, N ↔ E, P ↔ F nên ∠MNP = ∠DEF. Các phương án khác ghép sai đỉnh: NP phải bằng EF, MP phải bằng DF, ∠MPN phải bằng ∠DFE. | Thứ tự đỉnh tương ứng: \(M\) ↔ \(D\), \(N\) ↔ \(E\), \(P\) ↔ \(F\) nên ∠MNP = ∠DEF. Các phương án khác ghép sai đỉnh: NP phải bằng EF, MP phải bằng DF, ∠MPN phải bằng ∠DFE. |
+| 7-CB-505 | content | Cho tam giác ABC cân tại A. Khẳng định nào sau đây SAI? | Cho tam giác ABC cân tại \(A\). Khẳng định nào sau đây SAI? |
+| 7-CB-505 | options.0 | AB = AC | \(AB = AC\) |
+| 7-CB-505 | options.1 | AB = BC | \(AB = BC\) |
+| 7-CB-505 | explanation | Tam giác cân tại A có hai cạnh bên AB = AC và hai góc ở đáy ∠B = ∠C = (180° − ∠A) : 2. Đẳng thức AB = BC chỉ đúng khi tam giác đều, nên không luôn đúng. | Tam giác cân tại \(A\) có hai cạnh bên \(AB = AC\) và hai góc ở đáy ∠B = ∠C = (180° − ∠A) : 2. Đẳng thức \(AB = BC\) chỉ đúng khi tam giác đều, nên không luôn đúng. |
+| 7-CB-506 | explanation | Cả hình tròn (360°) ứng với 100%, nên 25% ứng với 360° · 25% = 90°. Đáp án 25° do đồng nhất số phần trăm với số đo góc. | Cả hình tròn (360°) ứng với 100%, nên 25% ứng với \(360^\circ \cdot 25\% = 90^\circ\). Đáp án 25° do đồng nhất số phần trăm với số đo góc. |
+| 7-CB-507 | content | Ba số x, y, z tỉ lệ với 6; 4; 3. Cách viết nào sau đây đúng? | Ba số \(x\), \(y\), \(z\) tỉ lệ với 6; 4; 3. Cách viết nào sau đây đúng? |
+| 7-CB-507 | options.0 | 6x = 4y = 3z | \(6x = 4y = 3z\) |
+| 7-CB-507 | options.1 | x/3 = y/4 = z/6 | \(\frac{x}{3} = \frac{y}{4} = \frac{z}{6}\) |
+| 7-CB-507 | options.2 | x/4 = y/3 = z/6 | \(\frac{x}{4} = \frac{y}{3} = \frac{z}{6}\) |
+| 7-CB-507 | options.3 | x/6 = y/4 = z/3 | \(\frac{x}{6} = \frac{y}{4} = \frac{z}{3}\) |
+| 7-CB-507 | explanation | x, y, z tỉ lệ với 6; 4; 3 nghĩa là x/6 = y/4 = z/3. Cách viết 6x = 4y = 3z lại thể hiện x, y, z tỉ lệ nghịch với 6; 4; 3. Hai phương án còn lại đảo thứ tự các mẫu. | \(x\), \(y\), \(z\) tỉ lệ với 6; 4; 3 nghĩa là \(\frac{x}{6} = \frac{y}{4} = \frac{z}{3}\). Cách viết \(6x = 4y = 3z\) lại thể hiện \(x\), \(y\), \(z\) tỉ lệ nghịch với 6; 4; 3. Hai phương án còn lại đảo thứ tự các mẫu. |
+| 7-CB-508 | content | Nếu x tỉ lệ thuận với y theo hệ số tỉ lệ 8 thì y tỉ lệ thuận với x theo hệ số tỉ lệ | Nếu \(x\) tỉ lệ thuận với \(y\) theo hệ số tỉ lệ 8 thì \(y\) tỉ lệ thuận với \(x\) theo hệ số tỉ lệ |
+| 7-CB-508 | options.0 | 1/8 | \(\frac{1}{8}\) |
+| 7-CB-508 | explanation | x = 8y suy ra y = (1/8)x, nên y tỉ lệ thuận với x theo hệ số 1/8. Chọn 8 là nhầm giữ nguyên hệ số khi đổi vai trò hai đại lượng. | \(x = 8y\) suy ra \(y = (\frac{1}{8})x\), nên \(y\) tỉ lệ thuận với \(x\) theo hệ số \(\frac{1}{8}\). Chọn 8 là nhầm giữ nguyên hệ số khi đổi vai trò hai đại lượng. |
+| 7-CB-509 | options.0 | 8 000x + 5 000 | \(8\,000x + 5\,000\) |
+| 7-CB-509 | options.1 | 13 000x | \(13\,000x\) |
+| 7-CB-509 | options.2 | 8 000x + 10 000 | \(8\,000x + 10\,000\) |
+| 7-CB-509 | options.3 | 8 000 + 10 000x | \(8\,000 + 10\,000x\) |
+| 7-CB-509 | explanation | x quyển vở giá 8 000x đồng, 2 chiếc bút giá 2 · 5 000 = 10 000 đồng. Tổng: 8 000x + 10 000. Đáp án 8 000x + 5 000 do quên nhân 2 với giá bút. | \(x\) quyển vở giá \(8\,000x\) đồng, 2 chiếc bút giá \(2 \cdot 5\,000 = 10\,000\) đồng. Tổng: \(8\,000x + 10\,000\). Đáp án \(8\,000x + 5\,000 do\) quên nhân 2 với giá bút. |
+| 7-CB-510 | content | Tích của hai đơn thức 7x^2 và −3x là | Tích của hai đơn thức \(7x^{2}\) và \(-3x\) là |
+| 7-CB-510 | options.0 | 4x^3 | \(4x^{3}\) |
+| 7-CB-510 | options.1 | −21x^2 | \(-21x^{2}\) |
+| 7-CB-510 | options.2 | 21x^3 | \(21x^{3}\) |
+| 7-CB-510 | options.3 | −21x^3 | \(-21x^{3}\) |
+| 7-CB-510 | explanation | Nhân hệ số với hệ số, phần biến với phần biến: 7 · (−3) = −21; x^2 · x = x^3. Kết quả −21x^3. Đáp án −21x^2 do quên cộng số mũ; 21x^3 sai dấu. | Nhân hệ số với hệ số, phần biến với phần biến: \(7 \cdot (-3) = -21\); \(x^{2} \cdot x = x^{3}\). Kết quả \(-21x^{3}\). Đáp án \(-21x^{2} do\) quên cộng số mũ; \(21x^{3}\) sai dấu. |
+| 7-CB-512 | explanation | Ba đoạn là ba cạnh tam giác khi cạnh lớn nhất nhỏ hơn tổng hai cạnh kia: 20 < 11 + 11. Các bộ khác không thỏa: 10 > 4 + 5; 12 > 5 + 5; 20 = 9 + 11 (phải nhỏ hơn hẳn). | Ba đoạn là ba cạnh tam giác khi cạnh lớn nhất nhỏ hơn tổng hai cạnh kia: \(20 < 11 + 11\). Các bộ khác không thỏa: \(10 > 4 + 5\); \(12 > 5 + 5\); \(20 = 9 + 11\) (phải nhỏ hơn hẳn). |
+| 7-NC-501 | content | Cho x, y thỏa mãn (x − 1)^2 + \|3x − 2y + 5\| = 0. Giá trị của B = 2x + y là | Cho \(x\), \(y\) thỏa mãn \((x - 1)^{2} + \|3x - 2y + 5\| = 0\). Giá trị của \(B = 2x + y\) là |
+| 7-NC-501 | explanation | Vì (x − 1)^2 ≥ 0 và \|3x − 2y + 5\| ≥ 0 nên tổng bằng 0 khi cả hai bằng 0: x = 1 và 3 − 2y + 5 = 0, suy ra y = 4. Vậy B = 2 · 1 + 4 = 6. | Vì \((x - 1)^{2} \ge 0\) và \(\|3x - 2y + 5\| \ge 0\) nên tổng bằng 0 khi cả hai bằng 0: \(x = 1\) và \(3 - 2y + 5 = 0\), suy ra \(y = 4\). Vậy \(B = 2 \cdot 1 + 4 = 6\). |
+| 7-NC-502 | content | Cho x/2 = y/3, y/4 = z/5 và x + y + z = 70. Giá trị của z là | Cho \(\frac{x}{2} = \frac{y}{3}\), \(\frac{y}{4} = \frac{z}{5}\) và \(x + y + z = 70\). Giá trị của \(z\) là |
+| 7-NC-502 | explanation | x/2 = y/3 ⇒ x/8 = y/12; y/4 = z/5 ⇒ y/12 = z/15. Vậy x/8 = y/12 = z/15 = 70/35 = 2, nên z = 30. Sai lầm thường gặp: cộng 2 + 3 + 5 = 10 rồi tính z = 70 : 10 · 5 = 35. | \(\frac{x}{2} = \frac{y}{3} \Rightarrow \frac{x}{8} = \frac{y}{12}\); \(\frac{y}{4} = \frac{z}{5} \Rightarrow \frac{y}{12} = \frac{z}{15}\). Vậy \(\frac{x}{8} = \frac{y}{12} = \frac{z}{15} = \frac{70}{35} = 2\), nên \(z = 30\). Sai lầm thường gặp: cộng \(2 + 3 + 5 = 10\) rồi tính \(z = 70 : 10 \cdot 5 = 35\). |
+| 7-NC-503 | content | Hai lớp 7A, 7B có tổng 82 học sinh. Nếu chuyển 4 học sinh từ 7A sang 7C thì số học sinh ba lớp 7A, 7B, 7C tỉ lệ với 6; 7; 8. Số học sinh lớp 7C lúc đầu là | Hai lớp \(7A\), \(7B\) có tổng 82 học sinh. Nếu chuyển 4 học sinh từ \(7A\) sang \(7C\) thì số học sinh ba lớp \(7A\), \(7B\), \(7C\) tỉ lệ với 6; 7; 8. Số học sinh lớp \(7C\) lúc đầu là |
+| 7-NC-503 | explanation | Sau khi chuyển: (a − 4)/6 = b/7 = (c + 4)/8, với (a − 4) + b = 82 − 4 = 78. Mỗi phần bằng 78 : 13 = 6, nên c + 4 = 48, c = 44. Đáp án 48 là số học sinh 7C sau khi chuyển. | Sau khi chuyển: \(\frac{a - 4}{6} = \frac{b}{7} = \frac{c + 4}{8}\), với \((a - 4) + b = 82 - 4 = 78\). Mỗi phần bằng \(78 : 13 = 6\), nên \(c + 4 = 48\), \(c = 44\). Đáp án 48 là số học sinh \(7C sau\) khi chuyển. |
+| 7-NC-504 | content | Với mọi số nguyên tố p > 3, khẳng định nào sau đây luôn đúng? | Với mọi số nguyên tố \(p > 3\), khẳng định nào sau đây luôn đúng? |
+| 7-NC-504 | options.0 | p^2 − 1 chia hết cho 48 | \(p^{2} - 1\) chia hết cho 48 |
+| 7-NC-504 | options.1 | p^2 − 1 chia hết cho 24 | \(p^{2} - 1\) chia hết cho 24 |
+| 7-NC-504 | options.2 | p^2 + 1 chia hết cho 3 | \(p^{2} + 1\) chia hết cho 3 |
+| 7-NC-504 | options.3 | p^2 − 1 chia hết cho 9 | \(p^{2} - 1\) chia hết cho 9 |
+| 7-NC-504 | explanation | p lẻ nên p − 1, p + 1 là hai số chẵn liên tiếp, tích chia hết cho 8; p không chia hết cho 3 nên p − 1 hoặc p + 1 chia hết cho 3. Vậy p^2 − 1 chia hết cho 24. Với p = 5: 24 không chia hết cho 48, 9 và 26 không chia hết cho 3. | \(p\) lẻ nên \(p - 1\), \(p + 1\) là hai số chẵn liên tiếp, tích chia hết cho 8; \(p\) không chia hết cho 3 nên \(p - 1\) hoặc \(p + 1\) chia hết cho 3. Vậy \(p^{2} - 1\) chia hết cho 24. Với \(p = 5\): 24 không chia hết cho 48, 9 và 26 không chia hết cho 3. |
+| 7-NC-505 | content | Khai triển (3x − 2)^2024 thành đa thức. Tổng tất cả các hệ số của đa thức đó (kể cả hệ số tự do) bằng | Khai triển \((3x - 2)^{2024}\) thành đa thức. Tổng tất cả các hệ số của đa thức đó (kể cả hệ số tự do) bằng |
+| 7-NC-505 | options.3 | 3^2024 | \(3^{2024}\) |
+| 7-NC-505 | explanation | Tổng các hệ số của đa thức P(x) bằng P(1). Ở đây P(1) = (3 · 1 − 2)^2024 = 1^2024 = 1. Đáp án 3^2024 chỉ là hệ số cao nhất; đáp án 0 do nhầm với P(0) hoặc với nghiệm. | Tổng các hệ số của đa thức \(P(x)\) bằng \(P(1)\). Ở đây \(P(1) = (3 \cdot 1 - 2)^{2024} = 1^{2024} = 1\). Đáp án \(3^{2024}\) chỉ là hệ số cao nhất; đáp án 0 do nhầm với \(P(0)\) hoặc với nghiệm. |
+| 7-NC-506 | content | Tam giác ABC cân tại A có ∠A = 120°, BC = 9 cm. Đường thẳng vuông góc với AB tại A cắt BC tại D. Độ dài BD là | Tam giác ABC cân tại \(A\) có ∠A = 120°, \(BC = 9\) cm. Đường thẳng vuông góc với AB tại \(A\) cắt BC tại \(D\). Độ dài BD là |
+| 7-NC-506 | explanation | ∠B = ∠C = 30°; ∠DAC = 120° − 90° = 30° = ∠C nên ΔADC cân tại D, DA = DC. ΔABD vuông tại A có ∠B = 30° nên AD = BD : 2. Suy ra BD = 2DC, BD = 9 · 2/3 = 6 cm. Đáp án 3 cm là độ dài DC. | ∠B = ∠C = 30°; ∠DAC = \(120^\circ - 90^\circ = 30^\circ\) = ∠C nên ΔADC cân tại D, \(DA = \mathrm{DC}\). ΔABD vuông tại A có ∠B = 30° nên \(AD = BD : 2\). Suy ra \(BD = 2\mathrm{DC}\), \(BD = 9 \cdot \frac{2}{3} = 6\) cm. Đáp án 3 cm là độ dài DC. |
+| 7-NC-507 | content | Tam giác ABC có ∠A = 70°. Các tia phân giác của góc B và góc C cắt nhau tại I. Số đo góc BIC là | Tam giác ABC có ∠A = 70°. Các tia phân giác của góc \(B\) và góc \(C\) cắt nhau tại \(I\). Số đo góc BIC là |
+| 7-NC-507 | explanation | ∠B + ∠C = 180° − 70° = 110° nên ∠IBC + ∠ICB = 55°. Do đó ∠BIC = 180° − 55° = 125° (= 90° + ∠A/2). Đáp án 110° là ∠B + ∠C; 145° do tính 180° − ∠A/2. | ∠B + ∠C = \(180^\circ - 70^\circ = 110^\circ\) nên ∠IBC + ∠ICB = 55°. Do đó ∠BIC = \(180^\circ - 55^\circ = 125^\circ\) (= 90° + ∠A/2). Đáp án 110° là ∠B + ∠C; 145° do tính 180° − ∠A/2. |
+| 7-NC-508 | explanation | Chiều cao mực nước: 45 − 5 = 40 cm. Thể tích nước: 80 · 50 · 40 = 160 000 cm³ = 160 dm³ = 160 lít. Đáp án 180 lít do dùng cả chiều cao bể; 16 lít do đổi đơn vị sai. | Chiều cao mực nước: \(45 - 5 = 40\) cm. Thể tích nước: \(80 \cdot 50 \cdot 40 = 160\,000\) cm³ = 160 dm³ = 160 lít. Đáp án 180 lít do dùng cả chiều cao bể; 16 lít do đổi đơn vị sai. |
+| 7-NC-525 | explanation | M(K₂SO₄) = 2 . 39 + 32 + 4 . 16 = 174 amu; %K = 78 : 174 . 100% ≈ 44,8%. Đáp án 22,4% là quên nhân 2 nguyên tử K; 36,8% là phần trăm của oxygen. | M(K₂SO₄) = \(2 \cdot 39 + 32 + 4 \cdot 16 = 174\) amu; %K = 78 : 174 . 100% ≈ 44,8%. Đáp án 22,4% là quên nhân 2 nguyên tử K; 36,8% là phần trăm của oxygen. |
+| 7-NC-526 | content | Oxide của nguyên tố R (hóa trị III) có khối lượng phân tử là 102 amu. Nguyên tố R là (O = 16) | Oxide của nguyên tố R (hóa trị III) có khối lượng phân tử là 102 amu. Nguyên tố R là \((O = 16)\) |
+| 7-NC-526 | options.2 | Boron (B = 11) | Boron \((B = 11)\) |
+| 7-NC-527 | explanation | M(X₂O) = 31 . 2 = 62 amu ⇒ 2X + 16 = 62 ⇒ X = 23, là sodium. Nếu nhầm M(H₂) = 1 thì ra 2X = 15, vô lí. | M(X₂O) = \(31 \cdot 2 = 62\) amu ⇒ 2X + 16 = 62 ⇒ X = 23, là sodium. Nếu nhầm M(H₂) = 1 thì ra 2X = 15, vô lí. |
+| 7-NC-528 | explanation | Đổi 12 phút = 0,2 h; v = s : t = 9 : 0,2 = 45 km/h. Đáp án 0,75 km/h là lấy 9 : 12 mà không đổi phút ra giờ. | Đổi 12 phút = 0,2 h; \(v = s : t = 9 : 0{,}2 = 45\) km/h. Đáp án 0,75 km/h là lấy \(9 : 12\) mà không đổi phút ra giờ. |
+| 7-NC-529 | explanation | Quay gương 15° thì pháp tuyến quay 15°, góc tới và góc phản xạ đều thay đổi 15°, nên tia phản xạ quay 2 . 15° = 30°. Đáp án 15° là nghĩ tia phản xạ quay cùng góc với gương. | Quay gương 15° thì pháp tuyến quay 15°, góc tới và góc phản xạ đều thay đổi 15°, nên tia phản xạ quay \(2 \cdot 15^\circ = 30^\circ\). Đáp án 15° là nghĩ tia phản xạ quay cùng góc với gương. |
+| 7-NC-530 | explanation | f = 15 : 3 = 5 Hz < 20 Hz nên là hạ âm, tai người không nghe được. Lấy 15 . 3 = 45 Hz là nhầm công thức; siêu âm là âm có tần số trên 20 000 Hz. | \(f = 15 : 3 = 5\) Hz < 20 Hz nên là hạ âm, tai người không nghe được. Lấy \(15 \cdot 3 = 45\) Hz là nhầm công thức; siêu âm là âm có tần số trên 20 000 Hz. |
 | 8-CB-101 | content | Bậc của đơn thức 3x^2y^3 là bao nhiêu? | Bậc của đơn thức \(3x^{2}y^{3}\) là bao nhiêu? |
 | 8-CB-101 | explanation | Bậc của đơn thức là tổng số mũ của các biến: 2 + 3 = 5. Hệ số 3 không tính vào bậc; nhân các số mũ (2 . 3 = 6) là sai. | Bậc của đơn thức là tổng số mũ của các biến: \(2 + 3 = 5\). Hệ số 3 không tính vào bậc; nhân các số mũ \((2 \cdot 3 = 6)\) là sai. |
 | 8-CB-102 | content | Khai triển (x − 2)^3 ta được kết quả nào? | Khai triển \((x - 2)^{3}\) ta được kết quả nào? |
@@ -784,6 +899,87 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 8-NC-327 | explanation | Vật nổi cân bằng nên P = F(A) = d·V(chìm) = 10 000·0,003 = 30 N. Đáp số 50 N là dùng cả thể tích khối gỗ, nhưng lực đẩy chỉ tính theo phần chìm. | Vật nổi cân bằng nên \(P = F(A)\) = d·V(chìm) = \(10\,000\cdot 0{,}003 = 30\) N. Đáp số 50 N là dùng cả thể tích khối gỗ, nhưng lực đẩy chỉ tính theo phần chìm. |
 | 8-NC-328 | content | Máy nén thủy lực có pít-tông nhỏ diện tích 2 cm^2, pít-tông lớn 200 cm^2. Tác dụng lực 100 N lên pít-tông nhỏ thì lực tác dụng lên pít-tông lớn là: | Máy nén thủy lực có pít-tông nhỏ diện tích 2 cm², pít-tông lớn 200 cm². Tác dụng lực 100 N lên pít-tông nhỏ thì lực tác dụng lên pít-tông lớn là: |
 | 8-NC-328 | explanation | Áp suất được chất lỏng truyền nguyên vẹn: F/S = f/s, nên F = 100·200 : 2 = 10 000 N. Đáp số 1 N là lập tỉ số ngược, trong khi pít-tông lớn phải nhận lực lớn hơn. | Áp suất được chất lỏng truyền nguyên vẹn: \(\frac{F}{S} = \frac{f}{s}\), nên \(F = 100\cdot 200 : 2 = 10\,000\) N. Đáp số 1 N là lập tỉ số ngược, trong khi pít-tông lớn phải nhận lực lớn hơn. |
+| 8-CB-501 | options.0 | −(1/2)x^3y | \(-(\frac{1}{2})x^{3}y\) |
+| 8-CB-501 | options.1 | 2x^2y + 3 | \(2x^{2}y + 3\) |
+| 8-CB-501 | options.2 | −2/(xy) | \(-\frac{2}{xy}\) |
+| 8-CB-501 | options.3 | x − y | \(x - y\) |
+| 8-CB-501 | explanation | Đơn thức là biểu thức chỉ gồm một số, một biến hoặc tích giữa các số và các biến: −(1/2)x^3y thỏa mãn. 2x^2y + 3 và x − y là đa thức nhiều hạng tử; −2/(xy) có biến ở mẫu. | Đơn thức là biểu thức chỉ gồm một số, một biến hoặc tích giữa các số và các biến: \(-(\frac{1}{2})x^{3}y\) thỏa mãn. \(2x^{2}y + 3\) và \(x - y\) là đa thức nhiều hạng tử; \(-\frac{2}{xy}\) có biến ở mẫu. |
+| 8-CB-502 | options.0 | −3x + 4y^2 − x | \(-3x + 4y^{2} - x\) |
+| 8-CB-502 | options.1 | 2x^2y + 3xy^2 | \(2x^{2}y + 3xy^{2}\) |
+| 8-CB-502 | options.2 | 2xy − 3x + xy | \(2xy - 3x + xy\) |
+| 8-CB-502 | options.3 | 2x^3y + 7x^2 · xy | \(2x^{3}y + 7x^{2} \cdot xy\) |
+| 8-CB-502 | explanation | 2x^2y và 3xy^2 không đồng dạng nên đa thức đã thu gọn. Các đa thức còn lại có hạng tử đồng dạng chưa cộng: −3x và −x; 2xy và xy; 2x^3y và 7x^2 · xy = 7x^3y. | \(2x^{2}y\) và \(3xy^{2}\) không đồng dạng nên đa thức đã thu gọn. Các đa thức còn lại có hạng tử đồng dạng chưa cộng: \(-3x\) và −x; \(2xy\) và xy; \(2x^{3}y\) và \(7x^{2} \cdot xy = 7x^{3}y\). |
+| 8-CB-503 | content | Kết quả của phép nhân (2x − 1)(2x + 1) là | Kết quả của phép nhân \((2x - 1)(2x + 1)\) là |
+| 8-CB-503 | options.0 | 2x^2 − 1 | \(2x^{2} - 1\) |
+| 8-CB-503 | options.1 | 4x^2 + 1 | \(4x^{2} + 1\) |
+| 8-CB-503 | options.2 | 4x^2 − 1 | \(4x^{2} - 1\) |
+| 8-CB-503 | options.3 | 4x^2 − 4x + 1 | \(4x^{2} - 4x + 1\) |
+| 8-CB-503 | explanation | Áp dụng (A − B)(A + B) = A^2 − B^2 với A = 2x, B = 1: (2x)^2 − 1 = 4x^2 − 1. Đáp án 2x^2 − 1 do quên bình phương hệ số 2; 4x^2 − 4x + 1 là (2x − 1)^2. | Áp dụng \((A - B)(A + B) = A^{2} - B^{2}\) với \(A = 2x\), \(B = 1\): \((2x)^{2} - 1 = 4x^{2} - 1\). Đáp án \(2x^{2} - 1 do\) quên bình phương hệ số 2; \(4x^{2} - 4x + 1\) là \((2x - 1)^{2}\). |
+| 8-CB-504 | content | Phân thức nghịch đảo của phân thức 2/(x − 4) (với x ≠ 4) là | Phân thức nghịch đảo của phân thức \(\frac{2}{x - 4}\) (với \(x \ne 4\)) là |
+| 8-CB-504 | options.0 | −2/(x − 4) | \(-\frac{2}{x - 4}\) |
+| 8-CB-504 | options.1 | (x + 4)/2 | \(\frac{x + 4}{2}\) |
+| 8-CB-504 | options.2 | (4 − x)/2 | \(\frac{4 - x}{2}\) |
+| 8-CB-504 | options.3 | (x − 4)/2 | \(\frac{x - 4}{2}\) |
+| 8-CB-504 | explanation | Phân thức nghịch đảo của A/B (A, B ≠ 0) là B/A, nên nghịch đảo của 2/(x − 4) là (x − 4)/2. Phân thức −2/(x − 4) là phân thức đối; (4 − x)/2 sai dấu. | Phân thức nghịch đảo của A/B (A, \(B \ne 0\)) là \(\frac{B}{A}\), nên nghịch đảo của \(\frac{2}{x - 4}\) là \(\frac{x - 4}{2}\). Phân thức \(-\frac{2}{x - 4}\) là phân thức đối; \(\frac{4 - x}{2}\) sai dấu. |
+| 8-CB-505 | content | Rút gọn phân thức 2xy/(3x^2y) (với x ≠ 0, y ≠ 0) ta được | Rút gọn phân thức \(\frac{2xy}{3x^{2}y}\) (với \(x \ne 0\), \(y \ne 0\)) ta được |
+| 8-CB-505 | options.0 | 2y/(3x) | \(\frac{2y}{3x}\) |
+| 8-CB-505 | options.1 | 2/(3x) | \(\frac{2}{3x}\) |
+| 8-CB-505 | options.2 | 2x/3 | \(\frac{2x}{3}\) |
+| 8-CB-505 | options.3 | 3x/2 | \(\frac{3x}{2}\) |
+| 8-CB-505 | explanation | Chia cả tử và mẫu cho nhân tử chung xy: 2xy/(3x^2y) = 2/(3x). Đáp án 2y/(3x) do quên rút gọn y; 3x/2 là nghịch đảo của kết quả. | Chia cả tử và mẫu cho nhân tử chung xy: \(\frac{2xy}{3x^{2}y} = \frac{2}{3x}\). Đáp án \(\frac{2y}{3x} do\) quên rút gọn \(y\); \(\frac{3x}{2}\) là nghịch đảo của kết quả. |
+| 8-CB-507 | explanation | Cạnh góc vuông còn lại: √(13^2 − 5^2) = √144 = 12 cm. Diện tích: 5 · 12 : 2 = 30 cm². Đáp án 32,5 cm² do lấy cạnh huyền làm cạnh góc vuông; 60 cm² do quên chia 2. | Cạnh góc vuông còn lại: \(\sqrt{13^{2} - 5^{2}} = \sqrt{144} = 12\) cm. Diện tích: \(5 \cdot 12 : 2 = 30\) cm². Đáp án 32,5 cm² do lấy cạnh huyền làm cạnh góc vuông; 60 cm² do quên chia 2. |
+| 8-CB-508 | content | Gọi x (km) là độ dài quãng đường AB. Một xe đạp đi hết quãng đường AB trong 5 giờ. Biểu thức biểu thị vận tốc (km/h) của xe đạp là | Gọi \(x\) (km) là độ dài quãng đường AB. Một xe đạp đi hết quãng đường AB trong 5 giờ. Biểu thức biểu thị vận tốc (km/h) của xe đạp là |
+| 8-CB-508 | options.0 | x/5 | \(\frac{x}{5}\) |
+| 8-CB-508 | options.1 | 5x | \(5x\) |
+| 8-CB-508 | options.2 | 5/x | \(\frac{5}{x}\) |
+| 8-CB-508 | options.3 | x + 5 | \(x + 5\) |
+| 8-CB-508 | explanation | Vận tốc = quãng đường : thời gian = x : 5 = x/5 (km/h). Đáp án 5x là nhầm sang công thức tính quãng đường; 5/x là đảo ngược thương. | Vận tốc = quãng đường : thời gian = \(x : 5 = \frac{x}{5}\) (km/h). Đáp án \(5x\) là nhầm sang công thức tính quãng đường; \(\frac{5}{x}\) là đảo ngược thương. |
+| 8-CB-509 | options.0 | y = x^2 − 2 | \(y = x^{2} - 2\) |
+| 8-CB-509 | options.1 | y = 2/x + 1 | \(y = \frac{2}{x} + 1\) |
+| 8-CB-509 | options.2 | y = 1 − 3x | \(y = 1 - 3x\) |
+| 8-CB-509 | options.3 | y = 0x + 5 | \(y = 0x + 5\) |
+| 8-CB-509 | explanation | Hàm số bậc nhất có dạng y = ax + b với a ≠ 0; y = 1 − 3x có a = −3, b = 1. y = x^2 − 2 có x bậc hai; y = 2/x + 1 có biến ở mẫu; y = 0x + 5 có a = 0. | Hàm số bậc nhất có dạng \(y = ax + b\) với \(a \ne 0\); \(y = 1 - 3x\) có \(a = -3\), \(b = 1\). \(y = x^{2} - 2\) có \(x\) bậc hai; \(y = \frac{2}{x} + 1\) có biến ở mẫu; \(y = 0x + 5\) có \(a = 0\). |
+| 8-CB-510 | content | Đường thẳng y = −2x + 3 cắt trục tung tại điểm có tọa độ | Đường thẳng \(y = -2x + 3\) cắt trục tung tại điểm có tọa độ |
+| 8-CB-510 | explanation | Điểm trên trục tung có hoành độ x = 0, khi đó y = −2 · 0 + 3 = 3, tọa độ (0; 3). Điểm (1,5; 0) là giao điểm với trục hoành; (3; 0) là đảo thứ tự tọa độ. | Điểm trên trục tung có hoành độ \(x = 0\), khi đó \(y = -2 \cdot 0 + 3 = 3\), tọa độ (0; 3). Điểm (1,5; 0) là giao điểm với trục hoành; (3; 0) là đảo thứ tự tọa độ. |
+| 8-CB-511 | explanation | Tính được ∠C = 70°, ∠F = 60°. Các góc bằng nhau: A ↔ D, B ↔ F, C ↔ E nên ΔABC ∽ ΔDFE (g.g). Viết ΔABC ∽ ΔDEF là sai thứ tự đỉnh tương ứng. | Tính được ∠C = 70°, ∠F = 60°. Các góc bằng nhau: \(A\) ↔ \(D\), \(B\) ↔ \(F\), \(C\) ↔ \(E\) nên ΔABC ∽ ΔDFE (g.g). Viết ΔABC ∽ ΔDEF là sai thứ tự đỉnh tương ứng. |
+| 8-CB-512 | explanation | Mỗi mặt bên là tam giác có đáy là cạnh đáy, đường cao là trung đoạn d, nên S_xq = p · d với p là nửa chu vi đáy. Dùng chiều cao hình chóp thay cho trung đoạn là lỗi thường gặp. | Mỗi mặt bên là tam giác có đáy là cạnh đáy, đường cao là trung đoạn \(d\), nên \(S_{\text{xq}} = p \cdot d\) với \(p\) là nửa chu vi đáy. Dùng chiều cao hình chóp thay cho trung đoạn là lỗi thường gặp. |
+| 8-NC-501 | content | Cho a, b thỏa mãn a^3 − 3a^2 + 5a − 17 = 0 và b^3 − 3b^2 + 5b + 11 = 0. Giá trị của a + b là | Cho \(a\), \(b\) thỏa mãn \(a^{3} - 3a^{2} + 5a - 17 = 0\) và \(b^{3} - 3b^{2} + 5b + 11 = 0\). Giá trị của \(a + b\) là |
+| 8-NC-501 | explanation | Đặt a = x + 1, b = y + 1 thì x^3 + 2x = 14 và y^3 + 2y = −14. Cộng lại: (x + y)(x^2 − xy + y^2 + 2) = 0, mà x^2 − xy + y^2 + 2 > 0 nên x + y = 0, suy ra a + b = 2. | Đặt \(a = x + 1\), \(b = y + 1\) thì \(x^{3} + 2x = 14\) và \(y^{3} + 2y = -14\). Cộng lại: \((x + y)(x^{2} - xy + y^{2} + 2) = 0\), mà \(x^{2} - xy + y^{2} + 2 > 0\) nên \(x + y = 0\), suy ra \(a + b = 2\). |
+| 8-NC-502 | content | Phân tích đa thức x^2 − 6xy + 9y^2 + 3x − 9y thành nhân tử ta được | Phân tích đa thức \(x^{2} - 6xy + 9y^{2} + 3x - 9y\) thành nhân tử ta được |
+| 8-NC-502 | options.0 | (x − 3y)(x − 3y + 3) | \((x - 3y)(x - 3y + 3)\) |
+| 8-NC-502 | options.1 | (x − 3y)(x + 3y + 3) | \((x - 3y)(x + 3y + 3)\) |
+| 8-NC-502 | options.2 | (x − 3y)^2 + 3 | \((x - 3y)^{2} + 3\) |
+| 8-NC-502 | options.3 | (x + 3y)(x − 3y − 3) | \((x + 3y)(x - 3y - 3)\) |
+| 8-NC-502 | explanation | Nhóm: (x^2 − 6xy + 9y^2) + (3x − 9y) = (x − 3y)^2 + 3(x − 3y) = (x − 3y)(x − 3y + 3). Đáp án (x − 3y)^2 + 3 sai vì 3x − 9y = 3(x − 3y) chứ không bằng 3. | Nhóm: \((x^{2} - 6xy + 9y^{2}) + (3x - 9y) = (x - 3y)^{2} + 3(x - 3y) = (x - 3y)(x - 3y + 3)\). Đáp án \((x - 3y)^{2} + 3\) sai vì \(3x - 9y = 3(x - 3y)\) chứ không bằng 3. |
+| 8-NC-503 | content | Tập nghiệm của phương trình (x − 7)(x − 5)(x − 4)(x − 2) = 72 là | Tập nghiệm của phương trình \((x - 7)(x - 5)(x - 4)(x - 2) = 72\) là |
+| 8-NC-503 | explanation | (x − 7)(x − 2) = x^2 − 9x + 14; (x − 5)(x − 4) = x^2 − 9x + 20. Đặt t = x^2 − 9x + 17: t^2 − 9 = 72, t = ±9. t = 9 cho (x − 1)(x − 8) = 0; t = −9 cho x^2 − 9x + 26 = 0 vô nghiệm. Vậy S = {1; 8}. | \((x - 7)(x - 2) = x^{2} - 9x + 14\); \((x - 5)(x - 4) = x^{2} - 9x + 20\). Đặt \(t = x^{2} - 9x + 17\): \(t^{2} - 9 = 72\), \(t = \pm 9\). \(t = 9\) cho \((x - 1)(x - 8) = 0\); \(t = -9\) cho \(x^{2} - 9x + 26 = 0\) vô nghiệm. Vậy S = {1; 8}. |
+| 8-NC-504 | content | Cho d: y = (2 − m)x + 3m − 1 (m ≠ 2) và d': y = −x + 2. Giá trị của m để d cắt d' tại một điểm trên trục tung là | Cho \(d\): \(y = (2 - m)x\) + 3m − 1 (m ≠ 2) và d': \(y = -x + 2\). Giá trị của \(m\) để \(d\) cắt d' tại một điểm trên trục tung là |
+| 8-NC-504 | options.0 | m = 3 | \(m = 3\) |
+| 8-NC-504 | options.1 | m = 1 | \(m = 1\) |
+| 8-NC-504 | options.2 | m = −1 | \(m = -1\) |
+| 8-NC-504 | options.3 | m = 1/3 | \(m = \frac{1}{3}\) |
+| 8-NC-504 | explanation | d cắt d' tại một điểm trên trục tung khi hệ số góc khác nhau và tung độ gốc bằng nhau: 2 − m ≠ −1 và 3m − 1 = 2, suy ra m = 1 (thỏa m ≠ 3). Với m = 3 thì d song song với d'. | \(d\) cắt d' tại một điểm trên trục tung khi hệ số góc khác nhau và tung độ gốc bằng nhau: \(2 - m \ne -1\) và 3m − \(1 = 2\), suy ra \(m = 1\) (thỏa \(m \ne 3\)). Với \(m = 3\) thì \(d\) song song với d'. |
+| 8-NC-505 | options.0 | 1/10 | \(\frac{1}{10}\) |
+| 8-NC-505 | options.1 | 3/100 | \(\frac{3}{100}\) |
+| 8-NC-505 | options.2 | 33/100 | \(\frac{33}{100}\) |
+| 8-NC-505 | options.3 | 1/25 | \(\frac{1}{25}\) |
+| 8-NC-505 | explanation | Từ 1 đến 100 có 10 số chính phương (1, 4, 9, ..., 100); trong đó chia hết cho 3 có 9, 36, 81. Xác suất là 3/100. Đáp án 1/10 là xác suất rút được số chính phương; 33/100 là xác suất rút được số chia hết cho 3. | Từ 1 đến 100 có 10 số chính phương (1, 4, 9, ..., 100); trong đó chia hết cho 3 có 9, 36, 81. Xác suất là \(\frac{3}{100}\). Đáp án \(\frac{1}{10}\) là xác suất rút được số chính phương; \(\frac{33}{100}\) là xác suất rút được số chia hết cho 3. |
+| 8-NC-506 | content | Hình chữ nhật ABCD có AB = 6 cm, AD = 10 cm. Gấp theo nếp AF (F thuộc cạnh CD) để đỉnh D trùng với điểm E trên cạnh BC. Độ dài DF là | Hình chữ nhật ABCD có \(AB = 6\) cm, \(AD = 10\) cm. Gấp theo nếp AF (F thuộc cạnh CD) để đỉnh D trùng với điểm E trên cạnh BC. Độ dài DF là |
+| 8-NC-506 | options.2 | 8/3 cm | \(\frac{8}{3}\) cm |
+| 8-NC-506 | options.3 | 10/3 cm | \(\frac{10}{3}\) cm |
+| 8-NC-506 | explanation | AE = AD = 10 nên BE = √(10^2 − 6^2) = 8, EC = 2. Đặt DF = EF = x thì FC = 6 − x; trong ΔECF vuông tại C: x^2 = (6 − x)^2 + 2^2, suy ra 12x = 40, x = 10/3 cm. Đáp án 2 cm là độ dài EC. | \(AE = AD = 10\) nên \(BE = \sqrt{10^{2} - 6^{2}} = 8\), \(EC = 2\). Đặt \(DF = EF = x\) thì \(FC = 6 - x\); trong ΔECF vuông tại \(C\): \(x^{2} = (6 - x)^{2} + 2^{2}\), suy ra \(12x = 40\), \(x = \frac{10}{3}\) cm. Đáp án 2 cm là độ dài EC. |
+| 8-NC-507 | content | Tam giác ABC vuông tại A có AB = 3 cm, AC = 4 cm, AD là đường phân giác của góc A (D ∈ BC). Độ dài AD là | Tam giác ABC vuông tại \(A\) có \(AB = 3\) cm, \(AC = 4\) cm, AD là đường phân giác của góc \(A (D \in BC)\). Độ dài AD là |
+| 8-NC-507 | options.0 | 12√2/7 cm | \(\frac{12\sqrt{2}}{7}\) cm |
+| 8-NC-507 | options.1 | 12/7 cm | \(\frac{12}{7}\) cm |
+| 8-NC-507 | options.2 | 15/7 cm | \(\frac{15}{7}\) cm |
+| 8-NC-507 | options.3 | 5√2/2 cm | \(\frac{5\sqrt{2}}{2}\) cm |
+| 8-NC-507 | explanation | Kẻ DE ⊥ AB, DF ⊥ AC thì AEDF là hình vuông cạnh a. Vì DE // AC: a/4 = BD/BC = 3/7 (tính chất phân giác) nên a = 12/7. Vậy AD = a√2 = 12√2/7 cm. Đáp án 12/7 cm là cạnh hình vuông; 15/7 cm là BD. | Kẻ DE ⊥ AB, DF ⊥ AC thì AEDF là hình vuông cạnh \(a\). Vì DE // AC: \(\frac{a}{4} = \frac{BD}{BC} = \frac{3}{7}\) (tính chất phân giác) nên \(a = \frac{12}{7}\). Vậy \(AD = a\sqrt{2} = \frac{12\sqrt{2}}{7}\) cm. Đáp án \(\frac{12}{7}\) cm là cạnh hình vuông; \(\frac{15}{7}\) cm là BD. |
+| 8-NC-508 | explanation | Thể tích khối đá: (1/3) · 20^2 · 30 = 4 000 cm³. Thể tích nước: 50 · 40 · 50 − 4 000 = 96 000 cm³. Mực nước: 96 000 : 2 000 = 48 cm. Đáp án 44 cm do quên nhân 1/3 khi tính thể tích hình chóp. | Thể tích khối đá: \((\frac{1}{3}) \cdot 20^{2} \cdot 30 = 4\,000\) cm³. Thể tích nước: \(50 \cdot 40 \cdot 50 - 4\,000 = 96\,000\) cm³. Mực nước: \(96\,000 : 2\,000 = 48\) cm. Đáp án 44 cm do quên nhân \(\frac{1}{3}\) khi tính thể tích hình chóp. |
+| 8-NC-525 | explanation | n(Al) = 0,3 mol; n(O₂) = 3,7185 : 24,79 = 0,15 mol. 0,3 mol Al cần 0,225 mol O₂ > 0,15 nên O₂ hết, Al dư. n(Al₂O₃) = 0,15 . 2/3 = 0,1 mol ⇒ 10,2 g. Đáp án 15,3 g là tính theo Al (chất dư). | n(Al) = 0,3 mol; n(O₂) = \(3{,}7185 : 24{,}79 = 0{,}15\) mol. 0,3 mol Al cần 0,225 mol O₂ > 0,15 nên O₂ hết, Al dư. n(Al₂O₃) = \(0{,}15 \cdot \frac{2}{3} = 0{,}1\) mol ⇒ 10,2 g. Đáp án 15,3 g là tính theo Al (chất dư). |
+| 8-NC-526 | explanation | n(CO₂) = 4,958 : 24,79 = 0,2 mol = n(CaCO₃); m = 0,2 . 100 = 20 g. Đáp án 14,8 g là khối lượng Ca(OH)₂ phản ứng (0,2 . 74), không phải kết tủa. | n(CO₂) = \(4{,}958 : 24{,}79 = 0{,}2\) mol = n(CaCO₃); \(m = 0{,}2 \cdot 100 = 20\) g. Đáp án 14,8 g là khối lượng Ca(OH)₂ phản ứng \((0{,}2 \cdot 74)\), không phải kết tủa. |
+| 8-NC-527 | explanation | n(Mg) = 0,2 mol = n(H₂SO₄) ⇒ m(H₂SO₄) = 0,2 . 98 = 19,6 g; m(dd) = 19,6 . 100 : 9,8 = 200 g. Đáp án 19,6 g mới chỉ là khối lượng chất tan. | n(Mg) = 0,2 mol = n(H₂SO₄) ⇒ m(H₂SO₄) = \(0{,}2 \cdot 98 = 19{,}6\) g; m(dd) = \(19{,}6 \cdot 100 : 9{,}8 = 200\) g. Đáp án 19,6 g mới chỉ là khối lượng chất tan. |
+| 8-NC-528 | explanation | F_A = 3,9 − 3,4 = 0,5 N ⇒ V = 0,5 : 10 000 = 5 . 10^(−5) m³. m = 0,39 kg ⇒ D = 0,39 : (5 . 10^(−5)) = 7 800 kg/m³. Sai thường gặp là lấy P chia V mà quên đổi P ra khối lượng. | \(F_A = 3{,}9 - 3{,}4 = 0{,}5\) N ⇒ \(V = 0{,}5 : 10\,000 = 5 \cdot 10^{-5}\) m³. \(m = 0{,}39\) kg ⇒ \(D = 0{,}39 : (5 \cdot 10^{-5}) = 7\,800\) kg/m³. Sai thường gặp là lấy P chia V mà quên đổi P ra khối lượng. |
+| 8-NC-529 | content | Hai quả cầu đặc cùng kích thước, một bằng đồng (D = 8 900 kg/m³), một bằng sắt (D = 7 800 kg/m³), treo ở hai đầu A, B của đòn bẩy với OA = OB. Đòn bẩy sẽ | Hai quả cầu đặc cùng kích thước, một bằng đồng (\(D = 8\,900\) kg/m³), một bằng sắt (\(D = 7\,800\) kg/m³), treo ở hai đầu A, B của đòn bẩy với OA = OB. Đòn bẩy sẽ |
 | 9-CB-101 | content | Điều kiện xác định của biểu thức √(x - 3) là gì? | Điều kiện xác định của biểu thức \(\sqrt{x - 3}\) là gì? |
 | 9-CB-101 | options.0 | x ≥ 3 | \(x \ge 3\) |
 | 9-CB-101 | options.1 | x > 3 | \(x > 3\) |
@@ -1049,7 +1245,7 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 9-NC-312 | options.1 | 5√3 cm | \(5\sqrt{3}\) cm |
 | 9-NC-312 | options.3 | 10√3 cm | \(10\sqrt{3}\) cm |
 | 9-NC-312 | explanation | MO là phân giác góc AMB nên góc AMO = 30°. Tam giác OAM vuông tại A: OM = OA/sin 30° = 10 cm. Đáp án 5√3 cm là độ dài tiếp tuyến MA. | MO là phân giác góc AMB nên góc \(AMO = 30^\circ\). Tam giác OAM vuông tại \(A\): \(OM = \frac{OA}{\sin} 30^\circ = 10\) cm. Đáp án \(5\sqrt{3}\) cm là độ dài tiếp tuyến MA. |
-| 9-NC-313 | explanation | r = 0,6 m; V = π r^2 h ≈ 3,14 . 0,36 . 1,5 ≈ 1,696 m³ ≈ 1 696 lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính. | \(r = 0{,}6\) m; \(V = \pi r^{2} h \approx 3{,}14 \cdot 0{,}36 \cdot 1{,}5 \approx 1{,}696 m^3 \approx 1\,696\) lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính. |
+| 9-NC-313 | explanation | r = 0,6 m; V = π r^2 h ≈ 3,14 . 0,36 . 1,5 ≈ 1,696 m³ ≈ 1 696 lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính. | \(r = 0{,}6\) m; \(V = \pi r^{2} h \approx 3{,}14 \cdot 0{,}36 \cdot 1{,}5 \approx 1{,}696\) m³ ≈ 1 696 lít. Đáp án 6 782 lít do lấy nhầm đường kính 1,2 m làm bán kính. |
 | 9-NC-314 | options.0 | 3/8 | \(\frac{3}{8}\) |
 | 9-NC-314 | options.1 | 1/8 | \(\frac{1}{8}\) |
 | 9-NC-314 | options.2 | 7/8 | \(\frac{7}{8}\) |
@@ -1064,9 +1260,9 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 9-NC-317 | explanation | R₂₃ = 6.12/18 = 4 Ω, R = 8 Ω, I = 12/8 = 1,5 A. U₂₃ = 1,5 . 4 = 6 V nên I₂ = 6/6 = 1 A. Đáp án 1,5 A là dòng mạch chính, chưa chia cho hai nhánh. | R₂₃ = \(\frac{6 \cdot 12}{18} = 4\) Ω, R = 8 Ω, I = 12/8 = 1,5 A. U₂₃ = \(1{,}5 \cdot 4 = 6\) V nên I₂ = \(\frac{6}{6} = 1\) A. Đáp án 1,5 A là dòng mạch chính, chưa chia cho hai nhánh. |
 | 9-NC-318 | explanation | A = P.t = 1 kW . 2 h . 30 = 60 kWh. Tiền = 60 . 2 000 = 120 000 đồng. Đáp án 60 000 đồng là quên rằng mỗi ngày dùng 2 giờ (chỉ tính 1 giờ/ngày). | \(A = P \cdot t = 1 kW \cdot 2\) h . \(30 = 60\) kWh. Tiền = \(60 \cdot 2\,000 = 120\,000\) đồng. Đáp án 60 000 đồng là quên rằng mỗi ngày dùng 2 giờ (chỉ tính 1 giờ/ngày). |
 | 9-NC-319 | content | Dây nikelin dài 10 m, tiết diện 0,2 mm², điện trở suất 0,4 . 10^(−6) Ω.m. Điện trở của dây là | Dây nikelin dài 10 m, tiết diện 0,2 mm², điện trở suất \(0{,}4 \cdot 10^{-6}\) Ω.m. Điện trở của dây là |
-| 9-NC-319 | explanation | R = ρl/S = 0,4 . 10^(−6) . 10 / (0,2 . 10^(−6)) = 20 Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = 10^(−6) m²) nên ra kết quả lệch bậc. | R = ρl/S = \(0{,}4 \cdot 10^{-6} \cdot 10\) / \((0{,}2 \cdot 10^{-6}) = 20\) Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = \(10^{-6} m^2\)) nên ra kết quả lệch bậc. |
+| 9-NC-319 | explanation | R = ρl/S = 0,4 . 10^(−6) . 10 / (0,2 . 10^(−6)) = 20 Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = 10^(−6) m²) nên ra kết quả lệch bậc. | R = ρl/S = \(0{,}4 \cdot 10^{-6} \cdot 10\) / \((0{,}2 \cdot 10^{-6}) = 20\) Ω. Lỗi hay gặp là không đổi mm² sang m² (1 mm² = \(10^{-6}\) m²) nên ra kết quả lệch bậc. |
 | 9-NC-320 | explanation | 1/d' = 1/12 − 1/36 = 1/18 ⇒ d' = 18 cm. h' = h.d'/d = 4 . 18/36 = 2 cm (ảnh thật, ngược chiều). Đáp án 1,33 cm là lấy h.f/d. | \(\frac{1}{d'} = \frac{1}{12} - \frac{1}{36} = \frac{1}{18} \Rightarrow d' = 18\) cm. \(h' = \frac{h \cdot d'}{d} = 4 \cdot \frac{18}{36} = 2\) cm (ảnh thật, ngược chiều). Đáp án 1,33 cm là lấy \(\frac{h \cdot f}{d}\). |
-| 9-NC-321 | content | Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy g = 10 m/s². Độ cao cực đại vật đạt được là | Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy \(g = 10 \frac{m}{s}^2\). Độ cao cực đại vật đạt được là |
+| 9-NC-321 | content | Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy g = 10 m/s². Độ cao cực đại vật đạt được là | Ném vật 0,5 kg thẳng đứng lên từ mặt đất với tốc độ 10 m/s, bỏ qua sức cản, lấy \(g = 10\) m/s². Độ cao cực đại vật đạt được là |
 | 9-NC-321 | explanation | Cơ năng bảo toàn: ½mv^2 = mgh ⇒ h = v^2/(2g) = 100/20 = 5 m, không phụ thuộc khối lượng. Đáp án 10 m là quên hệ số ½ của động năng. | Cơ năng bảo toàn: ½mv^2 = \(mgh \Rightarrow h = \frac{v^{2}}{2g} = \frac{100}{20} = 5\) m, không phụ thuộc khối lượng. Đáp án 10 m là quên hệ số ½ của động năng. |
 | 9-NC-322 | explanation | A = P.h = 9 000 . 8 = 72 000 J; t = 60 s nên P = 72 000/60 = 1 200 W. Đáp án 72 000 W là quên chia thời gian (đó là công tính bằng J). | \(A = P \cdot h = 9\,000 \cdot 8 = 72\,000\) J; \(t = 60\) s nên \(P = 72 \frac{000}{60} = 1\,200\) W. Đáp án 72 000 W là quên chia thời gian (đó là công tính bằng J). |
 | 9-NC-323 | explanation | Mg + H₂SO₄ → MgSO₄ + H₂. n(Mg) = 4,8 : 24 = 0,2 mol = n(H₂), V = 0,2 · 24,79 = 4,958 L. Đáp số 4,48 L là dùng 22,4 L/mol theo quy ước cũ (điều kiện tiêu chuẩn). | Mg + H₂SO₄ → MgSO₄ + H₂. n(Mg) = \(4{,}8 : 24 = 0{,}2\) mol = n(H₂), V = 0,2 · 24,79 = 4,958 L. Đáp số 4,48 L là dùng 22,4 L/mol theo quy ước cũ (điều kiện tiêu chuẩn). |
@@ -1086,3 +1282,96 @@ Sinh bởi `node scripts/math-format.mjs`. 1082 trường (Toán, KHTN). Cột p
 | 9-NC-331 | explanation | Mỗi cặp Aa × Aa cho 3/4 trội, nên tỉ lệ trội cả hai là 3/4 . 3/4 = 9/16. 3/16 là tỉ lệ trội một tính trạng, lặn tính trạng kia. | Mỗi cặp Aa × Aa cho \(\frac{3}{4}\) trội, nên tỉ lệ trội cả hai là \(\frac{3}{4} \cdot \frac{3}{4} = \frac{9}{16}\). \(\frac{3}{16}\) là tỉ lệ trội một tính trạng, lặn tính trạng kia. |
 | 9-NC-332 | content | Ở người (2n = 46), một tế bào đang ở kì sau của nguyên phân có bao nhiêu NST? | Ở người \((2n = 46)\), một tế bào đang ở kì sau của nguyên phân có bao nhiêu NST? |
 | 9-NC-332 | explanation | Ở kì sau, mỗi NST kép tách thành hai NST đơn đi về hai cực, trong tế bào có 4n = 92 NST đơn. 46 NST kép là trạng thái ở kì giữa. | Ở kì sau, mỗi NST kép tách thành hai NST đơn đi về hai cực, trong tế bào có \(4n = 92\) NST đơn. 46 NST kép là trạng thái ở kì giữa. |
+| 9-CB-501 | content | Với a < 0, rút gọn biểu thức √(36a^2) + 5a ta được | Với \(a < 0\), rút gọn biểu thức \(\sqrt{36a^{2}} + 5a\) ta được |
+| 9-CB-501 | options.1 | 11a | \(11a\) |
+| 9-CB-501 | options.2 | a | \(a\) |
+| 9-CB-501 | options.3 | −11a | \(-11a\) |
+| 9-CB-501 | explanation | √(36a^2) = \|6a\| = −6a vì a < 0. Do đó −6a + 5a = −a. Đáp án 11a do bỏ dấu giá trị tuyệt đối, coi √(36a^2) = 6a. | \(\sqrt{36a^{2}} = \|6a\| = -6a\) vì \(a < 0\). Do đó \(-6a + 5a = -a\). Đáp án \(11a do\) bỏ dấu giá trị tuyệt đối, \(coi \sqrt{36a^{2}} = 6a\). |
+| 9-CB-502 | content | Giá trị của biểu thức 2√20 − 3√45 + 4√80 là | Giá trị của biểu thức \(2\sqrt{20} - 3\sqrt{45} + 4\sqrt{80}\) là |
+| 9-CB-502 | options.0 | 9√5 | \(9\sqrt{5}\) |
+| 9-CB-502 | options.1 | 11√5 | \(11\sqrt{5}\) |
+| 9-CB-502 | options.2 | 13√5 | \(13\sqrt{5}\) |
+| 9-CB-502 | options.3 | 29√5 | \(29\sqrt{5}\) |
+| 9-CB-502 | explanation | Đưa thừa số ra ngoài dấu căn: 2√20 = 4√5; 3√45 = 9√5; 4√80 = 16√5. Biểu thức bằng (4 − 9 + 16)√5 = 11√5. Đáp án 29√5 do cộng cả hạng tử bị trừ. | Đưa thừa số ra ngoài dấu căn: \(2\sqrt{20} = 4\sqrt{5}\); \(3\sqrt{45} = 9\sqrt{5}\); \(4\sqrt{80} = 16\sqrt{5}\). Biểu thức bằng \((4 - 9 + 16)\sqrt{5} = 11\sqrt{5}\). Đáp án \(29\sqrt{5} do\) cộng cả hạng tử bị trừ. |
+| 9-CB-503 | options.0 | x + y = 5 | \(x + y = 5\) |
+| 9-CB-503 | options.1 | x − 2y = 1 | \(x - 2y = 1\) |
+| 9-CB-503 | options.2 | 2x + 3y = 0 | \(2x + 3y = 0\) |
+| 9-CB-503 | options.3 | 3x + y = 9 | \(3x + y = 9\) |
+| 9-CB-503 | explanation | Thay x = 3, y = −2: 2 · 3 + 3 · (−2) = 0, đúng. Các phương án khác: 3 + (−2) = 1 ≠ 5; 3 − 2 · (−2) = 7 ≠ 1; 3 · 3 + (−2) = 7 ≠ 9. | Thay \(x = 3\), \(y = -2\): \(2 \cdot 3 + 3 \cdot (-2) = 0\), đúng. Các phương án khác: \(3 + (-2) = 1 \ne 5\); \(3 - 2 \cdot (-2) = 7 \ne 1\); \(3 \cdot 3 + (-2) = 7 \ne 9\). |
+| 9-CB-504 | content | Hệ phương trình x − 2y = 3 và −2x + 4y = 1 có bao nhiêu nghiệm? | Hệ phương trình \(x - 2y = 3\) và \(-2x + 4y = 1\) có bao nhiêu nghiệm? |
+| 9-CB-504 | explanation | Nhân phương trình đầu với −2 được −2x + 4y = −6, mâu thuẫn với −2x + 4y = 1. Hai đường thẳng song song nên hệ vô nghiệm. Chọn 'vô số nghiệm' là chỉ để ý các hệ số của x, y tỉ lệ mà quên so sánh hệ số tự do. | Nhân phương trình đầu với −2 được \(-2x + 4y = -6\), mâu thuẫn với \(-2x + 4y = 1\). Hai đường thẳng song song nên hệ vô nghiệm. Chọn 'vô số nghiệm' là chỉ để ý các hệ số của \(x\), \(y\) tỉ lệ mà quên so sánh hệ số tự do. |
+| 9-CB-505 | options.3 | 32π/3 cm² | \(\frac{32\pi}{3}\) cm² |
+| 9-CB-505 | explanation | Diện tích mặt cầu S = 4πR^2 = 4π · 2^2 = 16π cm². Đáp án 32π/3 là số đo thể tích hình cầu (4/3)πR^3; 8π do dùng nhầm 2πR^2. | Diện tích mặt cầu \(S = 4\pi R^{2} = 4\pi \cdot 2^{2} = 16\pi\) cm². Đáp án \(\frac{32\pi}{3}\) là số đo thể tích hình cầu \((\frac{4}{3})\pi R^{3}\); 8π do dùng nhầm \(2\pi R^{2}\). |
+| 9-CB-506 | content | Nghiệm của phương trình (x + 1)/(x − 2) − 1 = 24/((x + 3)(x − 2)) là | Nghiệm của phương trình \(\frac{x + 1}{x - 2} - 1 = \frac{24}{(x + 3)(x - 2)}\) là |
+| 9-CB-506 | options.0 | x = 2 | \(x = 2\) |
+| 9-CB-506 | options.1 | x = −3 | \(x = -3\) |
+| 9-CB-506 | options.2 | x = 5 | \(x = 5\) |
+| 9-CB-506 | options.3 | x = −5 | \(x = -5\) |
+| 9-CB-506 | explanation | ĐKXĐ: x ≠ 2, x ≠ −3. Quy đồng và khử mẫu: (x + 1)(x + 3) − (x + 3)(x − 2) = 24 ⇔ 3(x + 3) = 24 ⇔ x = 5 (thỏa mãn). x = 2 và x = −3 làm mẫu bằng 0 nên không thể là nghiệm. | ĐKXĐ: \(x \ne 2\), \(x \ne -3\). Quy đồng và khử mẫu: \((x + 1)(x + 3) - (x + 3)(x - 2) = 24 \Leftrightarrow 3(x + 3) = 24 \Leftrightarrow x = 5\) (thỏa mãn). \(x = 2\) và \(x = -3\) làm mẫu bằng 0 nên không thể là nghiệm. |
+| 9-CB-507 | content | Tam giác ABC vuông tại A có AB = (2/3)BC. Giá trị của cot C là | Tam giác ABC vuông tại \(A\) có \(AB = (\frac{2}{3})BC\). Giá trị của cot C là |
+| 9-CB-507 | options.0 | 2/3 | \(\frac{2}{3}\) |
+| 9-CB-507 | options.1 | 2√5/5 | \(\frac{2\sqrt{5}}{5}\) |
+| 9-CB-507 | options.2 | √5/3 | \(\frac{\sqrt{5}}{3}\) |
+| 9-CB-507 | options.3 | √5/2 | \(\frac{\sqrt{5}}{2}\) |
+| 9-CB-507 | explanation | Đặt BC = 3k thì AB = 2k, AC = √(9k^2 − 4k^2) = k√5. Với góc C, AC là cạnh kề, AB là cạnh đối: cot C = AC/AB = √5/2. Đáp án 2√5/5 là tan C; 2/3 là sin C; √5/3 là cos C. | Đặt \(BC = 3k\) thì \(AB = 2k\), \(AC = \sqrt{9k^{2} - 4k^{2}} = k\sqrt{5}\). Với góc \(C\), AC là cạnh kề, AB là cạnh đối: \(\cot C = \frac{AC}{AB} = \frac{\sqrt{5}}{2}\). Đáp án \(\frac{2\sqrt{5}}{5}\) là tan C; \(\frac{2}{3}\) là sin C; \(\frac{\sqrt{5}}{3}\) là cos C. |
+| 9-CB-508 | content | Tam giác ABC vuông tại A có AB = 6 cm, ∠ABC = 60°. Độ dài cạnh BC là | Tam giác ABC vuông tại \(A\) có \(AB = 6\) cm, ∠ABC = 60°. Độ dài cạnh BC là |
+| 9-CB-508 | options.2 | 6√3 cm | \(6\sqrt{3}\) cm |
+| 9-CB-508 | options.3 | 4√3 cm | \(4\sqrt{3}\) cm |
+| 9-CB-508 | explanation | AB là cạnh kề góc B: AB = BC · cos B nên BC = 6 : cos 60° = 6 : (1/2) = 12 cm. Đáp án 3 cm do nhân với cos 60°; 6√3 cm là độ dài AC; 4√3 cm do dùng nhầm sin 60°. | AB là cạnh kề góc \(B\): \(AB = BC \cdot \cos B\) nên \(BC = 6 : \cos 60^\circ = 6 : (\frac{1}{2}) = 12\) cm. Đáp án 3 cm do nhân với cos 60°; \(6\sqrt{3}\) cm là độ dài AC; \(4\sqrt{3}\) cm do dùng nhầm sin 60°. |
+| 9-CB-509 | content | Hai đường tròn (O; 3 cm) và (O'; 5 cm) có OO' = 2 cm. Vị trí tương đối của hai đường tròn là | Hai đường tròn (\(O\); 3 cm) và (O'; 5 cm) có \(OO' = 2\) cm. Vị trí tương đối của hai đường tròn là |
+| 9-CB-509 | explanation | OO' = 2 cm = 5 − 3 = R − r nên hai đường tròn tiếp xúc trong. Tiếp xúc ngoài cần OO' = R + r = 8 cm; cắt nhau cần 2 < OO' < 8. | \(OO' = 2\) cm = \(5 - 3 = R - r\) nên hai đường tròn tiếp xúc trong. Tiếp xúc ngoài cần \(OO' = R + r = 8\) cm; cắt nhau cần \(2 < OO' < 8\). |
+| 9-CB-510 | options.0 | x^2 − 5x − 14 = 0 | \(x^{2} - 5x - 14 = 0\) |
+| 9-CB-510 | options.1 | x^2 + 5x + 14 = 0 | \(x^{2} + 5x + 14 = 0\) |
+| 9-CB-510 | options.2 | x^2 − 5x + 14 = 0 | \(x^{2} - 5x + 14 = 0\) |
+| 9-CB-510 | options.3 | x^2 + 5x − 14 = 0 | \(x^{2} + 5x - 14 = 0\) |
+| 9-CB-510 | explanation | Hai số có tổng S, tích P là nghiệm của x^2 − Sx + P = 0, tức x^2 + 5x − 14 = 0 (hai số là 2 và −7). Đáp án x^2 − 5x − 14 = 0 do quên đổi dấu S. | Hai số có tổng \(S\), tích \(P\) là nghiệm của \(x^{2} - Sx + P = 0\), tức x^2 + 5x − 14 = 0 (hai số là 2 và −7). Đáp án \(x^{2} - 5x - 14 = 0 do\) quên đổi dấu \(S\). |
+| 9-CB-511 | explanation | Mỗi lần gieo có 6 kết quả nên có 6 · 6 = 36 cặp kết quả (i; j). Đáp án 12 do cộng 6 + 6; đáp án 21 do đếm các cặp không phân biệt thứ tự gieo. | Mỗi lần gieo có 6 kết quả nên có \(6 \cdot 6 = 36\) cặp kết quả (\(i\); \(j\)). Đáp án 12 do cộng \(6 + 6\); đáp án 21 do đếm các cặp không phân biệt thứ tự gieo. |
+| 9-CB-512 | content | Đường tròn nội tiếp một tam giác đều có bán kính √3 cm. Độ dài cạnh tam giác đều đó là | Đường tròn nội tiếp một tam giác đều có bán kính \(\sqrt{3}\) cm. Độ dài cạnh tam giác đều đó là |
+| 9-CB-512 | options.2 | 2√3 cm | \(2\sqrt{3}\) cm |
+| 9-CB-512 | options.3 | 3√3 cm | \(3\sqrt{3}\) cm |
+| 9-CB-512 | explanation | Bán kính đường tròn nội tiếp tam giác đều cạnh a là r = a√3/6, nên a = 6r/√3 = 6 cm. Đáp án 3 cm do dùng nhầm công thức bán kính đường tròn ngoại tiếp R = a√3/3. | Bán kính đường tròn nội tiếp tam giác đều cạnh \(a\) là \(r = \frac{a\sqrt{3}}{6}\), nên \(a = \frac{6r}{\sqrt{3}} = 6\) cm. Đáp án 3 cm do dùng nhầm công thức bán kính đường tròn ngoại tiếp \(R = \frac{a\sqrt{3}}{3}\). |
+| 9-CB-537 | explanation | Công suất cho biết công thực hiện được trong một đơn vị thời gian, tức là tốc độ thực hiện công: P = A/t. Máy có công suất lớn thực hiện cùng một công trong thời gian ngắn hơn. | Công suất cho biết công thực hiện được trong một đơn vị thời gian, tức là tốc độ thực hiện công: \(P = \frac{A}{t}\). Máy có công suất lớn thực hiện cùng một công trong thời gian ngắn hơn. |
+| 9-CB-545 | explanation | Hội chứng Turner gặp ở nữ, chỉ có một NST giới tính X (XO, 2n = 45). XXY là hội chứng Klinefelter ở nam; XXX là hội chứng 3X. | Hội chứng Turner gặp ở nữ, chỉ có một NST giới tính X (XO, \(2n = 45\)). XXY là hội chứng Klinefelter ở nam; XXX là hội chứng \(3\mathrm{X}\). |
+| 9-CB-548 | content | Kết quả của quá trình giảm phân từ một tế bào mẹ (2n) là tạo ra | Kết quả của quá trình giảm phân từ một tế bào mẹ \((2n)\) là tạo ra |
+| 9-CB-548 | options.0 | 2 tế bào con, mỗi tế bào có bộ NST 2n | 2 tế bào con, mỗi tế bào có bộ NST \(2n\) |
+| 9-CB-548 | options.1 | 4 tế bào con, mỗi tế bào có bộ NST 2n | 4 tế bào con, mỗi tế bào có bộ NST \(2n\) |
+| 9-CB-548 | explanation | Giảm phân gồm hai lần phân bào liên tiếp nhưng NST chỉ nhân đôi một lần, tạo 4 tế bào con có bộ NST giảm một nửa (n). 2 tế bào con 2n là kết quả của nguyên phân. | Giảm phân gồm hai lần phân bào liên tiếp nhưng NST chỉ nhân đôi một lần, tạo 4 tế bào con có bộ NST giảm một nửa (n). 2 tế bào con \(2n\) là kết quả của nguyên phân. |
+| 9-NC-501 | content | Giá trị của biểu thức √((2 − 3√2)^2) − √(6 − 4√2) là | Giá trị của biểu thức \(\sqrt{(2 - 3\sqrt{2})^{2}} - \sqrt{6 - 4\sqrt{2}}\) là |
+| 9-NC-501 | options.0 | −2√2 | \(-2\sqrt{2}\) |
+| 9-NC-501 | options.1 | 4 − 2√2 | \(4 - 2\sqrt{2}\) |
+| 9-NC-501 | options.2 | 4√2 − 4 | \(4\sqrt{2} - 4\) |
+| 9-NC-501 | options.3 | 4√2 | \(4\sqrt{2}\) |
+| 9-NC-501 | explanation | Vì 3√2 > 2 nên √((2 − 3√2)^2) = 3√2 − 2. Lại có 6 − 4√2 = (2 − √2)^2 nên √(6 − 4√2) = 2 − √2. Hiệu: 3√2 − 2 − 2 + √2 = 4√2 − 4. Đáp án −2√2 do quên lấy giá trị tuyệt đối. | Vì \(3\sqrt{2} > 2\) nên \(\sqrt{(2 - 3\sqrt{2})^{2}} = 3\sqrt{2} - 2\). Lại có \(6 - 4\sqrt{2} = (2 - \sqrt{2})^{2}\) nên \(\sqrt{6 - 4\sqrt{2}} = 2 - \sqrt{2}\). Hiệu: \(3\sqrt{2} - 2 - 2 + \sqrt{2} = 4\sqrt{2} - 4\). Đáp án \(-2\sqrt{2} do\) quên lấy giá trị tuyệt đối. |
+| 9-NC-502 | content | Một vật lăn xuống con dốc dài 72 m; quãng đường y (m) sau x giây là y = ax^2. Sau 3 giây đầu vật lăn được 4,5 m. Thời gian vật lăn hết dốc là | Một vật lăn xuống con dốc dài 72 m; quãng đường y (m) sau x giây là \(y = ax^{2}\). Sau 3 giây đầu vật lăn được 4,5 m. Thời gian vật lăn hết dốc là |
+| 9-NC-502 | explanation | Thay x = 3, y = 4,5: 9a = 4,5 nên a = 0,5. Khi y = 72: 0,5x^2 = 72, x^2 = 144, x = 12 (x > 0). Đáp án 144 giây do quên khai căn; 16 giây do coi vật lăn đều (72 : 4,5). | Thay \(x = 3\), \(y = 4{,}5\): \(9a = 4{,}5\) nên \(a = 0{,}5\). Khi \(y = 72\): \(0{,}5x^{2} = 72\), \(x^{2} = 144\), \(x = 12 (x > 0)\). Đáp án 144 giây do quên khai căn; 16 giây do coi vật lăn đều \((72 : 4{,}5)\). |
+| 9-NC-503 | explanation | Gọi giá vở là x, giá bút là y (đồng): 4x + 3y = 41 000 và 2x + 5y = 31 000. Nhân phương trình hai với 2 rồi trừ: 7y = 21 000, y = 3 000; suy ra x = 8 000. Đáp án 3 000 đồng là giá một cây bút. | Gọi giá vở là \(x\), giá bút là \(y\) (đồng): \(4x + 3y = 41\,000\) và \(2x + 5y = 31\,000\). Nhân phương trình hai với 2 rồi trừ: \(7y = 21\,000\), \(y = 3\,000\); suy ra \(x = 8\,000\). Đáp án 3 000 đồng là giá một cây bút. |
+| 9-NC-504 | content | Cho phương trình x^2 − 2(m + 1)x + m^2 + 2 = 0. Giá trị của m để phương trình có hai nghiệm x₁, x₂ thỏa mãn x₁x₂ − 2(x₁ + x₂) = 3 là | Cho phương trình \(x^{2} - 2(m + 1)x + m^{2} + 2 = 0\). Giá trị của \(m\) để phương trình có hai nghiệm \(x_1\), \(x_2\) thỏa mãn \(x_1x_2 - 2(x_1 + x_2) = 3\) là |
+| 9-NC-504 | options.0 | m = −1 | \(m = -1\) |
+| 9-NC-504 | options.1 | m = 5 | \(m = 5\) |
+| 9-NC-504 | options.2 | m = 5 hoặc m = −1 | \(m = 5\) hoặc \(m = -1\) |
+| 9-NC-504 | options.3 | m = 1 | \(m = 1\) |
+| 9-NC-504 | explanation | Δ' = (m + 1)^2 − (m^2 + 2) = 2m − 1 ≥ 0 ⇔ m ≥ 1/2. Vi-ét: x₁ + x₂ = 2(m + 1), x₁x₂ = m^2 + 2. Điều kiện thành m^2 − 4m − 5 = 0 ⇔ m = 5 hoặc m = −1. Chỉ m = 5 thỏa m ≥ 1/2. | \(\Delta ' = (m + 1)^{2} - (m^{2} + 2)\) = 2m − \(1 \ge 0 \Leftrightarrow m \ge \frac{1}{2}\). Vi-ét: \(x_1 + x_2 = 2(m + 1)\), \(x_1x_2 = m^{2} + 2\). Điều kiện thành \(m^{2}\) − 4m − \(5 = 0 \Leftrightarrow m = 5\) hoặc \(m = -1\). Chỉ \(m = 5\) thỏa \(m \ge \frac{1}{2}\). |
+| 9-NC-505 | content | Tam giác ABC nội tiếp đường tròn (O; R) có ∠BAC = 60° và BC = 6 cm. Bán kính R bằng | Tam giác ABC nội tiếp đường tròn (\(O\); \(R\)) có ∠BAC = 60° và \(BC = 6\) cm. Bán kính \(R\) bằng |
+| 9-NC-505 | options.1 | 2√3 cm | \(2\sqrt{3}\) cm |
+| 9-NC-505 | options.3 | 3√3 cm | \(3\sqrt{3}\) cm |
+| 9-NC-505 | explanation | Góc ở tâm ∠BOC = 2∠BAC = 120°. Tam giác cân OBC có OB = OC = R, góc ở đỉnh 120° nên BC = R√3. Vậy R = 6 : √3 = 2√3 cm. Đáp án 3 cm do coi BC là đường kính. | Góc ở tâm ∠BOC = 2∠BAC = 120°. Tam giác cân OBC có \(OB = OC = R\), góc ở đỉnh 120° nên \(BC = R\sqrt{3}\). Vậy \(R = 6 : \sqrt{3} = 2\sqrt{3}\) cm. Đáp án 3 cm do coi BC là đường kính. |
+| 9-NC-506 | explanation | S_xq = πrl ⇒ r = 60π : (10π) = 6 cm; chiều cao h = √(10^2 − 6^2) = 8 cm. V = (1/3)πr^2h = (1/3)π · 36 · 8 = 96π cm³. Đáp án 288π cm³ do quên nhân 1/3. | \(S_{\text{xq}} = \pi rl \Rightarrow r = 60\pi : (10\pi ) = 6\) cm; chiều cao \(h = \sqrt{10^{2} - 6^{2}} = 8\) cm. \(V = (\frac{1}{3})\pi r^{2}h = (\frac{1}{3})\pi \cdot 36 \cdot 8 = 96\pi\) cm³. Đáp án 288π cm³ do quên nhân \(\frac{1}{3}\). |
+| 9-NC-507 | content | Túi A có 3 quả bóng ghi số 4; 5; 6, túi B có 3 quả bóng ghi số 1; 2; 3. Lấy ngẫu nhiên từ mỗi túi 1 quả. Xác suất để hai số lấy được chênh nhau đúng 3 đơn vị là | Túi \(A\) có 3 quả bóng ghi số 4; 5; 6, túi \(B\) có 3 quả bóng ghi số 1; 2; 3. Lấy ngẫu nhiên từ mỗi túi 1 quả. Xác suất để hai số lấy được chênh nhau đúng 3 đơn vị là |
+| 9-NC-507 | options.0 | 1/3 | \(\frac{1}{3}\) |
+| 9-NC-507 | options.1 | 1/2 | \(\frac{1}{2}\) |
+| 9-NC-507 | options.2 | 1/9 | \(\frac{1}{9}\) |
+| 9-NC-507 | options.3 | 2/3 | \(\frac{2}{3}\) |
+| 9-NC-507 | explanation | Không gian mẫu có 3 · 3 = 9 kết quả. Các kết quả thuận lợi: (4; 1), (5; 2), (6; 3). Xác suất 3/9 = 1/3. Đáp án 1/9 do chỉ đếm một cặp thuận lợi. | Không gian mẫu có \(3 \cdot 3 = 9\) kết quả. Các kết quả thuận lợi: (4; 1), (5; 2), (6; 3). Xác suất \(\frac{3}{9} = \frac{1}{3}\). Đáp án \(\frac{1}{9} do\) chỉ đếm một cặp thuận lợi. |
+| 9-NC-508 | content | Tam giác ABC vuông tại A có đường cao AH, AB = 6 cm, HC = 9 cm. Độ dài AC là | Tam giác ABC vuông tại \(A\) có đường cao AH, \(AB = 6\) cm, \(HC = 9\) cm. Độ dài AC là |
+| 9-NC-508 | options.0 | 3√13 cm | \(3\sqrt{13}\) cm |
+| 9-NC-508 | options.2 | 6√3 cm | \(6\sqrt{3}\) cm |
+| 9-NC-508 | options.3 | 3√3 cm | \(3\sqrt{3}\) cm |
+| 9-NC-508 | explanation | Đặt BH = x: AB^2 = BH · BC ⇒ 36 = x(x + 9) ⇒ x = 3, BC = 12 cm. Khi đó AC^2 = HC · BC = 9 · 12 = 108, AC = 6√3 cm. Đáp án 3√13 cm do coi AB và HC là hai cạnh góc vuông. | Đặt \(BH = x\): \(AB^{2} = BH \cdot BC \Rightarrow 36 = x(x + 9) \Rightarrow x = 3\), \(BC = 12\) cm. Khi đó \(AC^{2} = HC \cdot BC = 9 \cdot 12 = 108\), \(AC = 6\sqrt{3}\) cm. Đáp án \(3\sqrt{13}\) cm do coi AB và HC là hai cạnh góc vuông. |
+| 9-NC-525 | explanation | Cường độ định mức: I = P/U = 60 : 220 ≈ 0,27 A. Dòng thực tế 0,18 A nhỏ hơn định mức nên đèn sáng yếu hơn bình thường. Nhầm số 0,18 A với giá trị định mức sẽ chọn 'sáng bình thường'. | Cường độ định mức: \(I = \frac{P}{U} = 60 : 220 \approx 0{,}27\) A. Dòng thực tế 0,18 A nhỏ hơn định mức nên đèn sáng yếu hơn bình thường. Nhầm số 0,18 A với giá trị định mức sẽ chọn 'sáng bình thường'. |
+| 9-NC-526 | explanation | Mỗi số công tơ là 1 kWh: A = 72 kWh; t = 30 . 4 = 120 h; P = A/t = 0,6 kW = 600 W. Đáp án 2,4 kW là chia 72 cho 30 ngày mà quên số giờ mỗi ngày. | Mỗi số công tơ là 1 kWh: \(A = 72\) kWh; \(t = 30 \cdot 4 = 120\) h; \(P = \frac{A}{t} = 0{,}6 kW = 600\) W. Đáp án 2,4 kW là chia 72 cho 30 ngày mà quên số giờ mỗi ngày. |
+| 9-NC-527 | explanation | R = U/I = 12 : 0,5 = 24 Ω. Dòng điện mới I' = 0,5 − 0,2 = 0,3 A ⇒ U' = 0,3 . 24 = 7,2 V. Đáp án 4,8 V là hiểu nhầm dòng điện giảm còn 0,2 A. | \(R = \frac{U}{I} = 12 : 0{,}5 = 24\) Ω. Dòng điện mới \(I' = 0{,}5 - 0{,}2 = 0{,}3\) A ⇒ \(U' = 0{,}3 \cdot 24 = 7{,}2\) V. Đáp án 4,8 V là hiểu nhầm dòng điện giảm còn 0,2 A. |
+| 9-NC-528 | explanation | Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Cứ 1 mol Cu phản ứng, thanh tăng 216 − 64 = 152 g ⇒ n(Cu) = 0,01 mol, n(AgNO₃) = 0,02 mol; C = 0,02 : 0,2 = 0,1 M. Đáp án 0,05 M là quên hệ số 2. | Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag. Cứ 1 mol Cu phản ứng, thanh tăng \(216 - 64 = 152\) g ⇒ n(Cu) = 0,01 mol, n(AgNO₃) = 0,02 mol; C = 0,02 : 0,2 = 0,1 M. Đáp án 0,05 M là quên hệ số 2. |
+| 9-NC-529 | explanation | 1 mol CₙH₂ₙ cháy tạo n mol CO₂ và n mol H₂O: 44n + 18n = 62n = 186 ⇒ n = 3, X là C₃H₆. Nếu chỉ tính khối lượng CO₂ (44n = 186) sẽ ra n không nguyên. | 1 mol CₙH₂ₙ cháy tạo n mol CO₂ và n mol H₂O: \(44n + 18n = 62n = 186 \Rightarrow n = 3\), X là C₃H₆. Nếu chỉ tính khối lượng CO₂ \((44n = 186)\) sẽ ra n không nguyên. |
+| 9-NC-530 | explanation | n(glucose) = 18 : 180 = 0,1 mol; mỗi mol glucose tạo 2 mol Ag ⇒ n(Ag) = 0,2 mol, m = 21,6 g. Đáp án 10,8 g là quên tỉ lệ 1 : 2. | n(glucose) = \(18 : 180 = 0{,}1\) mol; mỗi mol glucose tạo 2 mol Ag ⇒ n(Ag) = 0,2 mol, \(m = 21{,}6\) g. Đáp án 10,8 g là quên tỉ lệ \(1 : 2\). |
+| 9-NC-532 | content | Ở người (2n = 46), một tế bào đang ở kì sau của giảm phân II có bao nhiêu NST? | Ở người \((2n = 46)\), một tế bào đang ở kì sau của giảm phân II có bao nhiêu NST? |
+| 9-NC-532 | explanation | Sau giảm phân I, mỗi tế bào có n = 23 NST kép. Ở kì sau II, mỗi NST kép tách thành 2 NST đơn nên tế bào có 2 . 23 = 46 NST đơn. 92 NST đơn là số NST ở kì sau nguyên phân. | Sau giảm phân I, mỗi tế bào có \(n = 23\) NST kép. Ở kì sau II, mỗi NST kép tách thành 2 NST đơn nên tế bào có \(2 \cdot 23 = 46\) NST đơn. 92 NST đơn là số NST ở kì sau nguyên phân. |
