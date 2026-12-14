@@ -21,6 +21,8 @@ export const user = sqliteTable("user", {
   className: text("class_name"),
   /** "student" | "teacher" | "admin" — còn được xác định qua TEACHER_EMAILS / ADMIN_EMAILS */
   role: text("role").notNull().default("student"),
+  /** true = đăng nhập bằng mật khẩu tạm (do hệ thống/quản trị cấp) → phải đổi mật khẩu trước khi dùng */
+  mustChangePassword: integer("must_change_password", { mode: "boolean" }).notNull().default(false),
 });
 
 export const session = sqliteTable(

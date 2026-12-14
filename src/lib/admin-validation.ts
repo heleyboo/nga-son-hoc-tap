@@ -30,3 +30,9 @@ export const userQuery = z.object({
 });
 
 export const rolePatch = z.object({ role: z.enum(ROLES) });
+
+export const newTeacher = z.object({
+  name: z.string().trim().min(2, "Nhập họ tên giáo viên").max(80),
+  email: z.string().trim().toLowerCase().max(120).pipe(z.email("Email không hợp lệ")),
+  className: z.string().trim().max(20).optional().nullable(),
+});

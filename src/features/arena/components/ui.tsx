@@ -176,15 +176,20 @@ export function Modal({ open, onClose, title, children, labelledBy, dismissable 
   const id = useId();
   const panel = useRef<HTMLDivElement>(null);
   const isClient = useIsClient();
+  // giữ onClose mới nhất trong ref: nếu đưa vào deps, cha truyền hàm inline sẽ làm effect chạy lại mỗi lần render
+  // → focus bị kéo về phần tử đầu sau mỗi phím gõ
+  const closeRef = useRef(onClose);
+  useEffect(() => { closeRef.current = onClose; });
   useEffect(() => {
     if (!open) return;
     const prevFocus = document.activeElement as HTMLElement | null;
     const t = setTimeout(() => {
-      const el = panel.current?.querySelector<HTMLElement>("[data-autofocus], button, textarea, input");
+      // ưu tiên phần tử đánh dấu data-autofocus (querySelector với danh sách selector trả phần tử đứng trước trong DOM, nên phải tách)
+      const el = panel.current?.querySelector<HTMLElement>("[data-autofocus]") ?? panel.current?.querySelector<HTMLElement>("button, textarea, input");
       el?.focus();
     }, 40);
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && dismissable) { e.stopPropagation(); onClose(); }
+      if (e.key === "Escape" && dismissable) { e.stopPropagation(); closeRef.current(); }
       if (e.key === "Tab" && panel.current) {
         const f = panel.current.querySelectorAll<HTMLElement>("button:not([disabled]), textarea, input, [tabindex='0']");
         if (!f.length) return;
@@ -195,7 +200,7 @@ export function Modal({ open, onClose, title, children, labelledBy, dismissable 
     };
     window.addEventListener("keydown", onKey, true);
     return () => { clearTimeout(t); window.removeEventListener("keydown", onKey, true); prevFocus?.focus?.(); };
-  }, [open, onClose, dismissable]);
+  }, [open, dismissable]);
 
   // Gắn vào <body> qua portal: tránh bị "nhốt" trong khung cha có backdrop-filter/transform (position: fixed lệch chỗ)
   if (!isClient) return null;

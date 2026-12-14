@@ -10,7 +10,12 @@ interface SessionState {
   me: Me | null;
   ready: boolean;
   googleEnabled: boolean;
+  /** đăng nhập Google */
   signIn: () => Promise<void>;
+  /** đăng nhập email + mật khẩu (giáo viên, quản trị). Trả thông báo lỗi tiếng Việt, hoặc người dùng khi thành công. */
+  signInEmail: (email: string, password: string) => Promise<{ error: string } | { user: Me }>;
+  /** đọc lại /api/me (sau khi đổi mật khẩu…) */
+  refresh: () => Promise<Me | null>;
   signOut: () => Promise<void>;
   update: (d: { nickname: string; className?: string }) => Promise<void>;
 }
@@ -48,6 +53,33 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     await authClient.signIn.social({ provider: "google", callbackURL, errorCallbackURL: "/dau-truong?loginError=1" });
   }, []);
 
+  const refresh = useCallback(async () => {
+    const r = await fetchMe();
+    setMe(r.user);
+    return r.user;
+  }, []);
+
+  const signInEmail = useCallback(async (email: string, password: string) => {
+    const r = await authClient.signIn.email({ email: email.trim(), password });
+    if (r.error) {
+      const msg = r.error.status === 429
+        ? "Bạn thử quá nhiều lần. Đợi một lát rồi đăng nhập lại."
+        : r.error.status === 401 || r.error.code === "INVALID_EMAIL_OR_PASSWORD"
+          ? "Email hoặc mật khẩu không đúng."
+          : r.error.message || "Không đăng nhập được, thử lại sau.";
+      return { error: msg };
+    }
+    const user = await refresh();
+    return user ? { user } : { error: "Không đọc được phiên đăng nhập, thử lại." };
+  }, [refresh]);
+
+  // mật khẩu tạm: phải đổi trước khi làm việc khác
+  useEffect(() => {
+    if (me?.mustChangePassword && location.pathname !== "/doi-mat-khau") {
+      location.replace(`/doi-mat-khau?next=${encodeURIComponent(location.pathname + location.search)}`);
+    }
+  }, [me]);
+
   const signOut = useCallback(async () => {
     await authClient.signOut();
     setMe(null);
@@ -58,5 +90,5 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     setMe(r.user);
   }, []);
 
-  return <Ctx.Provider value={{ me, ready, googleEnabled, signIn, signOut, update }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ me, ready, googleEnabled, signIn, signInEmail, refresh, signOut, update }}>{children}</Ctx.Provider>;
 }

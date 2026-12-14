@@ -18,6 +18,7 @@ import { fail } from "./http";
 export async function requireAdmin(headers: Headers): Promise<{ user: SessionUser } | { error: Response }> {
   const u = await getSessionUser(headers);
   if (!u) return { error: fail(401, "Cần đăng nhập bằng tài khoản quản trị") };
+  if (u.mustChangePassword) return { error: fail(403, "Cần đổi mật khẩu tạm trước khi tiếp tục") };
   if (!u.isAdmin) return { error: fail(403, "Tài khoản này chưa được cấp quyền quản trị") };
   return { user: u };
 }
@@ -243,9 +244,12 @@ export function listUsers(f: UserFilter) {
   const rows = db.all<{
     id: string; name: string; nickname: string | null; email: string; className: string | null; role: string;
     image: string | null; createdAt: number; plays: number; lastAt: number | null; lastSeenMs: number | null;
+    mustChangePassword: number; hasPassword: number;
   }>(sql`
     SELECT u.id, u.name, u.nickname, u.email, u.class_name AS className, u.role, u.image, u.created_at AS createdAt,
-           COALESCE(st.plays, 0) AS plays, st.lastAt, ss.lastSeen AS lastSeenMs
+           COALESCE(st.plays, 0) AS plays, st.lastAt, ss.lastSeen AS lastSeenMs,
+           u.must_change_password AS mustChangePassword,
+           EXISTS (SELECT 1 FROM account a WHERE a.user_id = u.id AND a.provider_id = 'credential' AND a.password IS NOT NULL) AS hasPassword
     FROM "user" u
     LEFT JOIN (SELECT p.user_id, COUNT(*) AS plays, MAX(p.at) AS lastAt FROM (${PARTICIPATIONS}) p
                WHERE p.user_id IS NOT NULL GROUP BY p.user_id) st ON st.user_id = u.id
@@ -255,6 +259,8 @@ export function listUsers(f: UserFilter) {
     total, page: f.page, pageSize: f.pageSize,
     items: rows.map((r) => ({
       ...r,
+      mustChangePassword: !!r.mustChangePassword,
+      hasPassword: !!r.hasPassword,
       effectiveRole: effectiveRole(r.role, r.email),
       /** quyền đến từ ADMIN_EMAILS / TEACHER_EMAILS — đổi role trong DB không gỡ được */
       envRole: isAdminEmail(r.email) ? "admin" : isTeacherEmail(r.email) ? "teacher" : null,
@@ -268,7 +274,7 @@ export class AdminError extends Error {
 
 export function setUserRole(actor: SessionUser, id: string, role: Role) {
   if (actor.id === id) throw new AdminError(409, "Không thể tự đổi quyền của chính mình");
-  // phiên đang mở được cache trong cookie tối đa 5 phút (xem auth.ts) → quyền mới có hiệu lực trong vòng 5 phút
+  // quyền được đọc lại từ DB ở mỗi request (getSessionInfo) → có hiệu lực ngay
   const r = getDb().update(user).set({ role }).where(eq(user.id, id)).run();
   if (!r.changes) throw new AdminError(404, "Không tìm thấy tài khoản");
 }

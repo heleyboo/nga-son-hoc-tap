@@ -20,6 +20,8 @@ services:
       LIVE_PUBLIC_URL: "${LIVE_PUBLIC_URL:-}"
       TEACHER_EMAILS: "${TEACHER_EMAILS:-}"
       ADMIN_EMAILS: "${ADMIN_EMAILS:-}"
+      ADMIN_DEFAULT_EMAIL: "${ADMIN_DEFAULT_EMAIL:-admin@thcsngason.online}"
+      ADMIN_DEFAULT_PASSWORD: "${ADMIN_DEFAULT_PASSWORD:-}"
       PRIVACY_CONTACT_EMAIL: "${PRIVACY_CONTACT_EMAIL:-}"
     volumes:
       - sqlite-data:/app/data

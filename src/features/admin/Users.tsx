@@ -1,16 +1,17 @@
 "use client";
-import { History as HistoryIcon, Loader2, Search, ShieldCheck } from "lucide-react";
+import { History as HistoryIcon, KeyRound, Loader2, Search, ShieldCheck, UserPlus } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Button, Modal, cx } from "@/features/arena/components/ui";
 import { useToast } from "@/features/arena/components/Toast";
 import { useSession } from "@/features/arena/lib/session";
 import { api, fmtDate } from "@/features/teacher/api";
+import { CredentialModal, NewTeacherModal, type Credential } from "./AccountForms";
 import { Pager, ROLE_LABEL, field, useAdminData, type Role } from "./shared";
 
 interface UserRow {
   id: string; name: string; nickname: string | null; email: string; className: string | null; role: string; image: string | null;
   createdAt: number; plays: number; lastAt: number | null; lastSeenMs: number | null;
-  effectiveRole: Role; envRole: Role | null;
+  effectiveRole: Role; envRole: Role | null; hasPassword: boolean; mustChangePassword: boolean;
 }
 interface UsersData { total: number; items: UserRow[]; page: number; pageSize: number }
 
@@ -29,6 +30,9 @@ export function Users({ onUser }: { onUser: (id: string) => void }) {
   const [page, setPage] = useState(1);
   const [saving, setSaving] = useState<string | null>(null);
   const [pendingAdmin, setPendingAdmin] = useState<UserRow | null>(null);
+  const [pendingReset, setPendingReset] = useState<UserRow | null>(null);
+  const [creating, setCreating] = useState(false);
+  const [cred, setCred] = useState<Credential | null>(null);
   const params = new URLSearchParams({ sort, page: String(page), pageSize: String(PAGE_SIZE) });
   if (q) params.set("q", q);
   if (role) params.set("role", role);
@@ -46,7 +50,17 @@ export function Users({ onUser }: { onUser: (id: string) => void }) {
     setSaving(u.id);
     try {
       await api(`/api/admin/users/${encodeURIComponent(u.id)}`, { method: "PATCH", body: { role: next } });
-      toast(`Đã đổi quyền của ${u.name} thành ${ROLE_LABEL[next]}. Có hiệu lực trong vòng 5 phút.`, "ok");
+      toast(`Đã đổi quyền của ${u.name} thành ${ROLE_LABEL[next]}.`, "ok");
+      reload();
+    } catch (e) { toast((e as Error).message, "info"); }
+    finally { setSaving(null); }
+  };
+
+  const resetPw = async (u: UserRow) => {
+    setSaving(u.id);
+    try {
+      const r = await api<{ email: string; password: string }>(`/api/admin/users/${encodeURIComponent(u.id)}/password`, { body: {} });
+      setCred({ ...r, name: u.name, kind: "reset" });
       reload();
     } catch (e) { toast((e as Error).message, "info"); }
     finally { setSaving(null); }
@@ -69,6 +83,7 @@ export function Users({ onUser }: { onUser: (id: string) => void }) {
             <option value="created">Mới tạo</option><option value="name">Tên A → Z</option>
           </select>
           <span className="ml-auto text-sm font-semibold text-ink-3">{data ? `${data.total.toLocaleString("vi-VN")} tài khoản` : ""}</span>
+          <Button size="sm" icon={UserPlus} onClick={() => setCreating(true)}>Thêm giáo viên</Button>
         </div>
         <p className="mt-2 text-xs text-ink-3">
           Bộ lọc quyền dựa trên quyền lưu trong cơ sở dữ liệu. Email trong <code>ADMIN_EMAILS</code> / <code>TEACHER_EMAILS</code> luôn có quyền tương ứng (ghi “theo cấu hình”), đổi ở đây không gỡ được.
@@ -93,6 +108,10 @@ export function Users({ onUser }: { onUser: (id: string) => void }) {
                       {u.name}{u.className && <span className="ml-1.5 text-xs text-ink-3">Lớp {u.className}</span>}
                       {self && <span className="ml-1.5 pill !py-0 !text-[11px]">Bạn</span>}
                     </p>
+                    <p className="flex flex-wrap gap-1 my-0.5">
+                      <span className="pill !py-0 !text-[11px] !bg-white !text-ink-2 border border-sky-100">{u.hasPassword ? "Đăng nhập bằng mật khẩu" : "Google"}</span>
+                      {u.mustChangePassword && <span className="pill !py-0 !text-[11px] !bg-amber-50 !text-amber-800">Chưa đổi mật khẩu tạm</span>}
+                    </p>
                     <p className="text-xs text-ink-3 truncate">{u.email}</p>
                     <p className="text-xs text-ink-3">
                       Tạo {fmtDate(u.createdAt)} · <b className="text-ink-2">{u.plays.toLocaleString("vi-VN")}</b> lượt
@@ -110,7 +129,12 @@ export function Users({ onUser }: { onUser: (id: string) => void }) {
                   </select>
                   {u.envRole && <span className={cx("pill !py-0.5 !text-xs whitespace-nowrap", ROLE_TONE[u.envRole])}>{ROLE_LABEL[u.envRole]} theo cấu hình</span>}
                 </div>
-                <Button size="sm" variant="soft" icon={HistoryIcon} onClick={() => onUser(u.id)}>Lịch sử</Button>
+                <div className="flex flex-wrap gap-1.5 md:justify-end">
+                  {u.hasPassword && !self && (
+                    <Button size="sm" variant="ghost" icon={KeyRound} disabled={saving === u.id} onClick={() => setPendingReset(u)}>Cấp lại mật khẩu</Button>
+                  )}
+                  <Button size="sm" variant="soft" icon={HistoryIcon} onClick={() => onUser(u.id)}>Lịch sử</Button>
+                </div>
               </li>
             );
           })}
@@ -131,6 +155,23 @@ export function Users({ onUser }: { onUser: (id: string) => void }) {
           </div>
         )}
       </Modal>
+
+      <Modal open={!!pendingReset} onClose={() => setPendingReset(null)} title="Cấp lại mật khẩu?">
+        {pendingReset && (
+          <div>
+            <p className="text-ink-2">
+              Tạo mật khẩu tạm mới cho <b className="text-ink">{pendingReset.name}</b> ({pendingReset.email}). Mật khẩu cũ không dùng được nữa, mọi thiết bị đang đăng nhập bị đăng xuất, và lần đăng nhập tới phải đặt mật khẩu mới.
+            </p>
+            <div className="mt-5 flex flex-wrap justify-end gap-2">
+              <Button variant="ghost" onClick={() => setPendingReset(null)}>Huỷ</Button>
+              <Button icon={KeyRound} onClick={() => { const u = pendingReset; setPendingReset(null); void resetPw(u); }}>Cấp mật khẩu tạm</Button>
+            </div>
+          </div>
+        )}
+      </Modal>
+
+      <NewTeacherModal open={creating} onClose={() => setCreating(false)} onCreated={(c) => { setCred(c); reload(); }} />
+      <CredentialModal cred={cred} onClose={() => setCred(null)} />
     </section>
   );
 }

@@ -43,6 +43,13 @@
       "when": 1795439601705,
       "tag": "0005_game_plays",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797256230877,
+      "tag": "0006_password_login",
+      "breakpoints": true
     }
   ]
 }

@@ -15,6 +15,7 @@ import { fail } from "./http";
 export async function requireTeacher(headers: Headers): Promise<{ user: SessionUser } | { error: Response }> {
   const u = await getSessionUser(headers);
   if (!u) return { error: fail(401, "Cần đăng nhập bằng tài khoản giáo viên") };
+  if (u.mustChangePassword) return { error: fail(403, "Cần đổi mật khẩu tạm trước khi tiếp tục") };
   if (!u.isTeacher) return { error: fail(403, "Tài khoản này chưa được cấp quyền giáo viên") };
   return { user: u };
 }

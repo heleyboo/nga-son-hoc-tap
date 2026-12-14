@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from "motion/react";
-import { GraduationCap, House, LogIn, LogOut, Medal, MessageSquareHeart, School, ShieldCheck, Star, Trophy as TrophyIcon, UserRound } from "lucide-react";
+import { GraduationCap, House, KeyRound, LogIn, LogOut, Medal, MessageSquareHeart, School, ShieldCheck, Star, Trophy as TrophyIcon, UserRound } from "lucide-react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useSession } from "../lib/session";
 import { useProgress } from "@/features/progress/store";
@@ -19,7 +20,8 @@ export function TopBar({ player, onHome, onAchievements, onFeedback, active, bra
   /** đổi thương hiệu bên trái (vd trang chủ cổng) */
   brand?: { title: string; subtitle: string; href: string };
 }) {
-  const { me, ready, googleEnabled, signIn, signOut } = useSession();
+  const { me, ready, signOut } = useSession();
+  const router = useRouter();
   const shownName = me?.nickname ?? player;
 
   const brandEl = (
@@ -61,14 +63,15 @@ export function TopBar({ player, onHome, onAchievements, onFeedback, active, bra
             <LevelChip signedIn={!!me} ready={ready} />
             {onFeedback && <IconButton icon={MessageSquareHeart} label="Góp ý" onClick={onFeedback} className="max-md:hidden" />}
             {ready && (me
-              ? <AccountMenu name={me.nickname} image={me.image} isTeacher={!!me.isTeacher} isAdmin={!!me.isAdmin} onSignOut={() => void signOut()} />
-              : googleEnabled
-                ? <button onClick={() => void signIn()} className="inline-flex items-center gap-2 min-h-11 sm:min-h-12 shrink-0 px-3 sm:px-4 rounded-2xl btn-primary font-extrabold text-[var(--fs-small)] cursor-pointer">
+              ? <AccountMenu name={me.nickname} image={me.image} isTeacher={!!me.isTeacher} isAdmin={!!me.isAdmin} hasPassword={!!me.hasPassword} onSignOut={() => void signOut()} />
+              : <>
+                  {shownName && <span className="hidden md:inline-flex pill !bg-white !text-ink-2 border border-sky-100 min-h-10"><UserRound className="size-4 text-sky-brand" aria-hidden /> {shownName}</span>}
+                  {/* trang đăng nhập: Google (học sinh) hoặc email + mật khẩu (giáo viên, quản trị) */}
+                  <button onClick={() => router.push(`/dang-nhap?next=${encodeURIComponent(location.pathname + location.search)}`)}
+                    className="inline-flex items-center gap-2 min-h-11 sm:min-h-12 shrink-0 px-3 sm:px-4 rounded-2xl btn-primary font-extrabold text-[var(--fs-small)] cursor-pointer">
                     <LogIn className="size-4.5" aria-hidden /> <span className="max-sm:sr-only">Đăng nhập</span>
                   </button>
-                : shownName
-                  ? <span className="hidden md:inline-flex pill !bg-white !text-ink-2 border border-sky-100 min-h-10"><UserRound className="size-4 text-sky-brand" aria-hidden /> {shownName}</span>
-                  : null)}
+                </>)}
           </div>
         </nav>
       </div>
@@ -76,7 +79,7 @@ export function TopBar({ player, onHome, onAchievements, onFeedback, active, bra
   );
 }
 
-function AccountMenu({ name, image, isTeacher, isAdmin, onSignOut }: { name: string; image: string | null; isTeacher: boolean; isAdmin: boolean; onSignOut: () => void }) {
+function AccountMenu({ name, image, isTeacher, isAdmin, hasPassword, onSignOut }: { name: string; image: string | null; isTeacher: boolean; isAdmin: boolean; hasPassword: boolean; onSignOut: () => void }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -102,7 +105,7 @@ function AccountMenu({ name, image, isTeacher, isAdmin, onSignOut }: { name: str
         {open && (
           <motion.div role="menu" initial={{ opacity: 0, y: -6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }}
             className="absolute right-0 top-[calc(100%+8px)] w-56 glass !bg-white/95 !rounded-2xl p-2 z-40">
-            <div className="px-3 py-2 text-xs font-semibold text-ink-3">Đăng nhập bằng Google</div>
+            <div className="px-3 py-2 text-xs font-semibold text-ink-3">{hasPassword ? "Tài khoản nhà trường cấp" : "Đăng nhập bằng Google"}</div>
             <Link role="menuitem" href="/ho-so" onClick={() => setOpen(false)} className="flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-ink hover:bg-sky-50">
               <Star className="size-4.5 text-deep" aria-hidden /> Hồ sơ của tôi
             </Link>
@@ -117,6 +120,11 @@ function AccountMenu({ name, image, isTeacher, isAdmin, onSignOut }: { name: str
             {isAdmin && (
               <Link role="menuitem" href="/quan-tri" onClick={() => setOpen(false)} className="flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-ink hover:bg-sky-50">
                 <ShieldCheck className="size-4.5 text-deep" aria-hidden /> Quản trị & thống kê
+              </Link>
+            )}
+            {hasPassword && (
+              <Link role="menuitem" href="/doi-mat-khau" onClick={() => setOpen(false)} className="flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-ink hover:bg-sky-50">
+                <KeyRound className="size-4.5 text-deep" aria-hidden /> Đổi mật khẩu
               </Link>
             )}
             <button role="menuitem" onClick={() => { setOpen(false); onSignOut(); }} className="w-full flex items-center gap-2 min-h-11 px-3 rounded-xl font-semibold text-red-700 hover:bg-red-50 cursor-pointer">

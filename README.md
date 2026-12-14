@@ -15,8 +15,10 @@ Next.js 16 (App Router, Cache Components) · SQLite (better-sqlite3 + Drizzle OR
    GOOGLE_CLIENT_SECRET=...
    GOOGLE_ALLOWED_DOMAIN=            # tùy chọn: chỉ nhận email @tên-miền-trường
    ADMIN_EMAILS=                     # email quản trị viên, cách nhau bởi dấu phẩy (vào được /quan-tri)
+   ADMIN_DEFAULT_EMAIL=admin@thcsngason.online   # tài khoản quản trị đăng nhập bằng mật khẩu
+   ADMIN_DEFAULT_PASSWORD=           # mật khẩu tạm lần đầu (bỏ trống: tự sinh, in ra log máy chủ một lần)
    ```
-3. Khởi động lại server. Nếu chưa có `GOOGLE_CLIENT_ID`/`SECRET`, nút đăng nhập sẽ bị ẩn và mọi người chơi ở chế độ khách.
+3. Khởi động lại server. Nếu chưa có `GOOGLE_CLIENT_ID`/`SECRET`, trang đăng nhập chỉ còn ô email + mật khẩu (cho tài khoản nhà trường cấp); học sinh chơi ở chế độ khách.
 
 Nếu app ở chế độ **Testing** trên Google Console, chỉ những email đã thêm vào *Test users* mới đăng nhập được. Muốn mọi học sinh dùng được thì phải *Publish app*. Nếu chỉ cho phép tài khoản Google Workspace của trường thì chọn loại *Internal*.
 
@@ -163,13 +165,27 @@ Ai được vào: tài khoản Google có email nằm trong `TEACHER_EMAILS` (`.
 - **Bài giao**: chọn khối/cấp độ/môn/số câu → hệ thống lấy ngẫu nhiên một đề **cố định**, gửi mã 6 ký tự hoặc QR cho học sinh làm tại `/bai-tap?ma=…` (không cần đăng nhập). Hai hình thức: *Kiểm tra* (xem đáp án khi nộp) và *Luyện tập* (đáp án + giải thích sau mỗi câu). Tuỳ chọn giới hạn thời gian (hết giờ tự nộp) và hạn nộp. Chấm thang 10 ở server; giáo viên xem bảng điểm, tỉ lệ đúng từng câu, tải CSV, đóng/mở, xoá. Bài nộp lưu riêng (`assignment_submissions`), không ảnh hưởng bảng xếp hạng Đấu Trường.
 - **Lớp trực tiếp**: kết quả mỗi buổi được lưu khi kết thúc (`live_sessions`) — bảng điểm, tỉ lệ đúng từng câu, tải CSV.
 
+## Đăng nhập bằng email + mật khẩu (giáo viên, quản trị)
+
+- Trang `/dang-nhap?next=…` (nút "Đăng nhập" trên thanh trên cùng): Google cho học sinh/thầy cô, và ô email + mật khẩu cho tài khoản do nhà trường cấp. **Không có tự đăng ký**: tài khoản mật khẩu chỉ được tạo bởi hệ thống (`src/lib/accounts.ts`).
+- **Tài khoản quản trị mặc định** `ADMIN_DEFAULT_EMAIL` (mặc định `admin@thcsngason.online`) được tạo lúc server khởi động nếu chưa có, với mật khẩu tạm `ADMIN_DEFAULT_PASSWORD`. Bỏ trống biến này thì server tự sinh mật khẩu và in **một lần** ra log (`docker compose logs web | grep "\[auth\]"`). Khi tài khoản đã có mật khẩu, đổi biến môi trường không còn tác dụng.
+- **Mật khẩu tạm** (tài khoản mặc định, giáo viên mới, mật khẩu cấp lại): cờ `user.must_change_password = 1`. Đăng nhập xong bị chuyển tới `/doi-mat-khau`; mọi API giáo viên/quản trị trả 403 cho tới khi đổi. Mật khẩu mới: ≥ 8 ký tự, có chữ và số, khác mật khẩu cũ. Đổi xong thì các thiết bị khác của tài khoản bị đăng xuất.
+- Người có mật khẩu tự đổi ở menu tài khoản → "Đổi mật khẩu". Quên mật khẩu: nhờ quản trị viên "Cấp lại mật khẩu" (không có gửi email khôi phục).
+- Quyền, cờ mật khẩu tạm và việc phiên còn hiệu lực được đọc lại từ DB ở mỗi request (`getSessionInfo` trong `src/lib/auth.ts`), nên đổi quyền, cấp lại mật khẩu hay đăng xuất thiết bị khác có hiệu lực ngay.
+- better-auth tự giới hạn số lần đăng nhập sai liên tiếp (trả 429) ở bản production.
+
+| Method | Path | Mô tả |
+|---|---|---|
+| POST | `/api/auth/sign-in/email` | better-auth: `{email, password}` |
+| POST | `/api/me/password` | `{currentPassword, newPassword}` — đổi mật khẩu của mình |
+
 ## Trang quản trị (`/quan-tri`)
 
 Ai được vào: tài khoản Google có email trong `ADMIN_EMAILS` (`.env`, cách nhau bởi dấu phẩy) hoặc có `role = 'admin'` trong bảng `user`. Quản trị viên cũng có mọi quyền giáo viên. Mọi API `/api/admin/*` đều kiểm tra lại quyền (401 chưa đăng nhập, 403 không phải quản trị). Trong menu tài khoản có mục "Quản trị & thống kê".
 
 - **Thống kê** (kỳ 7/30/90 ngày, 1 năm; ngày giờ theo giờ Việt Nam): tổng tài khoản, tài khoản mới, số tài khoản tham gia, số lượt tham gia (kèm số lượt của khách); biểu đồ theo ngày (1 năm thì gộp theo tuần) cho lượt tham gia / tài khoản hoạt động / tài khoản mới, có bảng số liệu; chia theo hoạt động, theo khối, theo giờ trong ngày; lớp tham gia nhiều nhất; 10 tài khoản tích cực nhất.
 - **Lịch sử tham gia**: gộp mọi hoạt động trong một danh sách: Đấu Trường (thi đấu, luyện tập), thử thách ngày, bài giao, từng học sinh của lớp trực tiếp, trò chơi STEM. Lọc theo hoạt động, khối, tài khoản/khách, khoảng ngày, tên/lớp/email. Tải CSV được tối đa 10 000 dòng mới nhất. Bấm vào email để xem riêng một tài khoản (tóm tắt: ngày tạo, số lượt, số ngày hoạt động, lần đăng nhập gần nhất).
-- **Tài khoản**: tìm, lọc theo quyền, sắp xếp (hoạt động gần nhất, tham gia nhiều nhất, mới tạo, tên). Đổi quyền Học sinh / Giáo viên / Quản trị (cấp quyền quản trị phải xác nhận; không tự đổi quyền của mình). Quyền mới có hiệu lực trong vòng 5 phút vì phiên đăng nhập được cache trong cookie. Email trong `ADMIN_EMAILS` / `TEACHER_EMAILS` luôn giữ quyền tương ứng, giao diện ghi "theo cấu hình".
+- **Tài khoản**: tìm, lọc theo quyền, sắp xếp (hoạt động gần nhất, tham gia nhiều nhất, mới tạo, tên). Đổi quyền Học sinh / Giáo viên / Quản trị (cấp quyền quản trị phải xác nhận; không tự đổi quyền của mình; có hiệu lực ngay). **Thêm giáo viên** (họ tên, email, lớp chủ nhiệm): hệ thống sinh mật khẩu tạm, hiện đúng một lần để gửi cho giáo viên. **Cấp lại mật khẩu** cho tài khoản có mật khẩu: sinh mật khẩu tạm mới, đăng xuất mọi thiết bị của người đó. Mỗi dòng ghi cách đăng nhập (Google / mật khẩu) và "Chưa đổi mật khẩu tạm". Email trong `ADMIN_EMAILS` / `TEACHER_EMAILS` luôn giữ quyền tương ứng, giao diện ghi "theo cấu hình".
 - Giới hạn của số liệu: khách không có tài khoản nên không đếm được số *người* khách, chỉ đếm được số *lượt*. Lượt trò chơi STEM của khách lưu trên máy nên không có trên server. Học sinh lớp trực tiếp vào phòng không cần đăng nhập nên luôn tính là khách.
 
 | Method | Path | Mô tả |
@@ -177,7 +193,9 @@ Ai được vào: tài khoản Google có email trong `ADMIN_EMAILS` (`.env`, c�
 | GET | `/api/admin/stats?days=7\|14\|30\|90\|365` | Số liệu thống kê |
 | GET | `/api/admin/history?kind=&grade=&who=account\|guest&userId=&q=&from=YYYY-MM-DD&to=&page=&pageSize=` | Lịch sử tham gia; có `userId` thì kèm tóm tắt tài khoản |
 | GET | `/api/admin/users?q=&role=&sort=recent\|plays\|created\|name&page=` | Danh sách tài khoản |
+| POST | `/api/admin/users` `{name, email, className?}` | Tạo tài khoản giáo viên, trả mật khẩu tạm |
 | PATCH | `/api/admin/users/:id` `{role}` | Đổi quyền `student` \| `teacher` \| `admin` |
+| POST | `/api/admin/users/:id/password` | Cấp lại mật khẩu tạm |
 
 ## Thử thách mỗi ngày (`/thu-thach`)
 
@@ -213,7 +231,7 @@ Người dùng ─HTTPS─▶ Cloudflare (proxy, Full strict, Always Use HTTPS)
 ```
 
 - **Cập nhật code:** `deploy/deploy.sh` (địa chỉ VPS lấy từ tham số, biến `DEPLOY_HOST` hoặc file `deploy/.host` — file này không đưa lên git) — rsync mã lên `/opt/nga-son-hoc-tap` (không đụng `.env` và dữ liệu trên VPS), build lại container, kiểm tra `/api/health`.
-- **Cấu hình production:** `/opt/nga-son-hoc-tap/.env` trên VPS (quyền 600): `PORT=127.0.0.1:3210`, `BETTER_AUTH_URL`/`LIVE_PUBLIC_URL=https://thcsngason.online`, secret riêng của production, Google OAuth, `TEACHER_EMAILS`, `ADMIN_EMAILS`.
+- **Cấu hình production:** `/opt/nga-son-hoc-tap/.env` trên VPS (quyền 600): `PORT=127.0.0.1:3210`, `BETTER_AUTH_URL`/`LIVE_PUBLIC_URL=https://thcsngason.online`, secret riêng của production, Google OAuth, `TEACHER_EMAILS`, `ADMIN_EMAILS`, `ADMIN_DEFAULT_PASSWORD` (mật khẩu tạm của `admin@thcsngason.online`).
 - **Dữ liệu:** SQLite trong docker volume `nga-son-hoc-tap_sqlite-data`. Sao lưu: `docker exec nga-son-hoc-tap node -e "require('better-sqlite3')('/app/data/app.db').backup('/app/data/backup.db')"` rồi `docker cp nga-son-hoc-tap:/app/data/backup.db .`
 - **nginx:** `deploy/nginx-thcsngason.online.conf` (SSE của lớp học trực tiếp không đệm, IP thật qua `CF-Connecting-IP`). Chứng chỉ do certbot cấp (`deploy/wait-cert.sh`), tự gia hạn bằng `certbot.timer`.
 - **DNS:** quản lý trên Cloudflare bằng lệnh `cfdns` (`~/.local/bin/cfdns`, token chỉ có quyền DNS của thcsngason.online). Google OAuth client đã có redirect `https://thcsngason.online/api/auth/callback/google`.
